@@ -3,7 +3,7 @@
 
 2. Submit POST requests.
 
-3. `Header must be declared with Content-Type:application/x-www-form-urlencoded`
+3. Header must be declared with Content-Type:application/x-www-form-urlencoded`
 
 4. 火币网处理请求，并返回相应的JSON格式结果。
 
