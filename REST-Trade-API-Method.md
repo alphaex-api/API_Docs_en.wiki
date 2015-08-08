@@ -1,19 +1,19 @@
-## 交易 API 请求过程
-1. 用户根据文档组织交易要素。
+## REST Trade API Method
+1. Organize your trading requirements
 
-2. 通过POST方式提交交易请求。
+2. Submit POST requests.
 
 3. `Header must be declared with Content-Type:application/x-www-form-urlencoded`
 
 4. 火币网处理请求，并返回相应的JSON格式结果。
 
-5. 交易API目前只支持https请求
+5. Trade API only supports https requests.
 
-6. apiV3 提交地址 https://api.huobi.com/apiv3 
+6. apiV3 Submit to https://api.huobi.com/apiv3 
 
 7. 火币网API类似表单提交
 
-8. 签名MD5必须是小写字母。
+8. MD5 signatures must be lowercased
  
 签名时的字符一律采用UTF-8编码。MD5散列后每个byte采用两个16进制小写字母高位在前低位在后表示。如 
 ```code
