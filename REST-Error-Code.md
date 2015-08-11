@@ -1,7 +1,7 @@
 ## Error Code
 `When sign is generated, the parameters of the encryption are sorted according to A-Z`
 
-所有 API 方法调用在请求失败或遇到未知错误时会返回相关错误的JSON格式。
+All API method call will return JSON format of the associated error when the request is failed or you encounter an unknown error.
 
 <table class="table table-bordered">
     <thead>
