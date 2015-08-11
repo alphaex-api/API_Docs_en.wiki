@@ -17,83 +17,83 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>2</th>
-        <td>没有足够的人民币</td>
+        <td>RMB is not enough</td>
     </tr>
     <tr>
         <th>5</th>
-        <td>账户锁定</td>
+        <td>Account is locked</td>
     </tr>
     <tr>
         <th>6</th>
-        <td>无法操作爆仓的系统单</td>
+        <td>Unable to operate full system list</td>
     </tr>
     <tr>
         <th>7</th>
-        <td>资产异常, 请联系客服</td>
+        <td>Abnormal assets, please contact customer service</td>
     </tr>
     <tr>
         <th>8</th>
-        <td>用户不存在</td>
+        <td>User does not exists</td>
     </tr>
     <tr>
         <th>9</th>
-        <td>没有足够的美元</td>
+        <td>US dollars is not enough</td>
     </tr>
     <tr>
         <th>10</th>
-        <td>没有足够的比特币</td>
+        <td>Bitcoin is not enough</td>
     </tr>
     <tr>
 	    <th>11</th>
-	    <td>没有足够的莱特币</td>
+	    <td>Litecoin is not enough</td>
     </tr>
     <tr>
         <th>26</th>
-        <td>该委托不存在</td>
+        <td>The entrust does not exists</td>
     </tr>
     <tr>
         <th>34</th>
-        <td>资产被锁定,无法交易</td>
+        <td>Asset is locked, unable to trade</td>
     </tr>
     <tr>
         <th>38</th>
-        <td>取消委托失败</td>
+        <td>Cancellation of entrust is failed</td>
     </tr>
     <tr>
         <th>39</th>
-        <td>市价单不能修改</td>
+        <td>Unable to modify market price list</td>
     </tr>
     <tr>
         <th>40</th>
-        <td>市价单不能取消</td>
+        <td>Unable to cancel market price list</td>
     </tr>
     <tr>
         <th>41</th>
-        <td>该委托已经结束, 不能取消或修改</td>
+        <td>The entrust has ended, can not be canceled or modified</td>
     </tr>
     <tr>
         <th>42</th>
-        <td>该委托已经取消, 不能取消或修改</td>
+        <td>The entrust has been canceled, can not be canceled or modified<</td>
     </tr>
     <tr>
         <th>43</th>
-        <td>该委托已经全部成交，不能取消或修改</td>
+        <td>The entrust has finished all transactions, can not be canceled or modified</td>
     </tr>
     <tr>
         <th>48</th>
-        <td>买入金额不能小于1元</td>
+        <td>Purchase amount can not be less than 1 yuan</td>
     </tr>
     <tr>
         <th>50</th>
-        <td>莱特币买入价格不能高于现价的110%</td>
+        <td>Purchase price of Litecoin can not be higher than 110% of Present price</td>
     </tr>
     <tr>
         <th>52</th>
-        <td>比特币交易数量不能小于0.001</td>
+        <td>Bitcoin transactions can not be less than 0.001</td>
     </tr>
     <tr>
         <th>53</th>
-        <td>莱特币交易数量不能小于0.01</td>
+        <td>Litecoin transactions can not be less than 0.001</td>
     </tr>
     <tr>
         <th>54</th>
