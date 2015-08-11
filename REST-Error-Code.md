@@ -177,7 +177,8 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>87</th>
-        <td>Trading volume is less than 0.1 BTC, the purchase price can not be 1% higher than the market price</tr>
+        <td>Trading volume is less than 0.1 BTC, the purchase price can not be 1% higher than the market price<</td>
+    </tr>
     <tr>
         <th>88</th>
         <td>Trading volume is less than 0.1 BTC, the selling price can not be 1% lower than the market price</td>
