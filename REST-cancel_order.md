@@ -37,7 +37,7 @@
     <tr>
         <th>sign</th>
         <td>必填</td>
-        <td>MD5签名结果</td>
+        <td>MD5签名结果MD5 signatures</td>
     </tr>
     <tr>
         <th>加密实例</th>
