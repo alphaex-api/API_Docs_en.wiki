@@ -117,68 +117,67 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>61</th>
-        <td>请求缺少必要参数</td>
+        <td>Request is missing necessary parameters</td>
     </tr>
     <tr>
         <th>63</th>
-        <td>请求参数不正确</td>
+        <td>request parameter is not correct</td>
     </tr>
     <tr>
         <th>64</th>
-        <td>无效的请求</td>
+        <td>Invalid request</td>
     </tr>
     <tr>
         <th>65</th>
-        <td>无效的方法</td>
+        <td>Invalid method</td>
     </tr>
     <tr>
         <th>67</th>
-        <td>私钥验证失败</td>
+        <td>Private key verification is failed</td>
     </tr>
     <tr>
         <th>68</th>
-        <td>无效的价格</td>
+        <td>Invalid price</td>
     </tr>
     <tr>
         <th>69</th>
-        <td>无效的数量</td>
+        <td>Invalid number</td>
     </tr>
     <tr>
         <th>70</th>
-        <td>无效的请求时间</td>
+        <td>Invalid request time</td>
     </tr>
     <tr>
         <th>71</th>
-        <td>请求次数过多</td>
+        <td>Too many times of request</td>
     </tr>
     <tr>
         <th>72</th>
-        <td>无效的订单类型</td>
+        <td>Invalid order type</td>
     </tr>
     <tr>
         <th>73</th>
-        <td>无效的交易类型</td>
+        <td>Invalid transaction type</td>
     </tr>
     <tr>
         <th>74</th>
-        <td>请求信息不支持</td>
+        <td>Request information is not supported</td>
     </tr>
     <tr>
         <th>76</th>
-        <td>无效的资产类型</td>
+        <td>Invalid asset type</td>
     </tr>
     <tr>
         <th>77</th>
-        <td>账户类型与币种不符</td>
+        <td>Account type does not match the type and currency</td>
     </tr>
     <tr>
         <th>78</th>
-        <td>无效的交易市场</td>
+        <td>Invalid trading market</td>
     </tr>
     <tr>
         <th>87</th>
-        <td>交易数量小于 0.1 BTC，买入价格请不要高于市价 1%</td>
-    </tr>
+        <td>Trading volume is less than 0.1 BTC, the purchase price can not be 1% higher than the market price</tr>
     <tr>
         <th>88</th>
         <td>交易数量小于 0.1 BTC，卖出价格请不要低于市价 1%</td>
