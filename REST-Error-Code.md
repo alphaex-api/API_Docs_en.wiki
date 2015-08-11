@@ -61,11 +61,11 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>39</th>
-        <td>Unable to modify market price list</td>
+        <td>Unable to modify market price order</td>
     </tr>
     <tr>
         <th>40</th>
-        <td>Unable to cancel market price list</td>
+        <td>Unable to cancel market price order</td>
     </tr>
     <tr>
         <th>41</th>
