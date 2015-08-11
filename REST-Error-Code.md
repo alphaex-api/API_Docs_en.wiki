@@ -221,19 +221,19 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>112</th>
-        <td>市价单买入金额不能超过2位小数</td>
+        <td>Purchase price of market price order can not be more than 2 decimal places</td>
     </tr>
     <tr>
         <th>113</th>
-        <td>市价单卖出数量不能超过4位小数</td>
+        <td>Selling volume of market price order can not be more than 4 decimal places</td>
     </tr>
     <tr>
         <th>114</th>
-        <td>交易价格不能多于10万元</td>
+        <td>Trading price can not be more than 100,000 yuan</td>
     </tr>
     <tr>
         <th>118</th>
-        <td>下单失败</td>
+        <td>Submit order fails</td>
     </tr>
     <tr>
         <th>119</th>
