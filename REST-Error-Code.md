@@ -213,11 +213,11 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>110</th>
-        <td>限价单交易价格不能超过2位小数</td>
+        <td>Transaction price of limit price order can not be more than 2 decimal places</td>
     </tr>
     <tr>
         <th>111</th>
-        <td>限价单交易数量不能超过4位小数</td>
+        <td>Trading volume of limit price order can not be more than 4 decimal places</td>
     </tr>
     <tr>
         <th>112</th>
