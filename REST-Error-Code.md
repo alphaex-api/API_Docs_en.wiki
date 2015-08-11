@@ -13,7 +13,7 @@
     <tbody>
     <tr>
         <th>1</th>
-        <td>服务器繁忙</td>
+        <td>Server is too busy</td>
     </tr>
     <tr>
         <th>2</th>
