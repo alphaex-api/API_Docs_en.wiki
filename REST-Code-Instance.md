@@ -1,8 +1,8 @@
 ## Code Instance
-Huobi.com 前提供了JAVA、PHP、Python版本的代码示例，下载地址：https://github.com/huobiapi<br>
-其他语言会根据需要相继支持。在使用过程中有任何问题请联系我们的API技术讨论QQ群，我们将在第一时间帮您解决技术问题。
+Huobi.com provides code instance for JAVA、PHP、Python，download link：https://github.com/huobiapi<br>
+We will also provide other language if any needed. Please contact us by API discussion QQ group if you have any question while using, we will solve your technical problems at the earliest time.
 
-以下是PHP代码示例
+The following are code instance for PHP 
 ```php
 <?php
 
