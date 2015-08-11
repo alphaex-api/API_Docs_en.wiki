@@ -197,19 +197,19 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>94</th>
-        <td>资金密码输错{0}次，连续错误5次将冻结24小时，请重试</td>
+        <td>Password is wrong {0} times, account will be frozen for 24 hours if password is wrong for continuing 5 times, please try again</td>
     </tr>
     <tr>
         <th>95</th>
-        <td>资金密码错误超过5次，已被冻结24小时</td>
+        <td>Password is wrong more than 5 times, account has been frozen for 24 hours</td>
     </tr>
     <tr>
         <th>97</th>
-        <td>请输入资金密码</td>
+        <td>Please enter password</td>
     </tr>
     <tr>
         <th>107</th>
-        <td>用户自定义订单号已存在</td>
+        <td>User defined order number already exists</td>
     </tr>
     <tr>
         <th>110</th>
