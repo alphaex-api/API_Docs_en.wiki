@@ -93,27 +93,27 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>53</th>
-        <td>Litecoin transactions can not be less than 0.001</td>
+        <td>Litecoin transactions can not be less than 0.01</td>
     </tr>
     <tr>
         <th>54</th>
-        <td>莱特币卖出价格不能低于现价的90%</td>
+        <td>Selling price of Litecoin can not be lower than 90% of Present price</td>
     </tr>
     <tr>
         <th>55</th>
-        <td>比特币买入价格不能高于现价的110%</td>
+        <td>Purchase price of Bitcoin can not be higher than 110% of Present price</td>
     </tr>
     <tr>
         <th>56</th>
-        <td>比特币卖出价格不能低于现价的90%</td>
+        <td>Selling price of Bitcoin can not be lower than 90% of Present price</td>
     </tr>
     <tr>
         <th>58</th>
-        <td>买入价格不能高于现价的105%</td>
+        <td>Purchase price can not be higher than 105% of Present price/td>
     </tr>
     <tr>
         <th>59</th>
-        <td>卖出价格不能低于现价的95%</td>
+        <td>Selling price can not be lower than 95% of Present price</td>
     </tr>
     <tr>
         <th>61</th>
