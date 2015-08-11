@@ -5,7 +5,7 @@
 
 3. Header must be declared with Content-Type:application/x-www-form-urlencoded`
 
-4. 火币网处理请求，并返回相应的JSON格式结果。
+4. Huobi.com处理请求，并返回相应的JSON格式结果。
 
 5. Trade API only supports https requests.
 
