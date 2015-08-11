@@ -180,7 +180,7 @@ All API method call will return JSON format of the associated error when the req
         <td>Trading volume is less than 0.1 BTC, the purchase price can not be 1% higher than the market price</tr>
     <tr>
         <th>88</th>
-        <td>交易数量小于 0.1 BTC，卖出价格请不要低于市价 1%</td>
+        <td>Trading volume is less than 0.1 BTC, the selling price can not be 1% lower than the market price</td>
     </tr>
     <tr>
         <th>89</th>
