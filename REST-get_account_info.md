@@ -27,7 +27,7 @@
     <tr>
         <th>sign</th>
         <td>required</td>
-        <td>MD5Signature result</td>
+        <td>MD5 Signature result</td>
     </tr>
     <tr>
         <th>Encryption instance</th>
