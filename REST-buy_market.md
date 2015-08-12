@@ -22,62 +22,62 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>币种 1 比特币 2 莱特币</td>
+        <td>Currency type 1 Bitcoin 2 Litecoin</td>
     </tr>
     <tr>
         <th>amount</th>
         <td>required</td>
-        <td>买入金额</td>
+        <td>Purchase amount</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>提交时间 10位时间戳</td>
+        <td>Request time 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
         <td>required</td>
-        <td>MD5签名结果</td>
+        <td>MD5 Signature result</td>
     </tr>
     <tr>
-        <th>加密实例</th>
+        <th>Encryption instance</th>
         <td colspan="2">sign =
             md5(access_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx&amp;amount=10&amp;coin_type=1&amp;created=1386844119&amp;method=buy_market&amp;secret_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx)
         </td>
     </tr>
     <tr>
         <th>trade_password</th>
-        <td>选填</td>
-        <td>此项不参与sign签名过程，如果开启下单时输入资金密码，必须传此参数</td>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, if you enter password when you submit order, this parameter is required</td>
     </tr>
     <tr>
         <th>trade_id</th>
-        <td>选填</td>
-        <td>此项不参与sign签名过程，用户自定义订单号为数字(最多15位，唯一值)</td>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, customize order number is digital number (up to 15 digits, and only)</td>
     </tr>
     <tr>
         <th>market</th>
-        <td>选填</td>
-        <td>此项不参与sign签名过程，交易市场(cny:人民币交易市场，usd:美元交易市场，默认是cny)</td>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####返回结果
+####Return to  the result
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>result</th>
-        <td>成功状态 success</td>
+        <td>Success status success</td>
     </tr>
     <tr>
         <th>id</th>
-        <td>委托id</td>
+        <td>Order id</td>
     </tr>
     </tbody>
 </table>
