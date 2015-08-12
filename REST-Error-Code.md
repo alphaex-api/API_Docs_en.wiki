@@ -221,7 +221,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>112</th>
-        <td>Purchase price of market price order can not be more than 2 decimal places</td>
+        <td>Purchase amount of market price order can not be more than 2 decimal places</td>
     </tr>
     <tr>
         <th>113</th>
@@ -229,7 +229,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>114</th>
-        <td>Trading price can not be more than 100,000 yuan</td>
+        <td>Trading price can not be more than 100 thousand yuan</td>
     </tr>
     <tr>
         <th>118</th>
@@ -237,23 +237,23 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>119</th>
-        <td>比特币交易不能超过1000个</td>
+        <td>Bitcoin transactions can not be more than one thousand</td>
     </tr>
     <tr>
         <th>120</th>
-        <td>市价单买入金额不能超过10万美元</td>
+        <td>Purchase price of market price order can not be more than 100 thousand dollars</td>
     </tr>
     <tr>
         <th>122</th>
-        <td>限价单比特币交易价格不能低于0.01</td>
+        <td>Bitcoin transaction price of limit price order can not be less than 0.01</td>
     </tr>
     <tr>
         <th>123</th>
-        <td>限价单莱特币交易价格不能低于0.01</td>
+        <td>Litecoin transaction price of limit price order can not be less than 0.01</td>
     </tr>
     <tr>
         <th>124</th>
-        <td>买入金额不能超过100万人民币</td>
+        <td>Purchase amount can not be more than 10 million yuan</td>
     </tr>
     <tr>
         <th>140</th>
