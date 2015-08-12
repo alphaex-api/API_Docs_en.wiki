@@ -3,34 +3,34 @@
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>填写类型</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Fill type</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>请求的方法 get_account_info</td>
+        <td>Request method get_account_info</td>
     </tr>
     <tr>
         <th>access_key</th>
         <td>required</td>
-        <td>访问公匙</td>
+        <td>Access to the public key</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>请求时间 10位时间戳</td>
+        <td>Request time 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
         <td>required</td>
-        <td>MD5签名结果</td>
+        <td>MD5Signature result</td>
     </tr>
     <tr>
-        <th>加密实例</th>
+        <th>Encryption instance</th>
         <td colspan="2">sign =
             md5(access_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx&created=1386844119&method=get_account_info&secret_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx)
         </td>
@@ -38,7 +38,7 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>此项不参与sign签名过程，交易市场(cny:人民币交易市场，usd:美元交易市场，默认是cny)</td>
+        <td>This does not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
