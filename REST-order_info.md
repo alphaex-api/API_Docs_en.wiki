@@ -21,49 +21,49 @@
     </tr>
     <tr>
         <th>coin_type</th>
-        <td>必填</td>
-        <td>币种 1 比特币 2 莱特币</td>
+        <td>required</td>
+        <td>Currency type 1 Bitcoin 2 Litecoin</td>
     </tr>
     <tr>
         <th>id</th>
-        <td>必填</td>
-        <td>委托订单ID</td>
+        <td>required</td>
+        <td>Order ID</td>
     </tr>
     <tr>
         <th>created</th>
-        <td>必填</td>
-        <td>提交时间 10位时间戳</td>
+        <td>required</td>
+        <td>Request time 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
-        <td>必填</td>
-        <td>MD5签名结果</td>
+        <td>required</td>
+        <td>MD5 Signature result</td>
     </tr>
     <tr>
-        <th>加密实例</th>
+        <th>Encryption instance</th>
         <td colspan="2">sign =
             md5(access_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx&amp;coin_type=1&amp;created=1386844119&amp;id=2&amp;method=order_info&amp;secret_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx)
         </td>
     </tr>
     <tr>
         <th>market</th>
-        <td>选填</td>
-        <td>此项不参与sign签名过程，交易市场(cny:人民币交易市场，usd:美元交易市场，默认是cny)</td>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####返回结果
+####Return to  the result
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>id</th>
-        <td>委托订单id</td>
+        <td>Order id</td>
     </tr>
     <tr>
         <th>type</th>
@@ -71,15 +71,15 @@
     </tr>
     <tr>
         <th>order_price</th>
-        <td>委托价格</td>
+        <td>Order price/td>
     </tr>
     <tr>
         <th>order_amount</th>
-        <td>委托数量(市价买单，代表买入金额)</td>
+        <td>Order amount(市价买单，代表买入金额)</td>
     </tr>
     <tr>
         <th>processed_price</th>
-        <td>成交平均价格</td>
+        <td>processed average price</td>
     </tr>
     <tr>
         <th>processed_amount</th>
@@ -91,16 +91,15 @@
     </tr>
     <tr>
         <th>fee</th>
-        <td>手续费</td>
+        <td></td>
     </tr>
     <tr>
         <th>total</th>
-        <td>总交易额（只有人民币交易市场才会返回）</td>
+        <td>总交易额（only RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>status</th>
-        <td>状态　0未成交　1部分成交　2已完成　3已取消  4废弃 5异常 6部分成交已取消 7队列中</td>
+        <td>status　0未成交　1部分成交　2已完成　3已取消  4废弃 5异常 6部分成交已取消 7队列中</td>
     </tr>
     </tbody>
 </table>
-
