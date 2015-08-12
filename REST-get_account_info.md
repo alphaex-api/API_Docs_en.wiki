@@ -1,4 +1,4 @@
-##获取个人资产信息 
+##REST get_account_info 
 ###get_account_info
 <table class="table table-bordered">
     <thead>
@@ -40,6 +40,7 @@
         <td>optional</td>
         <td>This does not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
+ </tr>
     </tbody>
 </table>
 ####返回结果
