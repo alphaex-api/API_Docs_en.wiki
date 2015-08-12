@@ -265,27 +265,27 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>201</th>
-        <td>最少转移0.0001</td>
+        <td>Minimum transfer is 0.0001</td>
     </tr>
     <tr>
         <th>202</th>
-        <td>转账数量不能超过4位小数</td>
+        <td>Transfer number can not be more than 4 decimal places</td>
     </tr>
     <tr>
         <th>203</th>
-        <td>ip错误</td>
+        <td>ip error</td>
     </tr>
     <tr>
         <th>204</th>
-        <td>无效的用户</td>
+        <td>Invalid user</td>
     </tr>
     <tr>
         <th>205</th>
-        <td>转出账户错误</td>
+        <td>Transfer out account error</td>
     </tr>
     <tr>
         <th>206</th>
-        <td>转入账户错误</td>
+        <td>Transfer in account error</td>
     </tr>
     <tr>
         <th>207</th>
