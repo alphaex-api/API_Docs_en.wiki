@@ -67,7 +67,7 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>1 Purchase with limit price 2 Sell with limit price 3 Purchase with market price　4 Sell with market price</td>
+        <td>1 Buy with limit price 2 Sell with limit price 3 Buy with market price　4 Sell with market price</td>
     </tr>
     <tr>
         <th>order_price</th>
@@ -75,7 +75,7 @@
     </tr>
     <tr>
         <th>order_amount</th>
-        <td>Order amount(Purchase with market price, represent purchase amount)</td>
+        <td>Order amount(Buy with market price, represent purchase amount)</td>
     </tr>
     <tr>
         <th>processed_price</th>
@@ -83,7 +83,7 @@
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>Number of completed(Purchase with market price, represent transaction amount)</td>
+        <td>Number of completed(Buy with market price, represent transaction amount)</td>
     </tr>
     <tr>
         <th>vot</th>
