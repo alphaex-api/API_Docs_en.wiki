@@ -257,11 +257,11 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>140</th>
-        <td>提取比特币数量不能超过4位小数</td>
+        <td>Bitcoin withdraw can not be more than 4 decimal places</td>
     </tr>
     <tr>
         <th>141</th>
-        <td>提取莱特币数量不能超过4位小数</td>
+        <td>Litecoin withdraw can not be more than 4 decimal places</td>
     </tr>
     <tr>
         <th>201</th>
