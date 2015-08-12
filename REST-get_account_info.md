@@ -11,22 +11,22 @@
     <tbody>
     <tr>
         <th>method</th>
-        <td>必填</td>
+        <td>required</td>
         <td>请求的方法 get_account_info</td>
     </tr>
     <tr>
         <th>access_key</th>
-        <td>必填</td>
+        <td>required</td>
         <td>访问公匙</td>
     </tr>
     <tr>
         <th>created</th>
-        <td>必填</td>
+        <td>required</td>
         <td>请求时间 10位时间戳</td>
     </tr>
     <tr>
         <th>sign</th>
-        <td>必填</td>
+        <td>required</td>
         <td>MD5签名结果</td>
     </tr>
     <tr>
@@ -37,7 +37,7 @@
     </tr>
     <tr>
         <th>market</th>
-        <td>选填</td>
+        <td>optional</td>
         <td>此项不参与sign签名过程，交易市场(cny:人民币交易市场，usd:美元交易市场，默认是cny)</td>
     </tr>
     </tbody>
