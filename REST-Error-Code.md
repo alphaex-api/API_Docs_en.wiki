@@ -341,15 +341,15 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>305</th>
-            <td>资产异常，请联系客服</td>
+            <td>Abnormal assets, please contact customer service</td>
         </tr>
         <tr>
             <th>306</th>
-            <td>提现地址不存在</td>
+            <td>Withdrawals' address does not exists</td>
         </tr>
         <tr>
             <th>307</th>
-            <td>非安全认证提现地址</td>
+            <td>Non security authentication withdrawals' address</td>
         </tr>
         <tr>
             <th>308</th>
@@ -357,15 +357,15 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>309</th>
-            <td>单笔提现比特币超过1000个,莱特币超过10000个时，请先与客服人员或客户经理预约提现</td>
+            <td>Please contact customer service or customer manager to make an appointment when you want to make Bitcoin withdraw more than one thousand or Litecoin withdraw more than 10 thousand</td>
         </tr>
         <tr>
             <th>310</th>
-            <td>比特币最小提现额度为0.0100, 莱特币最小提现额度为0.1</td>
+            <td>Minimum Bitcoin withdraw is 0.0100, Minimum Litecoin withdraw is0.1</td>
         </tr>
         <tr>
             <th>311</th>
-            <td>低于提现手续费</td>
+            <td>Lower than withdraw fee</td>
         </tr>
         <tr>
             <th>312</th>
