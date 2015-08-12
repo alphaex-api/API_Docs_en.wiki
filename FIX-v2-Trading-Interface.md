@@ -241,15 +241,15 @@ Upon receiving a new order, the server reponds with the ACK/REJECT ExecutionRepo
 		</tr>
 	</tbody>
 </table>
-####2.5. OrderCancelRequest(F)-订单撤销请求消息
-用户需要撤销一个订单，需要发送撤销订单请求-OrderCancelRequest(F)消息。消息格式如下：
+####2.5. OrderCancelRequest(F)
+The Order Cancel Request(F) message requests the order cancelation.Information format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -257,40 +257,40 @@ Upon receiving a new order, the server reponds with the ACK/REJECT ExecutionRepo
 			<th rowspan="7">OrderCancelRequest(F)</th>
 			<th>ClOrdID</th>
 			<td>Y</td>
-			<td>新生成的ID号</td>
+			<td>Newly generated order ID</td>
 		</tr>
 		<tr>
 			<th>OrigClOrdID</th>
 			<td>Y</td>
-			<td>请求撤单的ID号</td>
+			<td>Requested cancelation ID</td>
 		</tr>
 		<tr>
 			<th>Symbol</th>
 			<td>Y</td>
-			<td>btc/cny 或ltc/cny</td>
+			<td>btc/cny or ltc/cny</td>
 		</tr>
 		<tr>
 			<th>TransactTime</th>
 			<td>Y</td>
-			<td>撤销发送的时间</td>
+			<td>Requested cancelation time</td>
 		</tr>
 
 		<tr>
 			<th>Side</th>
 			<td>Y</td>
-			<td>1买入2卖出</td>
+			<td>1 buy  2 Sell</td>
 		</tr>
 	</tbody>
 </table>
-####2.6. OrderCancelReject(9)- 订单撤销请求返回消息
-服务器接受到客户端撤销订单请求，服务端将发送订单撤销请求返回消息，消息格式如下：
+####2.6. OrderCancelReject(9)
+The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) message which cannot be honored. Information format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -298,33 +298,33 @@ Upon receiving a new order, the server reponds with the ACK/REJECT ExecutionRepo
 			<th rowspan="6">OrderCancelReject(9)</th>
 			<th>ClOrdID</th>
 			<td>Y</td>
-			<td>请求ID</td>
+			<td>Requested cancelation ID</td>
 		</tr>
 		<tr>
 			<th>OrderID</th>
 			<td>Y</td>
-			<td>请求撤销的订单ID</td>
+			<td>Order reference number</td>
 		</tr>
 
 		<tr>
 			<th>OrigClOrdID</th>
 			<td>Y</td>
-			<td>请求撤销的订单ID</td>
+			<td>Requested cancelation ID</td>
 		</tr>
 		<tr>
 			<th>OrdStatus</th>
 			<td>Y</td>
-			<td>订单状态</td>
+			<td>Order status</td>
 		</tr>
 		<tr>
 			<th>TransactTime</th>
 			<td>Y</td>
-			<td>拒绝发送的时间</td>
+			<td>Rejection time</td>
 		</tr>
 		<tr>
 			<th>Text</th>
 			<td>N</td>
-			<td>备注</td>
+			<td>Remarks</td>
 		</tr>
 	</tbody>
 </table>
