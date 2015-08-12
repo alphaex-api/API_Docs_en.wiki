@@ -63,6 +63,6 @@
 [["20140417095000000",3297,3305,3290,3303,386.3926],...]
 ```
 
-日期时间date time，opening price开盘价，highest price最高价，lowest price最低价，closing price收盘价，trading volume成交量
+日期时间date time，开盘价opening price，最高价highest price，最低价lowest price，收盘价closing price，成交量trading volume
 ###Example：
 ![Market chart example](https://static.huobi.com/img/help/market_help_img1.png)
