@@ -11,7 +11,7 @@
     <tbody>
     <tr>
         <th>method</th>
-        <td>required/td>
+        <td>required</td>
         <td>Request method order_info</td>
     </tr>
     <tr>
