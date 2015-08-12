@@ -67,15 +67,15 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>1限价买　2限价卖　3市价买　4市价卖</td>
+        <td>1 Purchase with limit price 2 Sell with limit price 3 Purchase with market price　4 Sell with market price</td>
     </tr>
     <tr>
         <th>order_price</th>
-        <td>Order price/td>
+        <td>Order price</td>
     </tr>
     <tr>
         <th>order_amount</th>
-        <td>Order amount(市价买单，代表买入金额)</td>
+        <td>Order amount(Purchase with market price, represent purchase amount)</td>
     </tr>
     <tr>
         <th>processed_price</th>
@@ -83,23 +83,23 @@
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>已经完成的数量(市价买单，代表成交金额)</td>
+        <td>Number of completed(Purchase with market price, represent transaction amount)</td>
     </tr>
     <tr>
         <th>vot</th>
-        <td>交易额</td>
+        <td>Trading volume</td>
     </tr>
     <tr>
         <th>fee</th>
-        <td></td>
+        <td>Fee</td>
     </tr>
     <tr>
         <th>total</th>
-        <td>总交易额（only RMB exchange market will return）</td>
+        <td>Total trading volume（only RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>status</th>
-        <td>status　0未成交　1部分成交　2已完成　3已取消  4废弃 5异常 6部分成交已取消 7队列中</td>
+        <td>status　0 Not completed 1 Part of the transaction has completed　2 Completed 　3 Canceled 4 Abandoned 5 Abnormal 6 Part of the transaction has been canceled 7 waiting</td>
     </tr>
     </tbody>
 </table>
