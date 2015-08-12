@@ -51,7 +51,7 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 		<tr>
 			<th>AccReqID</th>
 			<td>N</td>
-			<td>消息请求ID</td>
+			<td>Account information request ID</td>
 		</tr>
 		<tr>
 			<th>Free_CNY</th>
