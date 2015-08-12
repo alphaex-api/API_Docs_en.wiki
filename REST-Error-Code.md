@@ -317,7 +317,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>214</th>
-        <td>机构账户不允许转账</td>
+        <td>Agency account is not allowed to transfer</td>
     </tr>
     <tr>
         <th>220</th>
@@ -325,19 +325,19 @@ All API method call will return JSON format of the associated error when the req
     </tr>
         <tr>
             <th>300</th>
-            <td>请使用POST提交请求</td>
+            <td>Please Submit POST for requests</td>
         </tr>
         <tr>
             <th>302</th>
-            <td>禁止提现</td>
+            <td>Withdrawals are not allowed</td>
         </tr>
         <tr>
             <th>303</th>
-            <td>No authority没有权限</td>
+            <td>No authority</td>
         </tr>
         <tr>
             <th>304</th>
-            <td>用户锁定</td>
+            <td>User locked</td>
         </tr>
         <tr>
             <th>305</th>
