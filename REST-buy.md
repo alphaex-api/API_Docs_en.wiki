@@ -57,7 +57,7 @@
     </tr>
     <tr>
         <th>trade_id</th>
-        <td></td>
+        <td>optional</td>
         <td>Not participate in the sign signature process, customize order number is digital number (up to 15 digits, and only)</td>
     </tr>
     <tr>
@@ -86,4 +86,3 @@
     </tr>
     </tbody>
 </table>
-
