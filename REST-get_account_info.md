@@ -1,5 +1,5 @@
 ##REST get_account_info 
-###Get personal assets information
+###Get Account Info
 <table class="table table-bordered">
     <thead>
     <tr>
