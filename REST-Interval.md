@@ -1,4 +1,4 @@
-##分时行情数据接口（K line）
+##Interval Chart（K line）
 `Currently only supports RMB spot`
 ###Data file：
 [BTC] `http://api.huobi.com/staticmarket/btc_kline_[period]_json.js`
