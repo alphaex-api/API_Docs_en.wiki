@@ -1,6 +1,6 @@
 ##2. Trading Interface
 ####2.1. AccountInfoRequest(Z1000)
-当发送Logon消息登录成功后，Huobi uses AccountInfoRequest(Z1000) to send request account information after logon succeeds. AccountInfoRequest(Z1000) is customized message type, which is specified by Huobi and can be extended by developers. 账户请求消息格式如下
+Huobi uses AccountInfoRequest(Z1000) to send request account information after logon succeeds. AccountInfoRequest(Z1000) is customized message type, which is specified by Huobi and can be extended by developers. 账户请求消息格式如下
 <table class="table table-bordered">
 	<thead>
 		<tr>
@@ -20,18 +20,18 @@
 		<tr>
 			<th>AccReqID</th>
 			<td>Y</td>
-			<td>本次请求账户请求ID</td>
+			<td>Account request ID</td>
 		</tr>
 		<tr>
 			<th>Symbol</th>
 			<td>Y</td>
-			<td>btc为比特币,ltc为莱特币</td>
+			<td>btc is Bitcoin,ltc is Litecoin</td>
 		</tr>
 
 	</tbody>
 </table>
-####2.2. AccountInfoResponse(Z1001)- 账户信息响应消息
-Fix服务端接收到AccountInfoRequest(Z1000)请求消息，Fix服务端，通过AccountInfoResponse (Z1001)将账户信息返回给客户端。返回的账户响应消息格式如下：
+####2.2. AccountInfoResponse(Z1001)
+Fix server receives the request through AccountInfoRequest(Z1000) and then echoes the account information back to the client through AccountInfoReponse(Z1001).返回的账户响应消息格式如下：
 <table class="table table-bordered">
 	<thead>
 		<tr>
@@ -783,4 +783,3 @@ HuobiOrderInfoResponse(Z1003)服务器接收到OrderStatusRequest(H)正常情况
 </tr>
 </tbody>
 </table>
-
