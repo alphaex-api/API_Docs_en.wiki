@@ -62,7 +62,7 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>1 purchase 2 sell</td>
+        <td>1 buy 2 sell</td>
     </tr>
     <tr>
         <th>order_price</th>
