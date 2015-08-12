@@ -1,15 +1,15 @@
-##1. Session management（会话管理）
+##1. Session management
 
-####1.1 Logon(A)-登录消息
+####1.1 Logon(A)
 
-客户端和服务端ssl握手成功后，建立通信通道后，客户端自动发送服务端第一条消息是LOGON(A)消息，消息格式如下：
+Logon(A) is the first message sent by client after session successfully established between server and client, format is below:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th width='20%'>是否必填</th>
+			<th>Tag</th>
+			<th>Field name</th>
+			<th width='20%'>Req'd</th>
 			<th>字段说明</th>
 		</tr>
 	</thead>
@@ -104,4 +104,3 @@
 		</tr>
 	</tbody>
 </table>
-
