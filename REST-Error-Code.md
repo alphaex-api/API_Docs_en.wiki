@@ -289,23 +289,23 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>207</th>
-        <td>转账金额有误</td>
+        <td>Transfer amount error</td>
     </tr>
     <tr>
         <th>208</th>
-        <td>转账出错</td>
+        <td>Transfer error</td>
     </tr>
     <tr>
         <th>209</th>
-        <td>人民币现货资产错误</td>
+        <td>Spot assets of RMB error</td>
     </tr>
     <tr>
         <th>210</th>
-        <td>美元现货资产错误</td>
+        <td>Spot assets of US dollars error</td>
     </tr>
     <tr>
         <th>211</th>
-        <td>可用资产不足</td>
+        <td>Insufficient available assets </td>
     </tr>
     <tr>
         <th>212</th>
