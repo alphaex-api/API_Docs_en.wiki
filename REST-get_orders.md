@@ -1,4 +1,4 @@
-##获取所有正在进行的委托（当前委托） 
+##Get all the processing orders(current order) 
 ###get_orders
 <table class="table table-bordered">
     <thead>
@@ -12,30 +12,30 @@
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>请求的方法 get_orders</td>
+        <td>Request method get_orders</td>
     </tr>
     <tr>
         <th>access_key</th>
-        <td>必填</td>
-        <td>访问密匙</td>
+        <td>required</td>
+        <td>Access key</td>
     </tr>
     <tr>
         <th>coin_type</th>
-        <td>必填</td>
+        <td>required</td>
         <td>币种 1 比特币 2 莱特币</td>
     </tr>
     <tr>
         <th>created</th>
-        <td>必填</td>
+        <td>required</td>
         <td>提交时间 10位时间戳</td>
     </tr>
     <tr>
         <th>sign</th>
-        <td>必填</td>
+        <td>required</td>
         <td>MD5 Signature result/td>
     </tr>
     <tr>
-        <th>加密实例</th>
+        <th>Encryption instance</th>
         <td colspan="2">sign =
             md5(access_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx&amp;coin_type=1&amp;created=1386844119&amp;method=get_orders&amp;secret_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx)
         </td>
@@ -82,4 +82,3 @@
     </tr>
     </tbody>
 </table>
-
