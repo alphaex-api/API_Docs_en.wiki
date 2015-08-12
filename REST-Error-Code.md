@@ -17,7 +17,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>2</th>
-        <td>RMB is not enough</td>
+        <td>Insufficient RMB</td>
     </tr>
     <tr>
         <th>5</th>
@@ -37,15 +37,15 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>9</th>
-        <td>US dollars is not enough</td>
+        <td>Insufficient US dollars</td>
     </tr>
     <tr>
         <th>10</th>
-        <td>Bitcoin is not enough</td>
+        <td>Insufficient Bitcoin</td>
     </tr>
     <tr>
 	    <th>11</th>
-	    <td>Litecoin is not enough</td>
+	    <td>Insufficient Litecoin</td>
     </tr>
     <tr>
         <th>26</th>
