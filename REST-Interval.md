@@ -1,4 +1,4 @@
-##Interval Chart（K line）
+##Interval Chart
 `Currently only supports RMB spot`
 ###Data file：
 [BTC] `http://api.huobi.com/staticmarket/btc_kline_[period]_json.js`
