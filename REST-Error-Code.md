@@ -309,11 +309,11 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>212</th>
-        <td>转入账户和转出账户不能为同一个账户</td>
+        <td>Transfer in account and transfer out account can not be the same account</td>
     </tr>
     <tr>
         <th>213</th>
-        <td>系统暂时不支持莱特币转账</td>
+        <td>System does not support Litecoin transfers for now</td>
     </tr>
     <tr>
         <th>214</th>
@@ -321,7 +321,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>220</th>
-        <td>莱特币交易不能超过20000个</td>
+        <td>Litecoin transactions can not be more than 20 thousand</td>
     </tr>
         <tr>
             <th>300</th>
