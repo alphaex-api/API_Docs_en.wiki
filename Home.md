@@ -25,7 +25,7 @@
 * Candlestick Chart [`Candlestick-Chart`](REST-Candlestick-Chart)<br>
 * Order Book And Filled Orders [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
 
-##FIX行情交易API（V2）
+##FIX Market API V2
 * 火币FIX API简介[`General`](FIX-v2-General)<br>
 * 会话管理 [`Session`](FIX-v2-Session)<br>
 * 交易接口 [`Trading Interface`](FIX-v2-Trading Interface)<br>
