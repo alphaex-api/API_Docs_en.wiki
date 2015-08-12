@@ -57,7 +57,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>38</th>
-        <td>Cancellation of entrust is failed</td>
+        <td>Cancellation of order is failed</td>
     </tr>
     <tr>
         <th>39</th>
