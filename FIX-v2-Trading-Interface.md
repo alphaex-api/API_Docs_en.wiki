@@ -329,15 +329,15 @@ The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) mes
 	</tbody>
 </table>
 
-####2.7. Order Mass Status Request(AF)-批量订单状态查询消息
-客户端发送Order Mass Status Request(AF)-订单状态查询消息，服务端将以增量的方式，返回用户当前有效的委托订单。
+####2.7. Order Mass Status Request(AF)
+Order Mass Status Request(AF) message is used for requesting and echoing back the order status incrementally.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -350,25 +350,25 @@ The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) mes
 		<tr>
 			<th>MassStatusReqID</th>
 			<td>Y</td>
-			<td>请求ID</td>
+			<td>Request ID</td>
 		</tr>
 		<tr>
 			<th>MassStatusReqType</th>
 			<td>Y</td>
-			<td>批量请求的状态范围</td>
+			<td>Specifies the scope of the mass status request.</td>
 		</tr>
 
 	</tbody>
 </table>
-####2.8. Execution Report(8)-报告订单状态消息
-当客户端请求订单状态时，服务器端通过Execution Report(8) 返回订单报告的详细信息。消息格式如下：
+####2.8. Execution Report(8)
+Server echoes back detailed Execution Report(8) message if request received. Information format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -381,37 +381,37 @@ The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) mes
 		<tr>
 			<th>CIOrdID</th>
 			<td>Y</td>
-			<td>提交委托单初始值</td>
+			<td>Submit order original value</td>
 		</tr>
 		<tr>
 			<th>OrderID</th>
 			<td>Y</td>
-			<td>订单号</td>
+			<td>Order reference number</td>
 		</tr>
 		<tr>
 			<th>AvgPx</th>
 			<td>Y</td>
-			<td>均价</td>
+			<td>Average price</td>
 		</tr>
 		<tr>
 			<th>CumQty</th>
 			<td>Y</td>
-			<td>到订单取消时总计执行数量</td>
+			<td>Total executed quantity</td>
 		</tr>
 		<tr>
 			<th>OrderQty</th>
 			<td>Y</td>
-			<td>初始订单量</td>
+			<td>Quantity of the original order</td>
 		</tr>
 		<tr>
 			<th>OrdType</th>
 			<td>Y</td>
-			<td>复制初始订单的值</td>
+			<td>Mirrors the value from the original order</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>Y</td>
-			<td>买卖方<br>
+			<td>Method<br>
 				1=Buy<br>
 				2=Sell
 			</td>
@@ -419,54 +419,54 @@ The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) mes
 		<tr>
 			<th>OrdStatus</th>
 			<td>Y</td>
-			<td>订单状态</td>
+			<td>Order status</td>
 		</tr>
 		<tr>
 			<th>Price</th>
 			<td>N</td>
-			<td>价格</td>
+			<td>Price</td>
 		</tr>
 		<tr>
 			<th>TransactTime</th>
 			<td>N</td>
-			<td>执行报告时间</td>
+			<td>Report time</td>
 		</tr>
 		<tr>
 			<th>ExecID</th>
 			<td>N</td>
-			<td>执行消息标识</td>
+			<td>Executed message identifier</td>
 		</tr>
 		<tr>
 			<th>ExecType</th>
 			<td>Y</td>
-			<td>报告描述</td>
+			<td>Report description</td>
 		</tr>
 		<tr>
 			<th>LeavesQty</th>
 			<td>Y</td>
-			<td>执行的数量</td>
+			<td>Executed amount</td>
 		</tr>
 		<tr>
 			<th>TotNumReports</th>
 			<td>Y</td>
-			<td>报告的总数量</td>
+			<td>Amount of report</td>
 		</tr>
 		<tr>
 			<th>Text</th>
 			<td>N</td>
-			<td>备注</td>
+			<td>Remarks</td>
 		</tr>
 	</tbody>
 </table>
-####2.9 OrderStatusRequest(H)-单笔订单状态查询消息
-客户端发OrderStatusRequest(H)-单笔订单状态查询消息，服务端返回指定的订单信息。
+####2.9 OrderStatusRequest(H)
+Client send OrderStatusRequest(H), Server echoes the single detailed order status if request received.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -480,30 +480,30 @@ The Order Cancel Reject(9) is issued upon receipt of Order Cancel Request(F) mes
 		<tr>
 			<th>ClOrdID</th>
 			<td>Y</td>
-			<td>需查询的订单ID</td>
+			<td>Order ID</td>
 		</tr>
 		<tr>
 			<th>Symbol</th>
 			<td>Y</td>
-			<td>btc比特币ltc莱特币</td>
+			<td>BTC/LTC</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>Y</td>
-			<td>1买入2卖出</td>
+			<td>1buy 2sell</td>
 		</tr>
 
 	</tbody>
 </table>
-####2.10	HuobiOrderInfoResponse(Z1003)-单笔订单状态查询返回结果
-HuobiOrderInfoResponse(Z1003)服务器接收到OrderStatusRequest(H)正常情况下的返回结果。
+####2.10	HuobiOrderInfoResponse(Z1003)
+Results can be echoed back if request received.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th width='20%'>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th width='20%'>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -511,57 +511,57 @@ HuobiOrderInfoResponse(Z1003)服务器接收到OrderStatusRequest(H)正常情况
 			<th rowspan="11">HuobiOrderInfoResponse(Z1003)</th>
 			<th>Symbol</th>
 			<td>N</td>
-			<td>btc比特币ltc莱特币</td>
+			<td>BTC/LTC</td>
 		</tr>
 		<tr>
 			<th>OrderID</th>
 			<td>Y</td>
-			<td>查询的订单ID</td>
+			<td>Order ID</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>N</td>
-			<td>1买入2卖出</td>
+			<td>1 buy  2 sell</td>
 		</tr>
 		<tr>
 			<th>Price</th>
 			<td>Y</td>
-			<td>价格</td>
+			<td>price</td>
 		</tr>
 		<tr>
 			<th>OrdStatus</th>
 			<td>Y</td>
-			<td>订单状态(0未成交　1部分成交　2已完成　4已取消)</td>
+			<td>Order status(0 Uncompleted 1 Partially completed 2 completed 4 Cancelled)</td>
 		</tr>
 		<tr>
 			<th>Quantity</th>
 			<td>Y</td>
-			<td>订单数量</td>
+			<td>Order amount</td>
 		</tr>
 		<tr>
 			<th>ProcessedPrice</th>
 			<td>Y</td>
-			<td>成交平均价格</td>
+			<td>Average price</td>
 		</tr>
 		<tr>
 			<th>ProcessedAmount</th>
 			<td>Y</td>
-			<td>已经完成的数量</td>
+			<td>Processed Amount</td>
 		</tr>
 		<tr>
 			<th>Vot</th>
 			<td>Y</td>
-			<td>交易额</td>
+			<td>Volume</td>
 		</tr>
 		<tr>
 			<th>Fee</th>
 			<td>Y</td>
-			<td>手续费</td>
+			<td>Fee</td>
 		</tr>
 		<tr>
 			<th>Total</th>
 			<td>Y</td>
-			<td>总交易额</td>
+			<td>Total volume</td>
 		</tr>
 	</tbody>
 </table>
