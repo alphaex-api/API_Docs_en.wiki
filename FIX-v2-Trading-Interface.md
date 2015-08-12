@@ -1,13 +1,13 @@
-##2. Trading Interface(交易接口)
-####2.1. AccountInfoRequest(Z1000)- 获取账户信息消息
-当发送Logon消息登录成功后，需要使用AccountInfoRequest(Z1000)发送请求账户信息，AccountInfoRequest(Z1000)为火币自定义消息类型，需要开发者扩充该消息类型。账户请求消息格式如下
+##2. Trading Interface
+####2.1. AccountInfoRequest(Z1000)
+当发送Logon消息登录成功后，Huobi uses AccountInfoRequest(Z1000) to send request account information after logon succeeds. AccountInfoRequest(Z1000) is customized message type, which is specified by Huobi and can be extended by developers. 账户请求消息格式如下
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -783,5 +783,4 @@ HuobiOrderInfoResponse(Z1003)服务器接收到OrderStatusRequest(H)正常情况
 </tr>
 </tbody>
 </table>
-
 
