@@ -1,42 +1,42 @@
-##买入(市价单) 
+##Buy(market price order) 
 ###buy_market
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>填写类型</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Fill type</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>method</th>
-        <td>必填</td>
-        <td>请求的方法 buy_market</td>
+        <td>required</td>
+        <td>Request method buy_market</td>
     </tr>
     <tr>
         <th>access_key</th>
-        <td>必填</td>
-        <td>访问密匙</td>
+        <td>required</td>
+        <td>Access key</td>
     </tr>
     <tr>
         <th>coin_type</th>
-        <td>必填</td>
+        <td>required</td>
         <td>币种 1 比特币 2 莱特币</td>
     </tr>
     <tr>
         <th>amount</th>
-        <td>必填</td>
+        <td>required</td>
         <td>买入金额</td>
     </tr>
     <tr>
         <th>created</th>
-        <td>必填</td>
+        <td>required</td>
         <td>提交时间 10位时间戳</td>
     </tr>
     <tr>
         <th>sign</th>
-        <td>必填</td>
+        <td>required</td>
         <td>MD5签名结果</td>
     </tr>
     <tr>
