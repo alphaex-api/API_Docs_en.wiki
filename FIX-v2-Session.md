@@ -2,7 +2,7 @@
 
 ####1.1 Logon(A)
 
-Logon(A) is the first message sent by client after session successfully established between server and client, format is below:
+Logon(A) is the first message sent by client after session successfully established between server and client, format is as follows:
 
 <table class="table table-bordered">
 	<thead>
