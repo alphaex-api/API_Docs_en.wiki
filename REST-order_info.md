@@ -1,23 +1,23 @@
-##获取委托详情 
+##Get order detailed information 
 ###order_info
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>填写类型</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Fill type/th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>method</th>
-        <td>必填</td>
-        <td>请求的方法 order_info</td>
+        <td>required/td>
+        <td>Request method order_info</td>
     </tr>
     <tr>
         <th>access_key</th>
-        <td>必填</td>
-        <td>访问密匙</td>
+        <td>required</td>
+        <td>Access key</td>
     </tr>
     <tr>
         <th>coin_type</th>
