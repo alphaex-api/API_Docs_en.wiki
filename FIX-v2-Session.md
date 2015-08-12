@@ -38,16 +38,16 @@ Logon(A) is the first message sent by client after session successfully establis
 		</tr>
 	</tbody>
 </table>
-####1.2 Logout(5)-退出消息
-如果服务器验证客户端用户身份非法，服务端将发送Logout消息给客户端，或者客户端请求退出，需要向服务端发送Logout请求消息。否则认为是任何方式将Socket连接关闭，视为非法关闭。
+####1.2 Logout(5)
+If server side authenticates the request from client is illegal, a logout message will be sent to request the client to terminate the session. Closing connections in any other way is considered abnormal behavior.
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -55,24 +55,24 @@ Logon(A) is the first message sent by client after session successfully establis
 			<th rowspan="2">Logout(5)</th>
 			<th>Text</th>
 			<td>N</td>
-			<td>文本说明注销的原因</td>
+			<td>Specify the logout reason by text</td>
 		</tr>
 		<tr>
 			<th>LogoutReason</th>
 			<td>N</td>
-			<td>声明注销的原因的类型</td>
+			<td>Indicates logout reason type</td>
 		</tr>
 	</tbody>
 </table>
-####1.3 HeartBeat(0)- 心跳消息
-当客户端和服务端建立Session通道后，如果FIX两端有一方，在[HeartBtInt]心跳频率内，未收发消息，则发送一个TestQuest(1)请求，如果对方任然未回复，则认为Session通道已断开。
+####1.3 HeartBeat(0)
+When either end of a FIX connection has not sent or received any data for [HeartBtInt] seconds, it will transmit a Heartbeat(0) message. When either end of a FIX connection has not received any data for [HeartBtInt] seconds, it will transmit a Test Request Message(1). If there is still no response, the session will be considered lost and corrective action will be initiated.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -80,19 +80,19 @@ Logon(A) is the first message sent by client after session successfully establis
 			<th rowspan="1">HeartBeat(0)</th>
 			<th>TextReqID</th>
 			<td>N</td>
-			<td>HeartBeat请求ID</td>
+			<td>HeartBeat request ID</td>
 		</tr>
 	</tbody>
 </table>
-####1.4	 ResendRequest(2)- 重发请求消息
-如果检测到消息间隙，不是期望值的时候，会调用Resend Request消息重新请求。
+####1.4	 ResendRequest(2)
+If the message gap is detected, Resend Request will be called to request again if it is not the expected value.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
