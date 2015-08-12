@@ -100,7 +100,7 @@ If the message gap is detected, Resend Request will be called to request again i
 			<th rowspan="1">ResendRequest(2)</th>
 			<th>TextReqID</th>
 			<td>N</td>
-			<td>ResendRequest请求ID</td>
+			<td>ResendRequest ID</td>
 		</tr>
 	</tbody>
 </table>
