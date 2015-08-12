@@ -83,7 +83,7 @@
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>Number of completed(Buy with market price, represent transaction amount)</td>
+        <td>Number of completed order(Buy with market price, represent transaction amount)</td>
     </tr>
     <tr>
         <th>vot</th>
