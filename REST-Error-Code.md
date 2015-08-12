@@ -401,7 +401,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>320</th>
-            <td>机构账户不允许提现</td>
+            <td>Agency account's Withdrawals are not allowed</td>
         </tr>
     </tbody>
 </table>
