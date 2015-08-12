@@ -10,7 +10,7 @@ Logon(A) is the first message sent by client after session successfully establis
 			<th>Tag</th>
 			<th>Field name</th>
 			<th width='20%'>Req'd</th>
-			<th>字段说明</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -18,23 +18,23 @@ Logon(A) is the first message sent by client after session successfully establis
 			<th rowspan="4">Logon(A)</th>
 			<th>HeartBtInt</th>
 			<td>Y</td>
-			<td>心跳频率;心跳消息的时间间隔应当在每一个消息发送后复位，即发送一个消息后，在间隔给定的时间内无其它消息发送则发送一个心跳消息
+			<td>Heartbeats rate; The time interval for a heartbeat message should be reset after each message is sent, that is after sending a message, no other message is sent in a given time interval.
 			</td>
 		</tr>
 		<tr>
 			<th>ResetSeqNumFlag</th>
 			<td>N</td>
-			<td>声明序号是否重置</td>
+			<td>Indicates whether serial number is reset or not.</td>
 		</tr>
 		<tr>
 			<th>Username</th>
 			<td>Y</td>
-			<td>accessKey（需要上官网申请）</td>
+			<td>accessKey（Application needed on huobi.com）</td>
 		</tr>
 		<tr>
 			<th>Password</th>
 			<td>Y</td>
-			<td>secretKey（需要上官网申请）</td>
+			<td>secretKey（Application needed on huobi.com）</td>
 		</tr>
 	</tbody>
 </table>
