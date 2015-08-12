@@ -42,58 +42,58 @@
     </tr>
     </tbody>
 </table>
-####返回结果
+####Return to  the result
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>total</th>
-        <td>总资产折合</td>
+        <td>Total assets</td>
     </tr>
     <tr>
         <th>net_asset</th>
-        <td>净资产折合</td>
+        <td>Net asset</td>
     </tr>
     <tr>
         <th>available_cny_display</th>
-        <td>可用人民币（美元交易市场返回available_usd_display）</td>
+        <td>Available RMB（USD exchange market returns available_usd_display）</td>
     </tr>
     <tr>
         <th>available_btc_display</th>
-        <td>可用比特币</td>
+        <td>Available Bitcoin</td>
     </tr>
     <tr>
         <th>available_ltc_display</th>
-        <td>可用莱特币（只有人民币交易市场才会返回）</td>
+        <td>Available Litecoin（only RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>frozen_cny_display</th>
-        <td>冻结人民币（美元交易市场返回frozen_usd_display）</td>
+        <td>Forzen RMB（USD exchange market returns frozen_usd_display）</td>
     </tr>
     <tr>
         <th>frozen_btc_display</th>
-        <td>冻结比特币</td>
+        <td>Forzen Bitcoin</td>
     </tr>
     <tr>
         <th>frozen_ltc_display</th>
-        <td>冻结莱特币（只有人民币交易市场才会返回）</td>
+        <td>Forzen Litecoin（only RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>loan_cny_display</th>
-        <td>申请人民币数量（美元交易市场返回loan_usd_display）</td>
+        <td>Application for the amount of RMB（SD exchange market returns loan_usd_display）</td>
     </tr>
     <tr>
         <th>loan_btc_display</th>
-        <td>申请比特币数量</td>
+        <td>Application for the amount of Bitcoin</td>
     </tr>
     <tr>
         <th>loan_ltc_display</th>
-        <td>申请莱特币数量（只有人民币交易市场才会返回）</td>
+        <td>Application for the amount of Litecoin（only RMB exchange market will return）</td>
     </tr>
     </tbody>
 </table>
