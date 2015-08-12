@@ -35,10 +35,10 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -56,7 +56,7 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 		<tr>
 			<th>Free_CNY</th>
 			<td>N</td>
-			<td>可用人民币</td>
+			<td>Available CNY</td>
 		</tr>
 		<tr>
 			<th>Free_BTC</th>
