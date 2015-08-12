@@ -49,7 +49,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>26</th>
-        <td>The entrust does not exists</td>
+        <td>The order does not exists</td>
     </tr>
     <tr>
         <th>34</th>
@@ -69,15 +69,15 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>41</th>
-        <td>The entrust has ended, can not be canceled or modified</td>
+        <td>The order has ended, can not be canceled or modified</td>
     </tr>
     <tr>
         <th>42</th>
-        <td>The entrust has been canceled, can not be canceled or modified<</td>
+        <td>The order has been canceled, can not be canceled or modified<</td>
     </tr>
     <tr>
         <th>43</th>
-        <td>The entrust has finished all transactions, can not be canceled or modified</td>
+        <td>The order has finished all transactions, can not be canceled or modified</td>
     </tr>
     <tr>
         <th>48</th>
