@@ -3,15 +3,15 @@
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>填写类型</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Fill type</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>method</th>
-        <td>必填</td>
+        <td>required</td>
         <td>请求的方法 get_orders</td>
     </tr>
     <tr>
@@ -32,7 +32,7 @@
     <tr>
         <th>sign</th>
         <td>必填</td>
-        <td>MD5签名结果</td>
+        <td>MD5 Signature result/td>
     </tr>
     <tr>
         <th>加密实例</th>
