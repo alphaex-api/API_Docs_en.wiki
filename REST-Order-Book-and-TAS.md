@@ -1,33 +1,33 @@
-##买卖盘实时成交数据
-`目前只支持人民币现货`
-###数据文件：
+##Order Book And TAS
+`Currently only supports RMB spot`
+###Data file：
 [BTC] `http://api.huobi.com/staticmarket/detail_btc_json.js`
 
 [LTC] `http://api.huobi.com/staticmarket/detail_ltc_json.js`
 
-###数据格式:(json)：
+###Data format:(json)：
 ```javascript
 {
-  amount: 63165 //成交量
-  level: 86.999 //涨幅
-  buys: Array[10] //买10
-  p_high: 4410 //最高
-  p_last: 4275 &nbsp;//收盘价
-  p_low: 4250 //最低
-  p_new: 4362 //最新
-  p_open: 4275 //开盘
-  sells: Array[10] //卖10
-  top_buy: Array[5] //买5
-  top_sell: Object //卖5 
-  total: 273542407.24361 //总量（人民币） 
-  trades: Array[15] //实时成交
+  amount: 63165 //amount
+  level: 86.999 //increase
+  buys: Array[10] //buy 1o
+  p_high: 4410 //highest
+  p_last: 4275 &nbsp;//closing price
+  p_low: 4250 //lowest
+  p_new: 4362 //newest
+  p_open: 4275 //open
+  sells: Array[10] //sell10
+  top_buy: Array[5] //buy5
+  top_sell: Object //sell5 
+  total: 273542407.24361 //total amount（RMB） 
+  trades: Array[15] //Real-time transaction
 }
 ```
 
-买卖盘用例：
+Order example：
 
-![买卖盘用例](https://static.huobi.com/img/help/market_help_img3.png)
+![order example](https://static.huobi.com/img/help/market_help_img3.png)
 
-实时成交用例:
+Transaction example:
 
-![实时成交用例](https://static.huobi.com/img/help/market_help_img4.png)
+![transaction example](https://static.huobi.com/img/help/market_help_img4.png)
