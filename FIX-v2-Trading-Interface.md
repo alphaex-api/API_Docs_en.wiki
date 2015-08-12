@@ -61,40 +61,40 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 		<tr>
 			<th>Free_BTC</th>
 			<td>N</td>
-			<td>可用比特币</td>
+			<td>Available Bitcoin</td>
 		</tr>
 		<tr>
 			<th>Free_LTC</th>
 			<td>N</td>
-			<td>可用莱特币</td>
+			<td>Available Litecoin</td>
 		</tr>
 		<tr>
 			<th>Freezed_CNY</th>
 			<td>N</td>
-			<td>冻结人民币</td>
+			<td>Frozen CNY</td>
 		</tr>
 		<tr>
 			<th>Freezed_BTC</th>
 			<td>N</td>
-			<td>冻结BTC</td>
+			<td>Frozen Bitcoin</td>
 		</tr>
 		<tr>
 			<th>Freezed_LTC</th>
 			<td>N</td>
-			<td>冻结LTC</td>
+			<td>Frozen Litecoin</td>
 		</tr>
 	</tbody>
 </table>
 
-####2.3. NewOrderSingle(D)- 创建订单请求消息</b>
-当发送Logon消息登录成功后，创建订单NewOrderSingle(D) 消息请求格式如下：
+####2.3. NewOrderSingle(D)
+Create new order through NewOrderSingle(D) when Logon succeeds. Information request format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -107,30 +107,30 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 		<tr>
 			<th>ClOrdID</th>
 			<td>Y</td>
-			<td>订单号</td>
+			<td>Order reference number</td>
 		</tr>
 		<tr>
 			<th>MinQty</th>
 			<td>Y</td>
-			<td>订单数据量</td>
+			<td>Order amount</td>
 		</tr>
 		<tr>
 			<th>OrdType</th>
 			<td>Y</td>
-			<td>订单类型：<br>
-				1=Market(市价)<br>
-				2=Limit (限价)
+			<td>Order type:<br>
+				1=Market<br>
+				2=Limit
 			</td>
 		</tr>
 		<tr>
 			<th>Price</th>
 			<td>Y</td>
-			<td>价格</td>
+			<td>Price</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>Y</td>
-			<td>买卖方<br>
+			<td>Method<br>
 				1=Buy<br>
 				2=Sell
 			</td>
@@ -138,30 +138,30 @@ Fix server receives the request through AccountInfoRequest(Z1000) and then echoe
 		<tr>
 			<th>Symbol</th>
 			<td>Y</td>
-			<td>btc/cny 或ltc/cny</td>
+			<td>btc/cny or ltc/cny</td>
 		</tr>
 		<tr>
 			<th>TransactTime</th>
 			<td>Y</td>
-			<td>订单请求时间</td>
+			<td>Request time</td>
 		</tr>
 
 		<tr>
 			<th>OrdType</th>
 			<td>Y</td>
-			<td>订单类型</td>
+			<td>Order Type</td>
 		</tr>
 	</tbody>
 </table>
-####2.4. ACK/REJECT-ExecutionReport(8)-执行报告信息</b>
-FiX服务端接收到NewOrderSingle(D)消息后，会返回给客户端一个ACK/REJECT（确认或者拒绝）ExecutionReport(8)（执行报告信息）。消息格式如下所示：
+####2.4. ACK/REJECT-ExecutionReport(8)
+Upon receiving a new order, the server reponds with the ACK/REJECT ExecutionReport(8) message communicating whether the order was accepted or rejected.Information format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th width='20%'>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th width='20%'>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -174,27 +174,27 @@ FiX服务端接收到NewOrderSingle(D)消息后，会返回给客户端一个ACK
 		<tr>
 			<th>ClOrdID</th>
 			<td>Y</td>
-			<td>下单时用户请求的订单号</td>
+			<td>Order reference number</td>
 		</tr>
 		<tr>
 			<th>MinQty</th>
 			<td>Y</td>
-			<td>订单数据量</td>
+			<td>Order amount</td>
 		</tr>
 		<tr>
 			<th>OrderID</th>
 			<td>Y</td>
-			<td>火币网生成的订单ID</td>
+			<td>Huobi.com Order ID</td>
 		</tr>
 		<tr>
 			<th>Price</th>
 			<td>N</td>
-			<td>价格</td>
+			<td>Price</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>Y</td>
-			<td>买卖方<br>
+			<td>Method<br>
 				1=Buy<br>
 				2=Sell
 			</td>
@@ -207,37 +207,37 @@ FiX服务端接收到NewOrderSingle(D)消息后，会返回给客户端一个ACK
 		<tr>
 			<th>TransactTime</th>
 			<td>Y</td>
-			<td>订单请求时间</td>
+			<td>Request time</td>
 		</tr>
 		<tr>
 			<th>ExecType</th>
 			<td>Y</td>
-			<td>执行结果(如果是NEW表示执行成功，如果是REJECTED表示执行失败)</td>
+			<td>Result(NEW for success, REJECT for failed)</td>
 		</tr>
 		<tr>
 			<th>ExecID</th>
 			<td>Y</td>
-			<td>执行标识(如果执行失败包含错误码)</td>
+			<td>Executed mark(Error code will be contained if failed</td>
 		</tr>
 		<tr>
 			<th>OrdStatus</th>
 			<td>Y</td>
-			<td>订单状态</td>
+			<td>Order status</td>
 		</tr>
 		<tr>
 			<th>LeavesQty</th>
 			<td>Y</td>
-			<td>完成订单数</td>
+			<td>Quantity of completed orders</td>
 		</tr>
 		<tr>
 			<th>CumQty</th>
 			<td>Y</td>
-			<td>订单数</td>
+			<td>Order quantity</td>
 		</tr>
 		<tr>
 			<th>AvgPx</th>
 			<td>Y</td>
-			<td>平均价</td>
+			<td>Average price</td>
 		</tr>
 	</tbody>
 </table>
