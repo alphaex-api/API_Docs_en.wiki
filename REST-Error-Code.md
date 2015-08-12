@@ -333,7 +333,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>303</th>
-            <td>没有权限</td>
+            <td>No authority没有权限</td>
         </tr>
         <tr>
             <th>304</th>
@@ -353,7 +353,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>308</th>
-            <td>余额不足</td>
+            <td>Insufficient balance</td>
         </tr>
         <tr>
             <th>309</th>
@@ -381,7 +381,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>315</th>
-            <td>用户信息不正确</td>
+            <td>User information error</td>
         </tr>
         <tr>
             <th>316</th>
@@ -389,7 +389,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>317</th>
-            <td>系统繁忙</td>
+            <td>System is too busy</td>
         </tr>
         <tr>
             <th>318</th>
