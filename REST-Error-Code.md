@@ -369,15 +369,15 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>312</th>
-            <td>超过当日累计</td>
+            <td>Beyond daily amount</td>
         </tr>
         <tr>
             <th>313</th>
-            <td>提币地址错误</td>
+            <td>Withdrawals' address error</td>
         </tr>
         <tr>
             <th>314</th>
-            <td>提币记录不存在</td>
+            <td>Withdrawals' record does not exists</td>
         </tr>
         <tr>
             <th>315</th>
@@ -385,7 +385,7 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>316</th>
-            <td>该笔提现不能被取消</td>
+            <td>This withdrawals can not be canceled</td>
         </tr>
         <tr>
             <th>317</th>
@@ -393,15 +393,15 @@ All API method call will return JSON format of the associated error when the req
         </tr>
         <tr>
             <th>318</th>
-            <td>未达到提现的安全标准</td>
+            <td>Unable to meet the requirements of withdrawals' security standards</td>
         </tr>
         <tr>
             <th>319</th>
-            <td>提币次数过多</td>
+            <td>Reach the limit of withdrawals' times</td>
         </tr>
         <tr>
             <th>320</th>
-            <td>Agency account's Withdrawals are not allowed</td>
+            <td>Agency account's withdrawals are not allowed</td>
         </tr>
     </tbody>
 </table>
