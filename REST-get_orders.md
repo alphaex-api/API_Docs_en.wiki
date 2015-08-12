@@ -66,7 +66,7 @@
     </tr>
     <tr>
         <th>order_price</th>
-        <td>委托价格</td>
+        <td>Order price</td>
     </tr>
     <tr>
         <th>order_amount</th>
