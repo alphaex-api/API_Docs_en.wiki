@@ -1,5 +1,5 @@
 ##REST get_account_info 
-###Get Account Info
+###Get Account Information
 <table class="table table-bordered">
     <thead>
     <tr>
