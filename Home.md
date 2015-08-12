@@ -27,8 +27,8 @@
 
 ##FIX Market API V2
 * Huobi.com FIX API Brif[`General`](FIX-v2-General)<br>
-* 会话管理 [`Session`](FIX-v2-Session)<br>
-* 交易接口 [`Trading Interface`](FIX-v2-Trading Interface)<br>
+* Session management [`Session`](FIX-v2-Session)<br>
+* Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
 * 行情接口 [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
 * 异常返回消息[`FIX-v2-Reject`](FIX-v2-Reject)<br>
 * API参考实例 [`API-instances`](FIX-v2-API-instances)<br>
