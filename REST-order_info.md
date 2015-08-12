@@ -4,7 +4,7 @@
     <thead>
     <tr>
         <th>Field name</th>
-        <th>Fill type/th>
+        <th>Fill type</th>
         <th>Description</th>
     </tr>
     </thead>
