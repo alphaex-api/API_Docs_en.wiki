@@ -22,12 +22,12 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>币种 1 比特币 2 莱特币</td>
+        <td>Currency type 1 Bitcoin 2 Litecoin</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>提交时间 10位时间戳</td>
+        <td>Request time 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -42,27 +42,27 @@
     </tr>
     <tr>
         <th>market</th>
-        <td>选填</td>
-        <td>此项不参与sign签名过程，交易市场(cny:人民币交易市场，usd:美元交易市场，默认是cny)</td>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####返回结果
+####Return to  the result
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>id</th>
-        <td>委托订单id</td>
+        <td>Order id</td>
     </tr>
     <tr>
         <th>type</th>
-        <td>1买 2卖</td>
+        <td>1 purchase 2 sell</td>
     </tr>
     <tr>
         <th>order_price</th>
@@ -70,15 +70,15 @@
     </tr>
     <tr>
         <th>order_amount</th>
-        <td>委托数量</td>
+        <td>Order amount</td>
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>已经完成的数量</td>
+        <td>Processed amount</td>
     </tr>
     <tr>
         <th>order_time</th>
-        <td>委托时间</td>
+        <td>Order time</td>
     </tr>
     </tbody>
 </table>
