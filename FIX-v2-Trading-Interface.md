@@ -1,6 +1,6 @@
 ##2. Trading Interface
 ####2.1. AccountInfoRequest(Z1000)
-Huobi uses AccountInfoRequest(Z1000) to send request account information after logon succeeds. AccountInfoRequest(Z1000) is customized message type, which is specified by Huobi and can be extended by developers. 账户请求消息格式如下
+Huobi uses AccountInfoRequest(Z1000) to send request account information after logon succeeds. AccountInfoRequest(Z1000) is customized message type, which is specified by Huobi and can be extended by developers. Account request information is as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
@@ -31,7 +31,7 @@ Huobi uses AccountInfoRequest(Z1000) to send request account information after l
 	</tbody>
 </table>
 ####2.2. AccountInfoResponse(Z1001)
-Fix server receives the request through AccountInfoRequest(Z1000) and then echoes the account information back to the client through AccountInfoReponse(Z1001).返回的账户响应消息格式如下：
+Fix server receives the request through AccountInfoRequest(Z1000) and then echoes the account information back to the client through AccountInfoReponse(Z1001).Account response information format is as follows: 
 <table class="table table-bordered">
 	<thead>
 		<tr>
