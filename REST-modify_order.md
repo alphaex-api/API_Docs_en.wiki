@@ -57,7 +57,7 @@
     </tr>
     <tr>
         <th>market</th>
-        <td>选填</td>
+        <td>optional</td>
         <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
     </tr>
     </tbody>
