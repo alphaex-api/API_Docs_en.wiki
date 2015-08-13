@@ -1,7 +1,7 @@
 ## Error Code
 `When sign is generated, the parameters of the encryption are sorted according to A-Z`
 
-All API method call will return JSON format of the associated error when the request is failed or you encounter an unknown error.
+All API method call will return JSON format of the associated error when request fails or unexpected errors exist.
 
 <table class="table table-bordered">
     <thead>
@@ -73,7 +73,7 @@ All API method call will return JSON format of the associated error when the req
     </tr>
     <tr>
         <th>42</th>
-        <td>The order has been canceled, can not be canceled or modified<</td>
+        <td>The order has been canceled, can not be canceled or modified</td>
     </tr>
     <tr>
         <th>43</th>
