@@ -566,9 +566,9 @@ Results can be echoed back if request received.
 	</tbody>
 </table>
 
-###错误代码
+###Error Code
 
-所有 API 方法调用在请求失败或遇到未知错误时会返回相关错误的JSON格式。
+All API method call will return JSON format of the associated error when request fails or unexpected errors exist.
 <table class="table table-bordered">
 <thead>
 <tr>
@@ -579,147 +579,147 @@ Results can be echoed back if request received.
 <tbody>
 <tr>
 	<th>1</th>
-	<td>服务器错误</td>
+	<td>Server error</td>
 </tr>
 <tr>
 	<th>2</th>
-	<td>没有足够的人民币</td>
+	<td>Insufficient RMB</td>
 </tr>
 <tr>
 	<th>3</th>
-	<td>交易已经开始，不能再次开始</td>
+	<td>Restart failed</td>
 </tr>
 <tr>
 	<th>4</th>
-	<td>交易已经结束</td>
+	<td>Trade over</td>
 </tr>
 <tr>
 	<th>5</th>
-	<td>账户锁定</td>
+	<td>Account locked</td>
 </tr>
 <tr>
 	<th>10</th>
-	<td>没有足够的比特币</td>
+	<td>Insufficient Bitcoin</td>
 </tr>
 <tr>
 	<th>11</th>
-	<td>没有足够的莱特币</td>
+	<td>Insufficient Litecoin</td>
 </tr>
 <tr>
 	<th>26</th>
-	<td>该委托不存在</td>
+	<td>The order does not exists</td>
 </tr>
 <tr>
 	<th>32</th>
-	<td>金额不足，无法交易或提现</td>
+	<td>Not enough balance, unable to trade or withdraw</td>
 </tr>
 <tr>
 	<th>41</th>
-	<td>该委托已经结束，不能修改</td>
+	<td>The order has ended, can not be modified</td>
 </tr>
 <tr>
 	<th>42</th>
-	<td>该委托已经被取消，不能修改</td>
+	<td>The order has been canceled, can not be canceled or modified</td>
 </tr>
 <tr>
 	<th>44</th>
-	<td>交易价钱太低</td>
+	<td>Price is too low</td>
 </tr>
 <tr>
 	<th>45</th>
-	<td>交易价格太高</td>
+	<td>Price is too high</td>
 </tr>
 <tr>
 	<th>46</th>
-	<td>交易数目太少,最少数量0.001</td>
+	<td>Minimum amount is 0.001</td>
 </tr>
 <tr>
 	<th>47</th>
-	<td>交易数目太多</td>
+	<td>Exceed the limit amount</td>
 </tr>
 <tr>
 	<th>48</th>
-	<td>买入金额不能小于1元</td>
+	<td>Minimum buy amount is 1 yuan</td>
 </tr>
 <tr>
 	<th>49</th>
-	<td>比特币买入数量不能小于0.001</td>
+	<td>Bitcoin buy amount can not be less than 0.001</td>
 </tr>
 <tr>
 	<th>50</th>
-	<td>莱特币买入价格不能高于现价的110%</td>
+	<td>Purchase price of Litecoin can not be higher than 110% of Present price</td>
 </tr>
 <tr>
 	<th>51</th>
-	<td>莱特币买入数量不能小于0.01</td>
+	<td>Litecoin buy amount can not be less than 0.01</td>
 </tr>
 <tr>
 	<th>52</th>
-	<td>比特币卖出数量不能小于0.001</td>
+	<td>Bitcoin sell amount can not be less than 0.001</td>
 </tr>
 <tr>
 	<th>53</th>
-	<td>莱特币卖出数量不能小于0.01</td>
+	<td>Litecoin sell amount can not be less than 0.01</td>
 </tr>
 <tr>
 	<th>54</th>
-	<td>莱特币卖出价格不能低于现价的90%</td>
+	<td>Selling price of Litecoin can not be lower than 90% of Present price</td>
 </tr>
 <tr>
 	<th>55</th>
-	<td>比特币买入价格不能高于现价的110%</td>
+	<td>Purchase price of Bitcoin can not be higher than 110% of Present price</td>
 </tr>
 <tr>
 	<th>56</th>
-	<td>卖出价格不能低于现价的90%</td>
+	<td>Selling price of Bitcoin can not be lower than 90% of Present price</td>
 </tr>
 <tr>
 	<th>64</th>
-	<td>无效的请求</td>
+	<td>Invalid request</td>
 </tr>
 <tr>
 	<th>65</th>
-	<td>无效的方法</td>
+	<td>Invalid method</td>
 </tr>
 <tr>
 	<th>66</th>
-	<td>访问密匙验证失败</td>
+	<td>Access key verification is failed</td>
 </tr>
 <tr>
 	<th>67</th>
-	<td>私钥验证失败</td>
+	<td>Private key verification is failed</td>
 </tr>
 <tr>
 	<th>68</th>
-	<td>无效的价格</td>
+	<td>Invalid price</td>
 </tr>
 <tr>
 	<th>69</th>
-	<td>无效的数量</td>
+	<td>Invalid amount</td>
 </tr>
 <tr>
 	<th>70</th>
-	<td>无效的提交时间</td>
+	<td>Invalid request time<</td>
 </tr>
 <tr>
 	<th>71</th>
-	<td>请求次数过多</td>
+	<td>Overflowed requests</td>
 </tr>
 <tr>
 	<th>87</th>
-	<td>交易数量小于 0.1 BTC，买入价格请不要高于市价 1%</td>
+	<td>Trading amount is less than 0.1 BTC, the purchase price can not be 1% higher than the market price</td>
 </tr>
 <tr>
 	<th>88</th>
-	<td>交易数量小于 0.1 BTC，卖出价格请不要低于市价 1%</td>
+	<td>Trading amount is less than 0.1 BTC, the selling price can not be 1% lower than the market price</td>
 </tr>
 <tr>
 	<th>89</th>
-	<td>交易数量小于 0.1 LTC，买入价格请不要高于市价 1%</td>
+	<td>Trading amount is less than 0.1 LTC, the purchase price can not be 1% higher than the market price</td>
 </tr>
 <tr>
 	<th>90</th>
-	<td>交易数量小于 0.1 LTC，卖出价格请不要低于市价 1%</td>
+	<td>Trading amount is less than 0.1 LTC, the selling price can not be 1% lower than the market price</td>
 </tr>
 <tr>
 	<th>91</th>
