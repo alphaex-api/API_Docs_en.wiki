@@ -1,6 +1,6 @@
 ##3.Data formats
 ###3.1 Request address
-行情服务器地址：hq.huobi.com:80
+Market data server address: hq.huobi.com:80
 
 ###3.2 Market-API introduction
 ####1) Get symbol list
@@ -11,7 +11,7 @@
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
+			<th style="width: 200px;">Name</th>
 			<th>字段名称</th>
 			<th style="width: 60px;">是否可选</th>
 			<th>字段值</th>
