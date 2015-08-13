@@ -55,7 +55,11 @@ Server pushes subscripted messages in 3 different configurations:
 		<tr>
 			<th>MDEntryType</th>
 			<td>Y</td>
-			<td>注册websocket行情深度数据(marketDepthTop)时必须包含MDEntryType.BID、MDEntryType.OFFER		注册websocket交易明细数据(tradeDetail)时必须包含MDEntryType.TRADE		注册websocket市场概况数据(marketOverview)时必须包含MDEntryType.OPENING_PRICE、MDEntryType.CLOSING_PRICE、MDEntryType.TRADING_SESSION_HIGH_PRICE、MDEntryType.TRADING_SESSION_LOW_PRICE、MDEntryType.TRADING_SESSION_VWAP_PRICE、MDEntryType.TRADE_VOLUME</p></td>
+			<td>MDEntryType.BID, MDEntryType.OFFER must be included in the subscription of pushing market depth data(marketDepthTop)
+
+MDEntryType.TRADE must be included in the subscription of pushing trading data(tradeDetail)
+
+MDEntryType.OPENING_PRICE, MDEntryType.CLOSING_PRICE, MDEntryType.TRADING_SESSION_HIGH_PRICE, MDEntryType.TRADING_SESSION_LOW_PRICE, MDEntryType.TRADING_SESSION_VWAP_PRICE, MDEntryType.TRADE_VOLUME must be included in the subscription of pushing market data(marketOverview)</p></td>
 		</tr>
 	</tbody>
 </table>
@@ -125,4 +129,3 @@ Server pushes subscripted messages in 3 different configurations:
 		</tr>
 	</tbody>
 </table>
-
