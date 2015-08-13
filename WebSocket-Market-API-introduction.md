@@ -42,11 +42,11 @@ Socket.IO has 3 types of API: Service API, Market data API, History data API, Th
 	<a href="https://news.huobi.com/download/socket_doc.zip">Download</a>
 
 
-###2.3 行情API演示
+###2.3 Market-API demonstration
 
-	Node.js的演示程序，请参见：huobi-hq-push-demo.js。<br>
-	请先安装node，然后安装socket.io-client: npm install socket.io-client@0.9.16.<br>
-	最后在node命令行下执行:node huobi-hq-push-demo.js<br>
+	Node.js demonstration can be found in node: huobi-hq-push-demo.js<br>
+	Install node and socket.io-client:npm install socket.io-client@0.9.16.<br>
+	Download huobi-hq-push-demo.js:
+Execute node huobi-hq-push-demo.js.<br>
 	huobi-hq-push-demo.js<br>
 	<a href="https://news.huobi.com/download/socket_demo_js.zip">下载地址</a>
-
