@@ -909,86 +909,86 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####10)	获取盘口信息
+####10)	 Get market details
 
 
-	reqMarketDetail该消息用于获取完整的行情深度。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqMarketDetail--Get market details.<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">获取盘口信息</th>
+			<th rowspan="4">Get market details</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqMarketDetail</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>交易代码列表，1个到多个交易编码。</td>
+			<td>Symbol list(integration, string, json object, json array)</td>
 		</tr>
 	</tbody>
 </table>
-实时行情服务器向终端回应消息格式如下：
+Market data server returns additions to the client list as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">获取盘口信息</th>
+			<th rowspan="6">Get market details</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqTradeDetailTop</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
 			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check http return code for reference.</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
