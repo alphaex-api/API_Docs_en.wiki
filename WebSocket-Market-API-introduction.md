@@ -44,10 +44,8 @@ Here is download address of design document:<br>
 
 
 ###2.3 Market-API demonstration
-        Node.js demonstration can be found in node: huobi-hq-push-demo.js
-Install node and socket.io-client:npm install socket.io-client@0.9.16.
-Download huobi-hq-push-demo.js:
-Execute node huobi-hq-push-demo.js.<br>
+
+        Node.js demonstration can be found in node: huobi-hq-push-demo.js Install node and socket.io-client:npm install socket.io-client@0.9.16. Download huobi-hq-push-demo.js: Execute node huobi-hq-push-demo.js.<br>
 	
 huobi-hq-push-demo.js<br>
 	<a href="https://news.huobi.com/download/socket_demo_js.zip">Download</a>
