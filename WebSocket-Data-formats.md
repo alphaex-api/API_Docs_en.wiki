@@ -40,9 +40,9 @@ Market data server address: hq.huobi.com:80
 		</tr>
 		<tr>
 			<th>symbolIdList</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>[btccny,ltccny]</td>
-			<td>交易代码列表，零到多个交易编码。如果为空，则返回所有的交易编码</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted. Symbol list(integration, string, json object, json array). Return all symbol if no code exists.</td>
 		</tr>
 	</tbody>
 </table>
