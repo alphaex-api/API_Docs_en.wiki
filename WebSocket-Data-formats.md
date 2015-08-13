@@ -483,65 +483,65 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####6)	获取历史k线信息
+####6) Get history candlestick details
 
 
-	reqKLine获取历史k线信息，默认最近300条的时间区间。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqKLine--Get history candlestick info, default 300 items.<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="7">获取历史k线信息</th>
+			<th rowspan="7">Get history candlestick data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqKLine</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>交易代码列表，1个到多个交易编码。</td>
+			<td>Symbol list(integration, string, json object, json array)</td>
 		</tr>
 		<tr>
 			<th>period</th>
 			<td>Required</td>
 			<td></td>
-			<td>K线类型</td>
+			<td>Type of candlestick chart</td>
 		</tr>
 		<tr>
 			<th>from</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td></td>
-			<td>开始时间，默认最近300条的时间区间。</td>
+			<td>Begin time, default time interval of 300 items.</td>
 		</tr>
 		<tr>
 			<th>to</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td></td>
-			<td>结束时间，默认到最新。</td>
+			<td>End time, default to latest</td>
 		</tr>
 	</tbody>
 </table>
