@@ -38,7 +38,8 @@ Socket.IO has 3 types of API: Service API, Market data API, History data API, Th
 
 ###2.2 Definition of API constant
 
-	Detailed definitions of each API are included in the article《常量、JSON字段定义》(Field definitions of constants and JSON) of 《火币行情服务器-开放接口设计.xlsx》(API design of Huobi market data server.xlsx),including JSON definition, message name, error code, and some other constants that might be used. Here is download address of design document:<br>
+	Detailed definitions of each API are included in the article《常量、JSON字段定义》(Field definitions of constants and JSON) of 《火币行情服务器-开放接口设计.xlsx》(API design of Huobi market data server.xlsx),including JSON definition, message name, error code, and some other constants that might be used. 
+Here is download address of design document:<br>
 	<a href="https://news.huobi.com/download/socket_doc.zip">Download</a>
 
 
