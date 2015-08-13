@@ -213,19 +213,19 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>110</th>
-        <td>Transaction price of limit price order can not be more than 2 decimal places</td>
+        <td>Transaction price of limit price order is rounded to 2 decimal places</td>
     </tr>
     <tr>
         <th>111</th>
-        <td>Trading volume of limit price order can not be more than 4 decimal places</td>
+        <td>Trading volume of limit price order is rounded to 4 decimal places</td>
     </tr>
     <tr>
         <th>112</th>
-        <td>Purchase amount of market price order can not be more than 2 decimal places</td>
+        <td>Purchase amount of market price order is rounded to 2 decimal places</td>
     </tr>
     <tr>
         <th>113</th>
-        <td>Selling volume of market price order can not be more than 4 decimal places</td>
+        <td>Selling volume of market price order is rounded to 4 decimal places</td>
     </tr>
     <tr>
         <th>114</th>
@@ -257,11 +257,11 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>140</th>
-        <td>Bitcoin withdraw can not be more than 4 decimal places</td>
+        <td>Bitcoin withdraw is rounded to 4 decimal places</td>
     </tr>
     <tr>
         <th>141</th>
-        <td>Litecoin withdraw can not be more than 4 decimal places</td>
+        <td>Litecoin withdraw is rounded to 4 decimal places/td>
     </tr>
     <tr>
         <th>201</th>
@@ -269,7 +269,7 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>202</th>
-        <td>Transfer number can not be more than 4 decimal places</td>
+        <td>Transfer number is rounded to 4 decimal places</td>
     </tr>
     <tr>
         <th>203</th>
