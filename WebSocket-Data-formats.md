@@ -47,54 +47,54 @@ Market data server address: hq.huobi.com:80
 	</tbody>
 </table>
 
-实时行情服务器向终端回应消息格式如下：
+Market data server returns additions to the client listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field Name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">获取交易代码列表</th>
+			<th rowspan="6">Get symbol list</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqSymbolList</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
 			<td>可选</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check http return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
-			<td>必选</td>
-			<td>成功</td>
-			<td>返回消息</td>
+			<td>Required</td>
+			<td>Success</td>
+			<td>Return message</td>
 		</tr>
 		<tr>
 			<th>payload</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td></td>
-			<td>有效数据</td>
+			<td>Valid data</td>
 		</tr>
 	</tbody>
 </table>
