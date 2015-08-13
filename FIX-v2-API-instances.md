@@ -1,15 +1,15 @@
-###API参考实例
+###API Instances
 
-####FIX服务地址（开发及试用服务器，专用通道及SSL证书请单独找客服申请）
+####Fix server address(If you need a develop server, trial server, private channel or SSL certificates, please contact our personnel)
 
-FIX-行情：`106.38.234.75:5000`
+FIX-MARKET：`106.38.234.75:5000`
 
-FIX-交易：`106.38.234.75:5001`
+FIX-TRADE：`106.38.234.75:5001`
 
-####火币FixCA证书，客户端SSL-秘钥，火币Fix协议
+####Huobi FixCA certificates, SSL-private keys, Fix protocol
 
-[下载地址](https://news.huobi.com/download/huobifix_pack.zip)
+[Download](https://news.huobi.com/download/huobifix_pack.zip)
 
-####火币QuickFixJ客户端实例
+####Huobi QuickFixJ instances
 
-[下载地址](https://news.huobi.com/download/huobi_quickfixj_client_demo.zip)
+[Download](https://news.huobi.com/download/huobi_quickfixj_client_demo.zip)
