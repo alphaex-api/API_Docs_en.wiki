@@ -1,13 +1,12 @@
-##3.数据格式
-###3.1请求地址
+##3.Data formats
+###3.1 Request address
 行情服务器地址：hq.huobi.com:80
 
-###3.2行情接口介绍
-####1)	获取交易代码列表
+###3.2 Market-API introduction
+####1) Get symbol list
 
-
-	reqSymbolList该接口主要获取交易代码列表以及基本信息。每一条信息只包含一条或者多条交易代码的基本信息。<br>
-	终端向实时行情服务器请求消息格式如下：
+        eqSymbolList-- Get symbol list and basic information. Each message contains one or many symbol details (integration, string, json object, json array).<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
