@@ -580,7 +580,7 @@ Market data server returns additions to the client listed as follows:
 			<th>retCode</th>
 			<td>Required</td>
 			<td>200</td>
-			<td>Echo back the error data. 200 for Success, for other results please check HTTP return code for reference</td>
+			<td>Echo back the error data. 200 for Success, for other results please check http return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
