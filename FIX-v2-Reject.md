@@ -1,5 +1,5 @@
-##4. 异常返回消息Reject(msgtype=3)
-acceptor端出现任何异常都返回该类型的消息
+##4. Exception [Reject(msgtype=3)]
+Acceptor echoes back message when exception occurs.
 <table class="table table-bordered">
 	<thead>
 		<tr>
