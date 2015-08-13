@@ -97,23 +97,23 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>54</th>
-        <td>Selling price of Litecoin can not be lower than 90% of Present price</td>
+        <td>Sell price of Litecoin can not be 10% lower than Present price</td>
     </tr>
     <tr>
         <th>55</th>
-        <td>Purchase price of Bitcoin can not be higher than 110% of Present price</td>
+        <td>Buy price of Bitcoin can not be 10% higher than Present price</td>
     </tr>
     <tr>
         <th>56</th>
-        <td>Selling price of Bitcoin can not be lower than 90% of Present price</td>
+        <td>Sell price of Bitcoin can not be 10% lower than Present price</td>
     </tr>
     <tr>
         <th>58</th>
-        <td>Purchase price can not be higher than 105% of Present price/td>
+        <td>Buy price can not be 5% higher than Present price/td>
     </tr>
     <tr>
         <th>59</th>
-        <td>Selling price can not be lower than 95% of Present price</td>
+        <td>Sell price can not be 5% lower than Present price</td>
     </tr>
     <tr>
         <th>61</th>
