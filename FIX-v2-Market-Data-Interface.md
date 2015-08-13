@@ -63,15 +63,15 @@ MDEntryType.OPENING_PRICE, MDEntryType.CLOSING_PRICE, MDEntryType.TRADING_SESSIO
 		</tr>
 	</tbody>
 </table>
-####3.2. MarketDataSnapshotFullRefresh(W)-行情刷新消息
-发送了MarketDataRequest(V)订阅行情消息，服务将实时推送行情数据MarketDataSnapshotFullRefresh(W)消息，实时发送行数据。
+####3.2. MarketDataSnapshotFullRefresh(W)
+Server pushes MarketDataSnapshotFullRefresh(W) data in real time after market data is being subscripted.
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th>消息名称</th>
-			<th>字段名称</th>
-			<th>是否必填</th>
-			<th>字段说明</th>
+			<th>Tag</th>
+			<th>Field Name</th>
+			<th>Req'd</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -79,50 +79,50 @@ MDEntryType.OPENING_PRICE, MDEntryType.CLOSING_PRICE, MDEntryType.TRADING_SESSIO
 			<th rowspan="8">MarketDataSnapshotFullRefresh(W)</th>
 			<th>OrigTime</th>
 			<td>Y</td>
-			<td>消息响应时间</td>
+			<td>Response time</td>
 		</tr>
 		<tr>
 			<th>Symbol</th>
 			<td>Y</td>
-			<td>btc/cny 或ltc/cny</td>
+			<td>btc/cny or ltc/cny</td>
 		</tr>
 		<tr>
 			<th>MDReqID</th>
 			<td>N</td>
-			<td>请求ID</td>
+			<td>Request ID</td>
 		</tr>
 		<tr>
 			<th>&lt;NoMDEntries&gt;</th>
 			<td>Y</td>
-			<td>行情Group组</td>
+			<td>Market data group</td>
 		</tr>
 		<tr>
 			<th>WV</th>
 			<td>Y</td>
-			<td>0=Bid卖方<br>
-				1=Offer买方<br>
-				2=Trade成交<br>
+			<td>0=Bid<br>
+				1=Offer<br>
+				2=Trade<br>
 				4=OpeningPrice<br>
 				5=ClosingPrice<br>
-				6=Trading Session High Price&lt;44&gt;(最高价)<br>
-				7= Trading Session Low Price&lt;44&gt;<br>（最低价）<br>
+				6=Trading Session High Price&lt;44&gt;<br>
+				7= Trading Session Low Price&lt;44&gt;<br><br>
 				8= Trading Session VWAP Price&lt;44&gt;
 			</td>
 		</tr>
 		<tr>
 			<th>MDEntryPx</th>
 			<td>N</td>
-			<td>成交价格</td>
+			<td>Filled price</td>
 		</tr>
 		<tr>
 			<th>MDEntrySize</th>
 			<td>N</td>
-			<td>交易数量</td>
+			<td>Trading amount</td>
 		</tr>
 		<tr>
 			<th>Side</th>
 			<td>N</td>
-			<td>买卖方<br>
+			<td>Method<br>
 				1=Buy<br>
 				2=Sell
 			</td>
