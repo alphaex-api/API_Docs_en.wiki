@@ -13,30 +13,30 @@ Market data server address: hq.huobi.com:80
 		<tr>
 			<th style="width: 200px;">Name</th>
 			<th>Field name</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">获取交易代码列表</th>
+			<th rowspan="4">Get symbol list</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqSymbolList</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolIdList</th>
