@@ -30,8 +30,8 @@
 * Session management [`Session`](FIX-v2-Session)<br>
 * Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
 * Market Data Interface [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
-* 异常返回消息[`FIX-v2-Reject`](FIX-v2-Reject)<br>
-* API参考实例 [`API-instances`](FIX-v2-API-instances)<br>
+* Exception return message[`FIX-v2-Reject`](FIX-v2-Reject)<br>
+* API Instances [`API-instances`](FIX-v2-API-instances)<br>
 
 ##WebSocket行情API
 * 引言 [`General`](WebSocket-General)<br>
