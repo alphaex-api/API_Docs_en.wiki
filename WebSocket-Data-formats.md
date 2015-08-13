@@ -99,47 +99,47 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####2)	获取交易代码详细信息
+####2) Get detailed info of symbol list
 
 
-	reqSymbolDetail该接口主要在已知交易代码下，获取交易代码的详细信息。每一条信息只包含一条或者多条交易代码的详细信息。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqSymbolDetail--Fetch detailed info of symbol list. Each info includes one or many symbol list details(integration, string, json object, json array).<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field Name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">获取交易代码详细信息</th>
+			<th rowspan="4">Get symbol details</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqSymbolDetail</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolIdList</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>[btccny,ltccny]</td>
-			<td>交易代码列表，1个到多个交易编码</td>
+			<td>Symbol list(integration, string, json object, json array)</td>
 		</tr>
 	</tbody>
 </table>
