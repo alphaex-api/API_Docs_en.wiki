@@ -285,47 +285,47 @@ Market data server returns additions to client listed as follows:
 	</tbody>
 </table>
 
-####4)	推送消息注销
+####4) Push message of subscription cancelation
 
 
-	reqMsgUnsubscribe该接口提供推送消息注销。消息以交易代码加上消息类型为基本单元。消息可以注册多次，只需要注销一次，对于短效消息，可以不显示取消，后注册的短效消息会覆盖之前的。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqMsgUnsubscribe--Push message of subscription cancelation, in which contains symbol and message type. User can subscribe many times but cancel it only for once. Short-valid message will not demonstrate due to the last request covers the previous one.<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">推送消息注销</th>
+			<th rowspan="4">Push message of subscription cancelation</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqMsgUnsubscribe</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolIdList</th>
-			<td>必选</td>
-			<td>{消息名称:[{"symbolId":数组,"period":k线周期数组,"percent":深度百分比数组}]}</td>
-			<td>需要注销推送的交易代码列表。一个或者多个交易编码。每一个推送请求包括“交易代码，消息类型，推送策略”</td>
+			<td>Required</td>
+			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":Candlestick period array,"percent":Array of market depth Percentage}]}</td>
+			<td>A symbol list needs to push. Each request includes symbol, message type and push strategy</td>
 		</tr>
 	</tbody>
 </table>
