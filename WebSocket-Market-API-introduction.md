@@ -47,7 +47,7 @@ Here is download address of design document:<br>
 
 	Node.js demonstration can be found in node: huobi-hq-push-demo.js<br>
 	Install node and socket.io-client:npm install socket.io-client@0.9.16.<br>
-Execute node huobi-hq-push-demo.js.<br>
+
 	Download huobi-hq-push-demo.js:
 
 	huobi-hq-push-demo.js<br>
