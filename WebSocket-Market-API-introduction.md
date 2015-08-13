@@ -1,45 +1,45 @@
-##2.行情API使用说明
-###2.1接口说明
+##2. Market API introduction
+###2.1 Types of API
 
-Socket.IO实时行情接口分为三类：第一类服务能力接口，第二类实时数据接口，第三类历史数据接口，所支持的消息如下：
+Socket.IO has 3 types of API: Service API, Market data API, History data API, The details of these APIs are as follows:
 
-####1)	服务能力接口：
+####1)	Service API:
 
-	reqSymbolList：请求交易代码列表。<br>
-	reqSymbolDetail：请求交易代码详细信息。<br>
-	reqMsgSubscribe：推送消息订阅。<br>
-	reqMsgUnsubscribe：推送消息取消订阅。
+	reqSymbolList：Request symbol list.<br>
+	reqSymbolDetail：Request symbol details.<br>
+	reqMsgSubscribe：Push message to subscribe.<br>
+	reqMsgUnsubscribe：Push message to cancel subscription.
 
-####2)	实时数据消息： 
+####2)	Market data API: 
 
-	marketDetail：推送盘口数据。<br>
-	tradeDetail：推送交易明细数据。<br>
-	marketDepthTop：推送top行情深度数据：150条。<br>
-	marketDepthTopShort：推送短的top行情深度数据：20条。<br>
-	marketDepth：推送行情深度数据。<br>
-	marketDepthTopDiff：推送top行情深度差量数据。<br>
-	marketDepthDiff：推送行情深度差量数据。<br>
-	lastKLine：推送最后一个k线数据。<br>
-	lastTimeLine：推送最后一个分时数据。<br>
-	marketOverview：推送市场概况数据。<br>
-	marketStatic：推送市场统计信息数据：暂不支持。
+	marketDetail：Push market detail.<br>
+	tradeDetail：Push trade details.<br>
+	marketDepthTop：Push top 150 market-depth data.<br>
+	marketDepthTopShort：Push top short 20 market-depth data.<br>
+	marketDepth：Push market-depth data.<br>
+	marketDepthTopDiff：Push top market-depth difference.<br>
+	marketDepthDiff：Push market-depth difference.<br>
+	lastKLine：Push the last data details from candlestick chart.<br>
+	lastTimeLine：Push the last time-interval data.<br>
+	marketOverview：Push the market overview data.<br>
+	marketStatic：Push market statistics details.(Temporarily not supported)
 
 
 ####3)	历史数据消息：
 
 
-	reqTimeLine：请求历史分时线。<br>
-	reqKLine：请求历史k线。<br>
-	reqMarketDepthTop：请求top行情深度。<br>
-	reqMarketDepth：请求行情深度。<br>
-	reqTradeDetailTop：请求top交易明细。<br>
-	reqMarketDetail：请求盘口信息。
+	reqTimeLine：Request history time-interval.<br>
+	reqKLine：Request history candlestick data.<br>
+	reqMarketDepthTop：Request top market-depth.<br>
+	reqMarketDepth：Request market-depth.<br>
+	reqTradeDetailTop：Request top trade details.<br>
+	reqMarketDetail：Request market details.
 
 
-###2.2 接口常量定义
+###2.2 Definition of API constant
 
-	接口中各个字段的定义请参见《火币行情服务器-开放接口设计.xlsx》中的《常量、JSON字段定义》，其中包含JSON字段定义，消息名称，错误代码，以及其他一些可能用到的常量。<br>
-	<a href="https://news.huobi.com/download/socket_doc.zip">下载地址</a>
+	Detailed definitions of each API are included in the article《常量、JSON字段定义》(Field definitions of constants and JSON) of 《火币行情服务器-开放接口设计.xlsx》(API design of Huobi market data server.xlsx),including JSON definition, message name, error code, and some other constants that might be used. Here is download address of design document:<br>
+	<a href="https://news.huobi.com/download/socket_doc.zip">Download</a>
 
 
 ###2.3 行情API演示
@@ -49,5 +49,4 @@ Socket.IO实时行情接口分为三类：第一类服务能力接口，第二�
 	最后在node命令行下执行:node huobi-hq-push-demo.js<br>
 	huobi-hq-push-demo.js<br>
 	<a href="https://news.huobi.com/download/socket_demo_js.zip">下载地址</a>
-
 
