@@ -149,7 +149,7 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>71</th>
-        <td>Too many times of request</td>
+        <td>Overflowed requests</td>
     </tr>
     <tr>
         <th>72</th>
@@ -177,19 +177,19 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>87</th>
-        <td>Trading volume is less than 0.1 BTC, the purchase price can not be 1% higher than the market price<</td>
+        <td>Trading amount is less than 0.1 BTC, the purchase price can not be 1% higher than the market price</td>
     </tr>
     <tr>
         <th>88</th>
-        <td>Trading volume is less than 0.1 BTC, the selling price can not be 1% lower than the market price</td>
+        <td>Trading amount is less than 0.1 BTC, the selling price can not be 1% lower than the market price</td>
     </tr>
     <tr>
         <th>89</th>
-        <td>Trading volume is less than 0.1 LTC, the purchase price can not be 1% higher than the market price</td>
+        <td>Trading amount is less than 0.1 LTC, the purchase price can not be 1% higher than the market price</td>
     </tr>
     <tr>
         <th>90</th>
-        <td>Trading volume is less than 0.1 LTC, the selling price can not be 1% lower than the market price</td>
+        <td>Trading amount is less than 0.1 LTC, the selling price can not be 1% lower than the market price</td>
     </tr>
     <tr>
         <th>91</th>
