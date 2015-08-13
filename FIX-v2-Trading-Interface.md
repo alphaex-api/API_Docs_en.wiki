@@ -647,7 +647,7 @@ All API method call will return JSON format of the associated error when request
 </tr>
 <tr>
 	<th>50</th>
-	<td>Purchase price of Litecoin can not be higher than 110% of Present price</td>
+	<td>Buy price of Litecoin can not be 10% higher than Present price</td>
 </tr>
 <tr>
 	<th>51</th>
@@ -663,15 +663,15 @@ All API method call will return JSON format of the associated error when request
 </tr>
 <tr>
 	<th>54</th>
-	<td>Selling price of Litecoin can not be lower than 90% of Present price</td>
+	<td>Sell price of Litecoin can not be 10% lower than Present price</td>
 </tr>
 <tr>
 	<th>55</th>
-	<td>Purchase price of Bitcoin can not be higher than 110% of Present price</td>
+	<td>Buy price of Bitcoin can not be 10% higher than Present price</td>
 </tr>
 <tr>
 	<th>56</th>
-	<td>Selling price of Bitcoin can not be lower than 90% of Present price</td>
+	<td>Sell price of Bitcoin can not be 10% lower than Present price</td>
 </tr>
 <tr>
 	<th>64</th>
@@ -723,63 +723,63 @@ All API method call will return JSON format of the associated error when request
 </tr>
 <tr>
 	<th>91</th>
-	<td>无效的币种</td>
+	<td>Invalid currency type</td>
 </tr>
 <tr>
 	<th>92</th>
-	<td>买入价格不能高于现价的110%</td>
+	<td>Buy price can not be 10% higher than market price.</td>
 </tr>
 <tr>
 	<th>93</th>
-	<td>卖出价格不能低于现价的90%</td>
+	<td>Sell price cannot be 10% lower than market price.</td>
 </tr>
 <tr>
 	<th>95</th>
-	<td>连续输错5次资金密码，24小时内不能提现</td>
+	<td>Password is wrong more than 5 times, account has been frozen for 24 hours</td>
 </tr>
 <tr>
 	<th>96</th>
-	<td>连续输错资金密码次数</td>
+	<td>Too many wrong inputs</td>
 </tr>
 <tr>
 	<th>97</th>
-	<td>请输入资金密码</td>
+	<td>Please enter password</td>
 </tr>
 <tr>
 	<th>98</th>
-	<td>该委托单不存在</td>
+	<td>The order does not exists</td>
 </tr>
 <tr>
 	<th>107</th>
-	<td>委托已经存在</td>
+	<td>Order is already exist</td>
 </tr>
 <tr>
 	<th>110</th>
-	<td>买入价格不能超过2位小数</td>
+	<td>Buy price is rounded to 2 decimal places</td>
 </tr>
 <tr>
 	<th>111</th>
-	<td>买入数量不能超过4位小数</td>
+	<td>Buy amount is rounded to 4 decimal places</td>
 </tr>
 <tr>
 	<th>112</th>
-	<td>卖出价格不能超过2位小数</td>
+	<td>Sell price is rounded to 2 decimal places</td>
 </tr>
 <tr>
 	<th>113</th>
-	<td>卖出数量不能超过4位小数</td>
+	<td>sell amount is rounded to 4 decimal places</td>
 </tr>
 <tr>
 	<th>114</th>
-	<td>买入金额不能多于1000000元</td>
+	<td>Buy volume can not be more than 100 thousand yuan</td>
 </tr>
 <tr>
 	<th>119</th>
-	<td>比特币交易不能超过500个</td>
+	<td>Bitcoin transactions can not be more than 500</td>
 </tr>
 <tr>
 	<th>220</th>
-	<td>莱特币交易不能超过20000个</td>
+	<td>Litecoin transactions can not be more than 20 thousand</td>
 </tr>
 </tbody>
 </table>
