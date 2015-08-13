@@ -109,7 +109,7 @@ Market data server returns additions to the client listed as follows:
 	<thead>
 		<tr>
 			<th style="width: 200px;">Name</th>
-			<th>Field Name</th>
+			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
 			<th>Comments</th>
@@ -143,98 +143,98 @@ Market data server returns additions to the client listed as follows:
 		</tr>
 	</tbody>
 </table>
-实时行情服务器向终端回应消息格式如下：
+Market data server returns additions to the client listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">获取交易代码详细信息</th>
+			<th rowspan="6">Get symbol details</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqSymbolDetail</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check HTTP return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
-			<td>必选</td>
-			<td>成功</td>
-			<td>返回消息</td>
+			<td>Required</td>
+			<td>Success</td>
+			<td>Return message</td>
 		</tr>
 		<tr>
 			<th>payload</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td></td>
-			<td>有效数据</td>
+			<td>Valid data</td>
 		</tr>
 	</tbody>
 </table>
 
-####3)	推送消息注册
+####3) Push subscription message
 
 
-	reqMsgSubscribe该接口提供推送消息注册。消息以交易代码加上消息类型为基本单元。消息可以注册多次，以最后一次注册为准。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqMsgSubscribe-- Push subscription message that contains symbol and message type. User can subscribe many times but subject to final confirmation.<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">推送消息注册</th>
+			<th rowspan="4">Push subscription request</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqMsgSubscribe</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolIdList</th>
-			<td>必选</td>
-			<td>{消息名称:[{"symbolId":数组,"pushType":数组,"period":k线周期数组,"percent":深度百分比数组}]}</td>
+			<td>Required</td>
+			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":Candlestick period array,"percent":Array of market depth Percentage }]}</td>
 			<td>需要推送的交易代码列表。一个或者多个交易编码。每一个推送请求包括“交易代码，消息类型，推送策略”</td>
 		</tr>
 	</tbody>
