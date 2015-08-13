@@ -346,139 +346,139 @@ Market data server returns additions to the client listed as follows:
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqMsgUnsubscribe</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
 			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check HTTP return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
 			<td>Required</td>
-			<td>成功</td>
-			<td>返回消息</td>
+			<td>Success</td>
+			<td>Return message</td>
 		</tr>
 	</tbody>
 </table>
 
-####5)	获取历史分时数据
+####5) Get history time-interval data
 
 
-	reqTimeLine获取历史分时的数据，默认最近300条的时间区间。<br>
-	终端向实时行情服务器请求消息格式如下：
+	reqTimeLine-- Get history time-interval data, default 300 items.<br>
+	Client requests additions from market data server listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">获取历史分时数据</th>
+			<th rowspan="6">Get history time-interval data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqTimeLine</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>交易代码列表，零到多个交易编码。</td>
+			<td>Symbol list(integration, string, json object, json array)</td>
 		</tr>
 		<tr>
 			<th>from</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td></td>
-			<td>开始时间，默认最近300条的时间区间。</td>
+			<td>Begin time, default time- interval 300 items.</td>
 		</tr>
 		<tr>
 			<th>to</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td></td>
-			<td>结束时间，默认到最新。</td>
+			<td>End time, default to latest.</td>
 		</tr>
 	</tbody>
 </table>
-实时行情服务器向终端回应消息格式如下：
+Market data server returns additions to the client listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">获取历史分时数据</th>
+			<th rowspan="6">Get history time-interval data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
 			<td>Required</td>
 			<td>reqTimeLine</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
 			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check http return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
 			<td>Required</td>
-			<td>成功</td>
-			<td>返回消息</td>
+			<td>Success</td>
+			<td>Return message</td>
 		</tr>
 		<tr>
 			<th>payload</th>
 			<td>Required</td>
 			<td></td>
-			<td>有效数据</td>
+			<td>Valid data</td>
 		</tr>
 	</tbody>
 </table>
