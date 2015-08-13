@@ -1,4 +1,4 @@
-##1.General
+##1. General
 ###1.1 Goal
 
 This document specifies Market API of Huobi trading platform. Those who wish easily to achieve full real-time data from Huobi.com can implement this interface and quickly acquire the relevant skills. Furthermore, it is also a handbook for developers to check Huobi API parameters more conveniently.
@@ -8,7 +8,7 @@ This document specifies Market API of Huobi trading platform. Those who wish eas
 We write this document for those who take position of Product Manager, Technical Director, Project Manager, Architect, Developer, Test Engineer, Design Reviews, User Manual's Writer and etc.
 
 
-###1.3Introduction of interface technology
+###1.3 Introduction of interface technology
 
 Huobi market-API currently uses Socket.IO protocol, which is compatible with websocket, flashsocket, xhr-polling, jsonp-polling and etc. Web, webapp(html5) or native client can easily access into Huobi.com to achieve real-time data regardless of using computer or mobile device.
 
