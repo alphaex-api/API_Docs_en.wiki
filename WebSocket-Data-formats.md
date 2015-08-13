@@ -74,7 +74,7 @@ Market data server returns additions to the client listed as follows:
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
 			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
@@ -235,52 +235,52 @@ Market data server returns additions to the client listed as follows:
 			<th>symbolIdList</th>
 			<td>Required</td>
 			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":Candlestick period array,"percent":Array of market depth Percentage }]}</td>
-			<td>需要推送的交易代码列表。一个或者多个交易编码。每一个推送请求包括“交易代码，消息类型，推送策略”</td>
+			<td>A symbol list that needs to push. Each request includes symbol, message type, and push strategy</td>
 		</tr>
 	</tbody>
 </table>
-实时行情服务器向终端回应消息格式如下：
+Market data server returns additions to client listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">接口名称</th>
-			<th>字段名称</th>
-			<th style="width: 60px;">是否可选</th>
-			<th>字段值</th>
-			<th>字段说明</th>
+			<th style="width: 200px;">Name</th>
+			<th>Field name</th>
+			<th style="width: 60px;">Fill type</th>
+			<th>Value</th>
+			<th>Comments</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="5">推送消息注册</th>
+			<th rowspan="5">Push subscription request</th>
 			<th>version</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>1</td>
-			<td>终端版本</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>reqMsgSubscribe</td>
-			<td>消息类型</td>
+			<td>Message type</td>
 		</tr>
 		<tr>
 			<th>requestIndex</th>
-			<td>可选</td>
+			<td>Optional</td>
 			<td>100</td>
-			<td>请求序列号，方便判断多个请求的先后顺序，终端发送的数据，服务端会返回相同的数据</td>
+			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
-			<td>必选</td>
+			<td>Required</td>
 			<td>200</td>
-			<td>返回错误码，200为成功，其他的参照http返回码</td>
+			<td>Echo back the error data. 200 for Success, for other results please check http return code for reference</td>
 		</tr>
 		<tr>
 			<th>retMsg</th>
-			<td>必选</td>
-			<td>成功</td>
-			<td>返回消息</td>
+			<td>Required</td>
+			<td>Success</td>
+			<td>Return message</td>
 		</tr>
 	</tbody>
 </table>
