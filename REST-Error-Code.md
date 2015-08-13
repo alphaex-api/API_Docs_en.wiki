@@ -141,7 +141,7 @@ All API method call will return JSON format of the associated error when request
     </tr>
     <tr>
         <th>69</th>
-        <td>Invalid number</td>
+        <td>Invalid amount</td>
     </tr>
     <tr>
         <th>70</th>
