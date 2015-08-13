@@ -19,7 +19,7 @@ acceptor端出现任何异常都返回该类型的消息
 		<tr>
 			<th>Text</th>
 			<td>Y</td>
-			<td>Abnormal text</td>
+			<td>Exception text</td>
 		</tr>
 	</tbody>
 </table>
