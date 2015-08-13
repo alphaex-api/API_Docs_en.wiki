@@ -6,8 +6,8 @@ Market data server address: hq.huobi.com:80
 ####1) Get symbol list
 
         eqSymbolList-- Get symbol list and basic information. Each message contains one or many symbol details (integration, string, json object, json array).<br>
-	Client requests additions from market data server listed as follows:
 
+	Client requests additions from market data server listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
