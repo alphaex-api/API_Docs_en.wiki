@@ -12,7 +12,7 @@ Market data server address: hq.huobi.com:80
 	<thead>
 		<tr>
 			<th style="width: 200px;">Name</th>
-			<th>字段名称</th>
+			<th>Field name</th>
 			<th style="width: 60px;">是否可选</th>
 			<th>字段值</th>
 			<th>字段说明</th>
