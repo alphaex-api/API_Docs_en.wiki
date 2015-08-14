@@ -30,7 +30,7 @@
 * Session Management [`Session`](FIX-v2-Session)<br>
 * Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
 * Market Data Interface [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
-* Exception return message[`FIX-v2-Reject`](FIX-v2-Reject)<br>
+* Reject Message[`FIX-v2-Reject`](FIX-v2-Reject)<br>
 * API Instances [`API-instances`](FIX-v2-API-instances)<br>
 
 ##WebSocket Market API
