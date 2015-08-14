@@ -27,7 +27,7 @@
 
 ##FIX Market API V2
 * Huobi.com FIX API Brif[`General`](FIX-v2-General)<br>
-* Session management [`Session`](FIX-v2-Session)<br>
+* Session Management [`Session`](FIX-v2-Session)<br>
 * Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
 * Market Data Interface [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
 * Exception return message[`FIX-v2-Reject`](FIX-v2-Reject)<br>
@@ -36,5 +36,5 @@
 ##WebSocket Market API
 * General [`General`](WebSocket-General)<br>
 * Market API Introduction [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
-* Data formats [`Data-formats`](WebSocket-Data-formats)<br>
+* Data Formats [`Data-formats`](WebSocket-Data-formats)<br>
 * API Instances [`API-instances`](WebSocket-API-instances)<br>
