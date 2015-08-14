@@ -35,6 +35,6 @@
 
 ##WebSocket Market API
 * General [`General`](WebSocket-General)<br>
-* Market API introduction [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
+* Market API Introduction [`Market-API-introduction`](WebSocket-Market-API-introduction)<br>
 * Data formats [`Data-formats`](WebSocket-Data-formats)<br>
 * API Instances [`API-instances`](WebSocket-API-instances)<br>
