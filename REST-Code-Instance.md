@@ -1,8 +1,8 @@
 ## Code Instance
-Huobi.com provides code instance for JAVA、PHP、Python, download link：https://github.com/huobiapi<br>
-We will also provide other language if any needed. Please contact us by API discussion QQ group if you have any question while using, we will solve your technical problems at the earliest time.
+Huobi provides code instances for JAVA、PHP、Python, download link：https://github.com/huobiapi<br>
+Other languages,if needed, will be supported gradually. Please contact us by joining QQ group if you have any questions when using API, we will solve your technical problems as soon as possible.
 
-The following are code instance for PHP 
+The following are code instances for PHP 
 ```php
 <?php
 
