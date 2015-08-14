@@ -73,15 +73,15 @@
     </tr>
     <tr>
         <th>frozen_cny_display</th>
-        <td>Forzen RMB（USD exchange market returns frozen_usd_display）</td>
+        <td>Frozen RMB（USD exchange market returns frozen_usd_display）</td>
     </tr>
     <tr>
         <th>frozen_btc_display</th>
-        <td>Forzen Bitcoin</td>
+        <td>Frozen Bitcoin</td>
     </tr>
     <tr>
         <th>frozen_ltc_display</th>
-        <td>Forzen Litecoin（only RMB exchange market will return）</td>
+        <td>Frozen Litecoin（only RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>loan_cny_display</th>
