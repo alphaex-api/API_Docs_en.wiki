@@ -12,7 +12,7 @@
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>Request method get_new_deal_orders</td>
+        <td>Request method: get_new_deal_orders</td>
     </tr>
     <tr>
         <th>access_key</th>
@@ -22,12 +22,12 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 Bitcoin 2 Litecoin</td>
+        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin.</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -43,11 +43,11 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####Return to  the result
+####Results returned
 <table class="table table-bordered">
     <thead>
     <tr>
@@ -62,7 +62,7 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>Buy with limit price 2 Sell with limit price 3 Buy with market price　4 Sell with market price</td>
+        <td>1:Buy with limit price. 2: Sell with limit price. 3: Buy with market price.　4: Sell with market price.</td>
     </tr>
     <tr>
         <th>order_price</th>
@@ -74,7 +74,7 @@
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>Number of completed order(Buy with market price, represent transaction amount)</td>
+        <td>Number of completed orders (When buying with market price, it stands for completed transaction amount)</td>
     </tr>
     <tr>
         <th>last_processed_time</th>
@@ -86,9 +86,8 @@
     </tr>
     <tr>
         <th>status</th>
-        <td>status　0 Not completed 1 Part of the transaction has completed　2 Completed 　3 Canceled</td>
+        <td>status:　0 Not completed; 1 Part of the transaction has completed; 2 Completed; 3 Canceled.</td>
     </tr>
     </tbody>
 </table>
-
 
