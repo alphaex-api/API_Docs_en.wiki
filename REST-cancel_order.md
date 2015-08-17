@@ -12,7 +12,7 @@
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>Request method cancel_order</td>
+        <td>Request method: cancel_order</td>
     </tr>
     <tr>
         <th>access_key</th>
@@ -22,17 +22,17 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 Bitcoin 2 Litecoin</td>
+        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin.</td>
     </tr>
     <tr>
         <th>id</th>
         <td>required</td>
-        <td>Order id to be canceled</td>
+        <td>Order id to be cancelled</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -47,7 +47,7 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
@@ -62,7 +62,7 @@
     <tbody>
     <tr>
         <th>result</th>
-        <td>Success status success</td>
+        <td>Success status: success</td>
     </tr>
     </tbody>
 </table>
