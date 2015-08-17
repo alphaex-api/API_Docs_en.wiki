@@ -6,7 +6,7 @@ Acceptor echoes back message when exception occurs.
 			<th>Tag</th>
 			<th>Field Name</th>
 			<th width="15%">Req'd</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
