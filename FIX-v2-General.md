@@ -1,7 +1,7 @@
-##Huobi.com FIX API Brif
+##General Information of Huobi FIX API 
 ###Brief on FIX Protocol
-The Financial Information eXchange("FIX") Protocol is a series of messaging specifications for the electronic communication of financial data, including trade-related messages. It is a globally accepted standard of messaging specifications developed through the collaboration of banks, brokers, exchanges , institutional investors, and information technology providers from around the world. It provides SSL-encrypted data stream and ensures reliable&swift transmission mechanism for all users. The current version of Huobi FIX Protocol is V4.4.
-###Huobi.com Data format of FIX
+The Financial Information Exchange("FIX") Protocol is a series of messaging specifications for the electronic communication of financial data, including trade-related messages. It is a globally accepted standard of messaging specifications developed through the collaboration of banks, brokers, exchanges , institutional investors, and information technology providers from around the world. It provides SSL-encrypted data stream and ensures reliable and swift transmission mechanism for all users. The current version of Huobi FIX Protocol is V4.4.
+###Data format of Huobi FIX
 Huobi uses the standard header and trailer structure for all messages: Header + Body + trailer
 Each message is marked by = and separated by "<>". Excluded some of the special specifications, all messages are sorted by random order and ended with "|".
 
