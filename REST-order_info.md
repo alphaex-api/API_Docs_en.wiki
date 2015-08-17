@@ -22,7 +22,7 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 Bitcoin 2 Litecoin</td>
+        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin</td>
     </tr>
     <tr>
         <th>id</th>
@@ -32,7 +32,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -48,7 +48,7 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
@@ -67,7 +67,7 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>1 Buy with limit price 2 Sell with limit price 3 Buy with market price　4 Sell with market price</td>
+        <td>1: Buy with limit price. 2: Sell with limit price. 3: Buy with market price.　4: Sell with market price</td>
     </tr>
     <tr>
         <th>order_price</th>
@@ -75,7 +75,7 @@
     </tr>
     <tr>
         <th>order_amount</th>
-        <td>Order amount(Buy with market price, represent purchase amount)</td>
+        <td>Order amount(When buying with market price, it stands for purchase amount)</td>
     </tr>
     <tr>
         <th>processed_price</th>
@@ -83,7 +83,7 @@
     </tr>
     <tr>
         <th>processed_amount</th>
-        <td>Number of completed order(Buy with market price, represent transaction amount)</td>
+        <td>Number of completed orders(When buying with market price, it stands for completed transaction amount)</td>
     </tr>
     <tr>
         <th>vot</th>
@@ -95,11 +95,11 @@
     </tr>
     <tr>
         <th>total</th>
-        <td>Total trading volume（only RMB exchange market will return）</td>
+        <td>Total trading volume（only in RMB market will return）</td>
     </tr>
     <tr>
         <th>status</th>
-        <td>status　0 Not completed 1 Part of the transaction has completed　2 Completed 　3 Canceled 4 Abandoned 5 Abnormal 6 Part of the transaction has been canceled 7 waiting</td>
+        <td>status　0: Not completed. 1: Part of the transaction has completed.　2: Completed. 　3: Canceled. 4: Abandoned. 5: Abnormal. 6: Part of the transaction has been canceled. 7: Waiting in line</td>
     </tr>
     </tbody>
 </table>
