@@ -1,4 +1,4 @@
-##Sell(market price order) 
+##Sell(market order) 
 ###sell_market
 <table class="table table-bordered">
     <thead>
