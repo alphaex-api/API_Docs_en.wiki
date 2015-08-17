@@ -22,17 +22,17 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 Bitcoin 2 Litecoin</td>
+        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
         <td>required</td>
-        <td>MD5 Signature result</td>
+        <td>MD5 Signature results</td>
     </tr>
     <tr>
         <th>Encryption instance</th>
@@ -43,7 +43,7 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
@@ -62,7 +62,7 @@
     </tr>
     <tr>
         <th>type</th>
-        <td>1 buy 2 sell</td>
+        <td>1 is buy, 2 is sell</td>
     </tr>
     <tr>
         <th>order_price</th>
