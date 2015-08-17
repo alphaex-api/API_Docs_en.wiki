@@ -65,7 +65,7 @@
     </tr>
     <tr>
         <th>status_code</th>
-        <td>Withdrawal status code: 1 Not reviewed yet，2 Approved，3 Processing，4 Remitted，5 Canceled，6 Failed </td>
+        <td>Withdrawal status code: 1 Not reviewed yet，2 Approved，3 Processing，4 Remitted，5 Cancelled，6 Failed </td>
     </tr>
     <tr>
         <th>status_message</th>
