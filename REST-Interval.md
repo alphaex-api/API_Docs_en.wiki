@@ -35,19 +35,19 @@
     </tr>
     <tr>
         <th>100</th>
-        <td>day moving average</td>
+        <td>1 day</td>
     </tr>
     <tr>
         <th>200</th>
-        <td>week moving average</td>
+        <td>1 week</td>
     </tr>
     <tr>
         <th>300</th>
-        <td>month moving average</td>
+        <td>1 month</td>
     </tr>
     <tr>
         <th>400</th>
-        <td>year moving average</td>
+        <td>1 year</td>
     </tr>
     <tr>
     	<th>Example</th>
@@ -58,11 +58,11 @@
     </tr>
     </tbody>
 </table>
-###Data format:（json）
+###Data format:(json)
 ```javascript
 [["20140417095000000",3297,3305,3290,3303,386.3926],...]
 ```
 
-日期时间date time，开盘价opening price，最高价highest price，最低价lowest price，收盘价closing price，成交量trading volume
+date & time, opening price, highest price, lowest price, closing price, trading volume
 ###Example：
 ![Market chart example](https://static.huobi.com/img/help/market_help_img1.png)
