@@ -1,5 +1,5 @@
-##Order Book And TAS
-`Currently only supports RMB spot`
+##Order Book And Real-time Filled data
+`Currently only supports CNY spot`
 ###Data file：
 [BTC] `http://api.huobi.com/staticmarket/detail_btc_json.js`
 
@@ -9,17 +9,17 @@
 ```javascript
 {
   amount: 63165 //amount
-  level: 86.999 //increase
-  buys: Array[10] //buy 1o
+  level: 86.999 //increase level
+  buys: Array[10] //buy 10
   p_high: 4410 //highest
   p_last: 4275 &nbsp;//closing price
   p_low: 4250 //lowest
-  p_new: 4362 //newest
+  p_new: 4362 //latest
   p_open: 4275 //open
-  sells: Array[10] //sell10
-  top_buy: Array[5] //buy5
-  top_sell: Object //sell5 
-  total: 273542407.24361 //total amount（RMB） 
+  sells: Array[10] //sell 10
+  top_buy: Array[5] //buy 5
+  top_sell: Object //sell 5 
+  total: 273542407.24361 //total amount（CNY） 
   trades: Array[15] //Real-time transaction
 }
 ```
