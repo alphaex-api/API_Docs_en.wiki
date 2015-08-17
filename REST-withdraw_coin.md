@@ -12,7 +12,7 @@
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>Request method withdraw_coin</td>
+        <td>Request method: withdraw_coin</td>
     </tr>
     <tr>
         <th>access_key</th>
@@ -22,22 +22,22 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 Bitcoin 2 Litecoin</td>
+        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin.</td>
     </tr>
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>withdraw_address</th>
         <td>required</td>
-        <td>Authorized address for withdraw coin</td>
+        <td>Authenticated address for withdrawal</td>
     </tr>
     <tr>
         <th>withdraw_amount</th>
         <td>required</td>
-        <td>withdraw coin amount BTC&gt;=0.01 LTC&gt;=0.1</td>
+        <td>withdrawal amount BTC&gt;=0.01 LTC&gt;=0.1</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -52,11 +52,11 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, if you enter password when you submit order, this parameter is required</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market, usd:USD market, the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####Return to  the result
+####Results returned
 <table class="table table-bordered">
     <thead>
     <tr>
