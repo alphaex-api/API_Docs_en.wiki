@@ -1,6 +1,6 @@
 ###API Instances
 
-####Fix server address(If you need a develop server, trial server, private channel or SSL certificates, please contact our personnel)
+####Fix server address(If you need a developer server, trial server, private channel or SSL certificates, please contact Huobi support team)
 
 FIX-MARKET：`106.38.234.75:5000`
 
