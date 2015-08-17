@@ -1,4 +1,4 @@
-##Buy(market price order) 
+##Buy(market order) 
 ###buy_market
 <table class="table table-bordered">
     <thead>
