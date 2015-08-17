@@ -1,78 +1,78 @@
-##账户内转账 
+##Internal Transfer
 ###transfer
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>填写类型</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Fill type</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>method</th>
-        <td>必填</td>
-        <td>请求的方法 transfer</td>
+        <td>required</td>
+        <td>Request method: transfer</td>
     </tr>
     <tr>
         <th>access_key</th>
-        <td>必填</td>
-        <td>访问密匙</td>
+        <td>required</td>
+        <td>Access key</td>
     </tr>
     <tr>
         <th>account_from</th>
-        <td>必填</td>
-        <td>账户类型 1 人民币账户 2 美元账户</td>
+        <td>required</td>
+        <td>Account type: 1 CNY; 2 USD. </td>
     </tr>
     <tr>
         <th>account_to</th>
-        <td>必填</td>
-        <td>账户类型 1 人民币账户 2 美元账户</td>
+        <td>required</td>
+        <td>Account type: 1 CNY; 2 USD.</td>
     </tr>
     <tr>
         <th>amount</th>
-        <td>必填</td>
-        <td>转账数量</td>
+        <td>required</td>
+        <td>Transfer amount</td>
     </tr>
     <tr>
         <th>created</th>
-        <td>必填</td>
-        <td>提交时间 10位时间戳</td>
+        <td>required</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>sign</th>
-        <td>必填</td>
-        <td>MD5签名结果</td>
+        <td>required</td>
+        <td>MD5 Signature result</td>
     </tr>
     <tr>
-        <th>加密实例</th>
+        <th>Encryption instance</th>
         <td colspan="2">sign =
             md5(access_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx&amp;coin_type=1&amp;created=1386844119&amp;id=2&amp;method=order_info&amp;secret_key=xxxxxxxx-xxxxxxxx-xxxxxxxx-xxxxxxxx)
         </td>
     </tr>
     <tr>
         <th>coin_type</th>
-        <td>选填填</td>
-        <td>币种 1 比特币（默认） 2 莱特币， 不参与签名</td>
+        <td>optional</td>
+        <td>Currency type: 1 BTC(default); 2 LTC. Not participate in signature.</td>
     </tr>
     </tbody>
 </table>
-####返回结果
+####Results returned
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>id</th>
-        <td>转账记录id</td>
+        <td>Transfer record id</td>
     </tr>
     <tr>
         <th>result</th>
-        <td>转账结果 成功状态 success</td>
+        <td>Transfer result: success</td>
     </tr>
     </tbody>
 </table>
