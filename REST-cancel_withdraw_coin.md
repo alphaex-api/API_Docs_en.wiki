@@ -12,7 +12,7 @@
     <tr>
         <th>method</th>
         <td>required</td>
-        <td>Request method cancel_withdraw_coin</td>
+        <td>Request method: cancel_withdraw_coin</td>
     </tr>
     <tr>
         <th>access_key</th>
@@ -22,7 +22,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, 10 Timestamp</td>
     </tr>
     <tr>
         <th>withdraw_coin_id</th>
@@ -42,11 +42,11 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, if you enter password when you submit order, this parameter is required</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market, usd:USD market, the default is cny)</td>
     </tr>
     </tbody>
 </table>
-####Return to  the result
+####Results returned
 <table class="table table-bordered">
     <thead>
     <tr>
