@@ -38,7 +38,7 @@
     <tr>
         <th>market</th>
         <td>optional</td>
-        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:US Dollars market，the default is cny)</td>
+        <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
     </tr>
     </tbody>
 </table>
@@ -85,15 +85,15 @@
     </tr>
     <tr>
         <th>loan_cny_display</th>
-        <td>Application for the amount of RMB（SD exchange market returns loan_usd_display）</td>
+        <td>Application for loan in CNY（USD exchange market returns loan_usd_display）</td>
     </tr>
     <tr>
         <th>loan_btc_display</th>
-        <td>Application for the amount of Bitcoin</td>
+        <td>Application for loan in BTC</td>
     </tr>
     <tr>
         <th>loan_ltc_display</th>
-        <td>Application for the amount of Litecoin（only RMB exchange market will return）</td>
+        <td>Application for loan in LTC（only RMB exchange market will return）</td>
     </tr>
     </tbody>
 </table>
