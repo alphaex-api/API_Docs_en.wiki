@@ -234,7 +234,7 @@ Return message formats from market data server to client are listed as follows:
 		<tr>
 			<th>symbolIdList</th>
 			<td>Required</td>
-			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":K line chart period array,"percent":Array of market depth percentage }]}</td>
+			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":Candlestick charts period array,"percent":Array of market depth percentage }]}</td>
 			<td>A symbol list that needs to push, from one to several trading code. Each push message includes trading code, message type, and push strategy.</td>
 		</tr>
 	</tbody>
@@ -324,7 +324,7 @@ Return message formats from market data server to client are listed as follows:
 		<tr>
 			<th>symbolIdList</th>
 			<td>Required</td>
-			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":K line chart period array,"percent":Array of market depth percentage}]}</td>
+			<td>{Name:[{"symbolId":Array,"pushType":Array,"period":Candlestick charts period array,"percent":Array of market depth percentage}]}</td>
 			<td>A symbol list that needs to push, from one to several trading code. Each push message includes trading code, message type, and push strategy.</td>
 		</tr>
 	</tbody>
@@ -421,25 +421,25 @@ Return message formats from market data server to client are listed as follows:
 			<th>from</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Begin time, latest 300 items in time- interval default .</td>
+			<td>Begin time, default is the latest 300 items in time-interval.</td>
 		</tr>
 		<tr>
 			<th>to</th>
 			<td>Optional</td>
 			<td></td>
-			<td>End time, default to the latest.</td>
+			<td>End time, default is the latest.</td>
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client listed as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -460,7 +460,7 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
@@ -483,25 +483,25 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####6) Get history candlestick details
+####6) Get candlestick charts history details
 
 
-	reqKLine--Get history candlestick info, default 300 items.<br>
-	Client requests additions from market data server listed as follows:
+	reqKLine--Get history candlestick charts info, default is the latest 300 items.<br>
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="7">Get history candlestick data</th>
+			<th rowspan="7">Get candlestick charts history data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -517,13 +517,13 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 		<tr>
 			<th>period</th>
