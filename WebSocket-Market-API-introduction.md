@@ -19,7 +19,7 @@ Socket.IO has 3 types of API: Service API, Market data API, History data API. Th
 	marketDepth：Push market-depth data.<br>
 	marketDepthTopDiff：Push top market-depth difference.<br>
 	marketDepthDiff：Push market-depth difference.<br>
-	lastKLine：Push the last data details from K line chart.<br>
+	lastKLine：Push the last data details from candlestick chart.<br>
 	lastTimeLine：Push the last time-interval data.<br>
 	marketOverview：Push the market overview data.<br>
 	marketStatic：Push market statistics details.(Temporarily not supported)
@@ -29,7 +29,7 @@ Socket.IO has 3 types of API: Service API, Market data API, History data API. Th
 
 
 	reqTimeLine：Request history time-interval.<br>
-	reqKLine：Request history from k line chart data.<br>
+	reqKLine：Request history from candlestick chart data.<br>
 	reqMarketDepthTop：Request top market-depth.<br>
 	reqMarketDepth：Request market-depth.<br>
 	reqTradeDetailTop：Request top trade details.<br>
