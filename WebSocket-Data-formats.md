@@ -379,21 +379,21 @@ Return message formats from market data server to client are listed as follows:
 
 
 	reqTimeLine-- Get time-interval history data. Latest 300 items default.<br>
-	Client requests additions from market data server listed as follows:
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">Get history time-interval data</th>
+			<th rowspan="6">Get time-interval history data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -409,25 +409,25 @@ Return message formats from market data server to client are listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 		<tr>
 			<th>from</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Begin time, default time- interval 300 items.</td>
+			<td>Begin time, latest 300 items in time- interval default .</td>
 		</tr>
 		<tr>
 			<th>to</th>
 			<td>Optional</td>
 			<td></td>
-			<td>End time, default to latest.</td>
+			<td>End time, default to the latest.</td>
 		</tr>
 	</tbody>
 </table>
