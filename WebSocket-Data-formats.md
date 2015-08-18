@@ -535,30 +535,30 @@ Return message formats from market data server to client are listed as follows:
 			<th>from</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Begin time, default time interval of 300 items.</td>
+			<td>Begin time, default is the latest 300 items.</td>
 		</tr>
 		<tr>
 			<th>to</th>
 			<td>Optional</td>
 			<td></td>
-			<td>End time, default to latest</td>
+			<td>End time, default is the latest.</td>
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client listed as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="7">Get history candlestick data</th>
+			<th rowspan="7">Get candlestick charts history data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -574,7 +574,7 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
@@ -603,25 +603,25 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####7) Get top market-depth
+####7) Get Top market-depth
 
 
-	reqMarketDepthTop--Get full Top market-depth.<br>
-	Client requests additions from market data server listed as follows:
+	reqMarketDepthTop--Get complete Top market-depth.<br>
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">Get top market-depth data</th>
+			<th rowspan="4">Get Top market-depth data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -637,34 +637,34 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client listed as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="7">Get top market-depth data</th>
+			<th rowspan="7">Get Top market-depth data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
-			<td>For client version</td>
+			<td>Client version</td>
 		</tr>
 		<tr>
 			<th>msgType</th>
@@ -676,7 +676,7 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
@@ -694,7 +694,7 @@ Market data server returns additions to the client listed as follows:
 			<th>version</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Market data snapshot(Removed)</td>
+			<td>Market data snapshot</td>
 		</tr>
 		<tr>
 			<th>payload</th>
@@ -708,17 +708,17 @@ Market data server returns additions to the client listed as follows:
 ####8) Get market-depth
 
 
-	reqMarketDepth--Get full market-depth.<br>
-	Client requests additions from market data server listed as follows:
+	reqMarketDepth--Get complete market-depth data.<br>
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -739,13 +739,13 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 		<tr>
 			<th>percent</th>
@@ -755,15 +755,15 @@ Market data server returns additions to the client listed as follows:
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client listed as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -784,7 +784,7 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
@@ -796,7 +796,7 @@ Market data server returns additions to the client listed as follows:
 			<th>version</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Market-depth snapshot (Removed)</td>
+			<td>Market-depth snapshot</td>
 		</tr>
 		<tr>
 			<th>payload</th>
@@ -807,20 +807,20 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####9) Get top trade details
+####9) Get Top trading details
 
 
-	reqMarketDetail --Get full market-depth.<br>
-	Client requests additions from market data server listed as follows:
+	reqMarketDetail --Get complete market-depth.<br>
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
@@ -841,36 +841,36 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 		<tr>
 			<th>Count</th>
 			<td>Optional</td>
 			<td></td>
-			<td>Get exact number of detailed information, 50 defaults</td>
+			<td>Number of detailed information received, 50 entries default</td>
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client listed as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">Get top trade details</th>
+			<th rowspan="6">Get Top market depth data</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -886,7 +886,7 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
@@ -909,25 +909,25 @@ Market data server returns additions to the client listed as follows:
 	</tbody>
 </table>
 
-####10)	 Get market details
+####10)	 Get order book details
 
 
-	reqMarketDetail--Get market details.<br>
-	Client requests additions from market data server listed as follows:
+	reqMarketDetail--Get complete market depth details.<br>
+	Request message formats from client to market data server are listed as follows:
 
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="4">Get market details</th>
+			<th rowspan="4">Get order book details</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -943,30 +943,30 @@ Market data server returns additions to the client listed as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>symbolId</th>
 			<td>Required</td>
 			<td>btccny</td>
-			<td>Symbol list(integration, string, json object, json array)</td>
+			<td>Symbol list,from one to several trading code</td>
 		</tr>
 	</tbody>
 </table>
-Market data server returns additions to the client list as follows:
+Return message formats from market data server to client are listed as follows:
 <table class="table table-bordered">
 	<thead>
 		<tr>
-			<th style="width: 200px;">Name</th>
+			<th style="width: 200px;">Interface Name</th>
 			<th>Field name</th>
 			<th style="width: 60px;">Fill type</th>
 			<th>Value</th>
-			<th>Comments</th>
+			<th>Remark</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<th rowspan="6">Get market details</th>
+			<th rowspan="6">Get order book details</th>
 			<th>version</th>
 			<td>Required</td>
 			<td>1</td>
@@ -982,7 +982,7 @@ Market data server returns additions to the client list as follows:
 			<th>requestIndex</th>
 			<td>Optional</td>
 			<td>100</td>
-			<td>Get serial number to sort multiple requests, the server side will echo back the consistent data that client posted.</td>
+			<td>Get serial number to sort multiple requests. The server side will echo back the consistent data that client posted.</td>
 		</tr>
 		<tr>
 			<th>retCode</th>
