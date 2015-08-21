@@ -6,27 +6,27 @@ All API method calls will return in JSON format with the associated errors when 
 <table class="table table-bordered">
     <thead>
     <tr>
-        <th>字段名</th>
-        <th>描述</th>
+        <th>Field name</th>
+        <th>Description</th>
     </tr>
     </thead>
     <tbody>
     <tr>
         <th>code</th>
-        <td>错误代码</td>
+        <td>error code</td>
     </tr>
     <tr>
         <th>message</th>
-        <td>错误消息内容</td>
+        <td>error message</td>
     </tr>
     <tr>
         <th>msg</th>
-        <td>错误消息内容（兼容旧版本）</td>
+        <td>error message, compatible with old API version</td>
     </tr>
     </tbody>
 </table>
 
-code代码含义如下：
+Code meanings are as follows:
 <table class="table table-bordered">
     <thead>
     <tr>
