@@ -41,7 +41,7 @@ Market data server address: hq.huobi.com:80
 		<tr>
 			<th>symbolIdList</th>
 			<td>Optional</td>
-			<td>[btccny,ltccny]</td>
+			<td>[btccny,ltccny,btcusd]</td>
 			<td>List of trading code, from zero to several. All symbols will return if no code exists.</td>
 		</tr>
 	</tbody>
