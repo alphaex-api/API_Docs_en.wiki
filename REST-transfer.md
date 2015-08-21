@@ -37,7 +37,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time, 10 Timestamp</td>
+        <td>Request time, unix timestamp in second, length is 10 </td>
     </tr>
     <tr>
         <th>sign</th>
@@ -53,7 +53,7 @@
     <tr>
         <th>coin_type</th>
         <td>optional</td>
-        <td>Currency type: 1 BTC(default); 2 LTC. Not participate in signature.</td>
+        <td>Digital coin type: 1 BTC(default); 2 LTC. Not participate in signature.</td>
     </tr>
     </tbody>
 </table>
@@ -76,4 +76,3 @@
     </tr>
     </tbody>
 </table>
-
