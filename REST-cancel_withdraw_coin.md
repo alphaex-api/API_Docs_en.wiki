@@ -22,7 +22,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time, 10 Timestamp</td>
+        <td>Request time, unix timestamp in second, length is 10 </td>
     </tr>
     <tr>
         <th>withdraw_coin_id</th>
@@ -65,4 +65,3 @@
     </tr>
     </tbody>
 </table>
-
