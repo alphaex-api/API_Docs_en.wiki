@@ -22,7 +22,7 @@
     <tr>
         <th>coin_type</th>
         <td>required</td>
-        <td>Currency type 1 is Bitcoin. Currency type 2 is Litecoin</td>
+        <td>Digital coin type 1 is Bitcoin, coin type 2 is Litecoin</td>
     </tr>
     <tr>
         <th>id</th>
@@ -32,7 +32,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time, 10 Timestamp</td>
+        <td>Request time, unix timestamp in second, length is 10</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -99,7 +99,7 @@
     </tr>
     <tr>
         <th>status</th>
-        <td>status　0: Not completed. 1: Part of the transaction has completed.　2: Completed. 　3: Canceled. 4: Abandoned. 5: Abnormal. 6: Part of the transaction has been canceled. 7: Waiting in line</td>
+        <td>status　0: Not completed. 1: Part of the transaction has completed.　2: Completed. 　3: Canceled. 4: Abandoned. 5: Abnormal. 6: Part of the transaction has been canceled. 7: Queue</td>
     </tr>
     </tbody>
 </table>
