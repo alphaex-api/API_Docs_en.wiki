@@ -26,7 +26,7 @@
 * Order Book And Filled Orders [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
 
 ##FIX Market API V2
-* Huobi.com FIX API Brif[`General`](FIX-v2-General)<br>
+* General Information of Huobi FIX API[`General`](FIX-v2-General)<br>
 * Session Management [`Session`](FIX-v2-Session)<br>
 * Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
 * Market Data Interface [`Market-Data-Interface`](FIX-v2-Market-Data-Interface)<br>
