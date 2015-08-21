@@ -22,7 +22,7 @@
     <tr>
         <th>created</th>
         <td>required</td>
-        <td>Request time 10 Timestamp</td>
+        <td>Request time, unix timestamp in second, length is 10</td>
     </tr>
     <tr>
         <th>sign</th>
@@ -69,7 +69,7 @@
     </tr>
     <tr>
         <th>available_ltc_display</th>
-        <td>Available Litecoin（only RMB exchange market will return）</td>
+        <td>Available Litecoin（only in RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>frozen_cny_display</th>
@@ -81,7 +81,7 @@
     </tr>
     <tr>
         <th>frozen_ltc_display</th>
-        <td>Frozen Litecoin（only RMB exchange market will return）</td>
+        <td>Frozen Litecoin（only in RMB exchange market will return）</td>
     </tr>
     <tr>
         <th>loan_cny_display</th>
@@ -93,7 +93,7 @@
     </tr>
     <tr>
         <th>loan_ltc_display</th>
-        <td>Application for loan in LTC（only RMB exchange market will return）</td>
+        <td>Application for loan in LTC（only in RMB exchange market will return）</td>
     </tr>
     </tbody>
 </table>
