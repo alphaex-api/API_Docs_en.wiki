@@ -25,7 +25,7 @@
 * Candlestick Chart [`Candlestick-Chart`](REST-Candlestick-Chart)<br>
 * Order Book And Filled Orders [`Order-Book-and-TAS`](REST-Order-Book-and-TAS)<br>
 
-##FIX Market API V2
+##FIX Market API V2 (Currently only supports CNY spot)
 * General Info of Huobi FIX API[`General`](FIX-v2-General)<br>
 * Session Management [`Session`](FIX-v2-Session)<br>
 * Trading Interface [`Trading Interface`](FIX-v2-Trading Interface)<br>
