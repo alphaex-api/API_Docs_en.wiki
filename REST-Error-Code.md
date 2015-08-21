@@ -6,6 +6,30 @@ All API method calls will return in JSON format with the associated errors when 
 <table class="table table-bordered">
     <thead>
     <tr>
+        <th>字段名</th>
+        <th>描述</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <th>code</th>
+        <td>错误代码</td>
+    </tr>
+    <tr>
+        <th>message</th>
+        <td>错误消息内容</td>
+    </tr>
+    <tr>
+        <th>msg</th>
+        <td>错误消息内容（兼容旧版本）</td>
+    </tr>
+    </tbody>
+</table>
+
+code代码含义如下：
+<table class="table table-bordered">
+    <thead>
+    <tr>
         <th>code</th>
         <th>msg/message</th>
     </tr>
