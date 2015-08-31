@@ -1,9 +1,11 @@
 ##Order Book And Real-time Filled data
 `Currently only supports CNY spot`
 ###Data file：
-[BTC] `http://api.huobi.com/staticmarket/detail_btc_json.js`
+[BTC-CNY] `http://api.huobi.com/staticmarket/detail_btc_json.js`
 
-[LTC] `http://api.huobi.com/staticmarket/detail_ltc_json.js`
+[LTC-CNY] `http://api.huobi.com/staticmarket/detail_ltc_json.js`
+
+[BTC-USD] `http://api.huobi.com/usdmarket/detail_btc_json.js`
 
 ###Data format:(json)：
 ```javascript
