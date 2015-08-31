@@ -1,5 +1,3 @@
-[返回首页](../wiki)
+[Home](../wiki)
 
-[zh-CN](../../API_Docs/wiki)
-
-[old](../../API_Docs_old/wiki)
+zh-CN Documents [click here](../../API_Docs/wiki/)
