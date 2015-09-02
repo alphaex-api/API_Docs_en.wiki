@@ -5,6 +5,5 @@ The Financial Information Exchange("FIX") Protocol is a series of messaging spec
 Huobi uses the standard header and trailer structure for all messages: Header + Body + trailer
 Each message is marked by = and separated by "<>". Excluded some of the special specifications, all messages are sorted by random order and ended with "|".
 
-```
-8=FIX.4.4|9=144|35=V|34=2|49=234abcxyzc|52=20140411-13:49:41.295|56=EXCHANGE|262=md1397224181279| 263=1|264=100|146=1|55=BTC/CNY|267=6|269=4|269=5|269=7|269=8|269=9|269=B|10=249|
-```
+
+**8=FIX.4.4|9=144|35=V|34=2|49=234abcxyzc|52=20140411-13:49:41.295|56=EXCHANGE|262=md1397224181279| 263=1|264=100|146=1|55=BTC/CNY|267=6|269=4|269=5|269=7|269=8|269=9|269=B|10=249|**
