@@ -14,15 +14,19 @@
 
 ##Depth Data interface （json format）
 ###Data file
-[BTC] `http://api.huobi.com/staticmarket/depth_btc_json.js`
+[BTC-CNY] `http://api.huobi.com/staticmarket/depth_btc_json.js`
 
-[LTC] `http://api.huobi.com/staticmarket/depth_ltc_json.js`
+[LTC-CNY] `http://api.huobi.com/staticmarket/depth_ltc_json.js`
+
+[BTC-USD] `http://api.huobi.com/usdmarket/depth_btc_json.js`
 
 The number of specific Depth Data（1-150 entries） 
 
-[BTC] `http://api.huobi.com/staticmarket/depth_btc_X.js`
+[BTC-CNY] `http://api.huobi.com/staticmarket/depth_btc_X.js`
 
-[LTC] `http://api.huobi.com/staticmarket/depth_ltc_X.js`
+[LTC-CNY] `http://api.huobi.com/staticmarket/depth_ltc_X.js`
+
+[BTC-USD] `http://api.huobi.com/usdmarket/depth_btc_X.js`
 
 X represents the number of returned Depth Date, range from 1-150
 
@@ -32,4 +36,3 @@ X represents the number of returned Depth Date, range from 1-150
 ```
 
 Sell:price:amount,...    Buy:price:amount...
-
