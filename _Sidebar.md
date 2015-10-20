@@ -20,7 +20,10 @@
 * [Cancel BTC/LTC Withdrawal](REST-cancel_withdraw_coin)<br>
 * [Get BTC/LTC Withdrawal Results](REST-get_withdraw_coin_result)<br> 
 * [Internal Transfer](REST-transfer)<br> 
-
+* [Loan](REST-loan)<br>
+* [Repayment](REST-repayment)<br>
+* [Get the limit of loan](REST-get_loan_available)<br>
+* [Get list of leverages](REST-get_loans)<br>
 ###REST Market API
 * [Interval Chart](REST-Interval)<br>
 * [Candlestick Chart](REST-Candlestick-Chart)<br>
