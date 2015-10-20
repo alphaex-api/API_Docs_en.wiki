@@ -19,6 +19,7 @@
 * Withdraw BTC/LTC [`withdraw_coin`](REST-withdraw_coin)<br>
 * Cancel BTC/LTC Withdrawal [`cancel_withdraw_coin`](REST-cancel_withdraw_coin)<br>
 * Get BTC/LTC Withdrawal Results [`get_withdraw_coin_result`](REST-get_withdraw_coin_result)<br> 
+* Internal Transfer[`transfer`](REST-transfer)<br> 
 * Loan [`loan`](REST-loan)<br>
 * Repayment [`repayment`](REST-repayment)<br>
 * Get the limit of loan [`get_loan_available`](REST-get_loan_available)<br>
