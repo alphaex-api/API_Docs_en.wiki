@@ -24,6 +24,7 @@
 * [Repayment](REST-repayment)<br>
 * [Get the limit of loan](REST-get_loan_available)<br>
 * [Get list of leverages](REST-get_loans)<br>
+
 ###REST Market API
 * [Interval Chart](REST-Interval)<br>
 * [Candlestick Chart](REST-Candlestick-Chart)<br>
