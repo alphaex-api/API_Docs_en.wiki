@@ -53,7 +53,8 @@
     </tr>
     </tbody>
 </table>
-####Results returned
+####Return to the result
+#####success
 <table class="table table-bordered">
     <thead>
     <tr>
@@ -72,3 +73,41 @@
     </tr>
     </tbody>
 </table>
+#####e.g.：
+```javascript
+{
+    “id”:”1234”,
+	“result”:”success”
+}
+```
+#####failure
+<table class="table table-bordered">
+    <thead>
+    <tr>
+        <th>Field name</th>
+        <th>Description</th>
+    </tr>
+    </thead>
+    <tbody>
+    <tr>
+        <th>code</th>
+        <td>failure code</td>
+    </tr>
+    <tr>
+        <th>msg</th>
+        <td>failure message（Compatibility with older versions）</td>
+    </tr>
+    <tr>
+        <th>message</th>
+        <td>failure message</td>
+    </tr>
+    </tbody>
+</table>
+#####e.g.：
+```javascript
+{
+	“code”:xxx,
+	“message”:”xxx”,
+	“msg”:”xxx”
+}
+```
