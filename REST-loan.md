@@ -17,7 +17,7 @@
     <tr>
         <th>access_key</th>
         <td>required</td>
-        <td>Access key</td>
+        <td>Access to the public key</td>
     </tr>
     <tr>
         <th>amount</th>
