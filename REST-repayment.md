@@ -22,7 +22,7 @@
      <tr>
         <th>loan_id</th>
         <td>required</td>
-        <td>Id of loan record</td>
+        <td>Margin id</td>
     </tr>
     <tr>
         <th>amount</th>
@@ -75,7 +75,7 @@
     <tbody>
     <tr>
         <th>id</th>
-        <td>Id of loan record</td>
+        <td>Margin id</td>
     </tr>
     <tr>
         <th>result</th>
