@@ -53,7 +53,7 @@
     <tbody>
     <tr>
         <th>cny_net_asset</th>
-        <td>Cny net asset(only in cny exchange market will return)</td>
+        <td>Cny net asset(return only in cny market)</td>
     </tr>
     <tr>
         <th>btc_net_asset</th>
@@ -65,11 +65,11 @@
     </tr>
     <tr>
         <th>usd_net_asset</th>
-        <td>USD net asset(only in usd exchange market will return)</td>
+        <td>USD net asset(return only in usd market)</td>
     </tr>
     <tr>
         <th>loaned_cny</th>
-        <td>Loaned CNY (only in cny exchange market will return)</td>
+        <td>Loaned CNY (return only in cny market)</td>
     </tr>
     <tr>
         <th>loaned_btc</th>
@@ -81,23 +81,23 @@
     </tr>
     <tr>
         <th>loaned_usd</th>
-        <td>Loaned USD(only in usd exchange market will return)</td>
+        <td>Loaned USD(return only in usd market)</td>
     </tr>
     <tr>
         <th>can_loan_cny</th>
-        <td>how much cny can be loaned(only in cny exchange market will return)</td>
+        <td>available amount of cny for application(return only in cny market)</td>
     </tr>
     <tr>
         <th>can_loan_btc</th>
-        <td>how much bitcoin can be loaned</td>
+        <td>available amount of Bitcoin for application</td>
     </tr>
     <tr>
         <th>can_loan_ltc</th>
-        <td>how much litecoin can be loaned</td>
+        <td>available amount of Litecoin for application</td>
     </tr>
     <tr>
         <th>can_loan_usd</th>
-        <td>how much usd can be loaned(only in usd exchange market will return)</td>
+        <td>available amount of USD for application(return only in usd market)</td>
     </tr>
     </tbody>
 </table>
@@ -129,15 +129,15 @@
     <tbody>
     <tr>
         <th>code</th>
-        <td>failure code </td>
+        <td>error code </td>
     </tr>
     <tr>
         <th>msg</th>
-        <td>failure message（Compatibility with older versions）</td>
+        <td>error message（compatible with older versions）</td>
     </tr>
     <tr>
         <th>message</th>
-        <td>failure message</td>
+        <td>error message</td>
     </tr>
     </tbody>
 </table>
