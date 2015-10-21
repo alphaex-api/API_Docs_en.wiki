@@ -1,4 +1,4 @@
-##Get list of leverages
+##Get list of margins
 ###get_loans
 <table class="table table-bordered">
     <thead>
