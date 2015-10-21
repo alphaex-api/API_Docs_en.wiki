@@ -69,19 +69,19 @@
     </tr>
     <tr>
         <th>loaned_cny</th>
-        <td>Loaned CNY (return only in cny market)</td>
+        <td>Applied CNY (return only in cny market)</td>
     </tr>
     <tr>
         <th>loaned_btc</th>
-        <td>Loaned Bitcoin</td>
+        <td>Applied Bitcoin</td>
     </tr>
     <tr>
         <th>loaned_ltc</th>
-        <td>Loaned Litecoin</td>
+        <td>Applied Litecoin</td>
     </tr>
     <tr>
         <th>loaned_usd</th>
-        <td>Loaned USD(return only in usd market)</td>
+        <td>Applied USD(return only in usd market)</td>
     </tr>
     <tr>
         <th>can_loan_cny</th>
