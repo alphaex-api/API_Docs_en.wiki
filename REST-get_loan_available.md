@@ -1,4 +1,4 @@
-##Get the limit of leverage
+##Get the limit of margin
 ###get_loan_available
 <table class="table table-bordered">
     <thead>
