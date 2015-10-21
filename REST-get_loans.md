@@ -53,23 +53,23 @@
     <tbody>
     <tr>
         <th>id</th>
-        <td>leverage record id</td>
+        <td>Margin id</td>
     </tr>
     <tr>
         <th>type</th>
-        <td>type of leverage：1 CNY 2 Bitcoin 3 Litecoin 4 USD</td>
+        <td>Margin type：1 CNY 2 Bitcoin 3 Litecoin 4 USD</td>
     </tr>
     <tr>
         <th>status</th>
-        <td>leverage status：0 Outstanding 1 Partial 2 Paid up</td>
+        <td>Margin status：0 Unpaid 1 Partly repaid 3 Fully repaid</td>
     </tr>
     <tr>
         <th>loan_amount</th>
-        <td>leverage has been applied</td>
+        <td>Applied amount</td>
     </tr>
     <tr>
         <th>repayment_amount</th>
-        <td>leverage has been repaid</td>
+        <td>Repaid amount</td>
     </tr>
     <tr>
         <th>interest_rate</th>
@@ -77,19 +77,19 @@
     </tr>
     <tr>
         <th>interest_nopay</th>
-        <td>factorage unpaid</td>
+        <td>interest fee of unpaid amount</td>
     </tr>
     <tr>
         <th>interest_payed</th>
-        <td>factorage paid</td>
+        <td>interest fee of repaid amount</td>
     </tr>
     <tr>
         <th>interest_time</th>
-        <td>interest time</td>
+        <td>interest begin time</td>
     </tr>
     <tr>
         <th>apply_time</th>
-        <td>apply time</td>
+        <td>application time</td>
     </tr>
     <tr>
         <th>last_processed_time</th>
@@ -97,11 +97,11 @@
     </tr>
     <tr>
         <th>free_interest</th>
-        <td>interest-free limit</td>
+        <td>interest-free amount</td>
     </tr>
     <tr>
         <th>free_end_time</th>
-        <td>deadline of interest-free</td>
+        <td>end of interest-free period</td>
     </tr>
     </tbody>
 </table>
@@ -137,15 +137,15 @@
     <tbody>
     <tr>
         <th>code</th>
-        <td>failure code</td>
+        <td>error code</td>
     </tr>
     <tr>
         <th>msg</th>
-        <td>failure message（Compatibility with older versions）</td>
+        <td>error message（compatible with older versions）</td>
     </tr>
     <tr>
         <th>message</th>
-        <td>failure message</td>
+        <td>error message</td>
     </tr>
     </tbody>
 </table>
