@@ -20,10 +20,10 @@
 * Cancel BTC/LTC Withdrawal [`cancel_withdraw_coin`](REST-cancel_withdraw_coin)<br>
 * Get BTC/LTC Withdrawal Results [`get_withdraw_coin_result`](REST-get_withdraw_coin_result)<br> 
 * Internal Transfer[`transfer`](REST-transfer)<br> 
-* Loan [`loan`](REST-loan)<br>
+* Margin Application [`loan`](REST-loan)<br>
 * Repayment [`repayment`](REST-repayment)<br>
-* Get the limit of loan [`get_loan_available`](REST-get_loan_available)<br>
-* Get list of leverages [`get_loans`](REST-get_loans)<br>
+* Get the limit of margin [`get_loan_available`](REST-get_loan_available)<br>
+* Get list of margins [`get_loans`](REST-get_loans)<br>
 
 ###REST Market API
 * Interval Chart [`Interval`](REST-Interval)<br>
