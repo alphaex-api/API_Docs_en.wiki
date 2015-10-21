@@ -49,7 +49,7 @@
     <tr>
         <th>repay_all</th>
         <td>optional</td>
-        <td>Whether repay all(1) or not(0),0 is default.Not participate in the sign signature process.</td>
+        <td>Repay full amount? No is 0;Yes is 1. Default is 0.</td>
     </tr>
     <tr>
         <th>repay_type</th>
@@ -102,15 +102,15 @@
     <tbody>
     <tr>
         <th>code</th>
-        <td>failure code</td>
+        <td>error code</td>
     </tr>
     <tr>
         <th>msg</th>
-        <td>failure message（Compatibility with older versions）</td>
+        <td>error message（compatible with older versions）</td>
     </tr>
     <tr>
         <th>message</th>
-        <td>failure message</td>
+        <td>error message</td>
     </tr>
     </tbody>
 </table>
