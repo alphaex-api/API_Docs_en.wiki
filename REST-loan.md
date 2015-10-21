@@ -27,7 +27,7 @@
     <tr>
         <th>loan_type</th>
         <td>required</td>
-        <td>loan type 1 is cny,loan type 2 is Bitcoin, loan type 2 is Litecoin</td>
+        <td>loan type 1 is cny,loan type 2 is Bitcoin, loan type 3 is Litecoin</td>
     </tr>
     <tr>
         <th>created</th>
@@ -91,15 +91,15 @@
     <tbody>
     <tr>
         <th>code</th>
-        <td>failure code</td>
+        <td>error code</td>
     </tr>
     <tr>
         <th>msg</th>
-        <td>failure message（Compatibility with older versions）</td>
+        <td>error message（compatible with older versions）</td>
     </tr>
     <tr>
         <th>message</th>
-        <td>failure message</td>
+        <td>error message</td>
     </tr>
     </tbody>
 </table>
