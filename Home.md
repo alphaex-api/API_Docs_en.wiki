@@ -13,7 +13,6 @@
 * Buy (market order) [`buy_market`](REST-buy_market)<br>
 * Sell (market order) [`sell_market`](REST-sell_market)<br>
 * Cancel An Order [`cancel_order`](REST-cancel_order)<br>
-* Modify An Order [`modify_order`](REST-modify_order)<br>
 * Get Latest 10 Deal Orders [`get_new_deal_orders`](REST-get_new_deal_orders)<br>
 * Get Order ID By Trade ID [`get_order_id_by_trade_id`](REST-get_order_id_by_trade_id)<br>
 * Withdraw BTC/LTC [`withdraw_coin`](REST-withdraw_coin)<br>
