@@ -99,7 +99,7 @@
     </tr>
     <tr>
         <th>status</th>
-        <td>status　0: Not completed. 1: Part of the transaction has completed.　2: Completed. 　3: Canceled. 4: Abandoned. 5: Abnormal. 6: Part of the transaction has been canceled. 7: Queue</td>
+        <td>status　0: Not completed. 1: Part of the transaction has completed.　2: Completed. 　3: Canceled. 4: Abandoned.（out of use）5: Abnormal. 6: Part of the transaction has been canceled. 7: Queue</td>
     </tr>
     </tbody>
 </table>
