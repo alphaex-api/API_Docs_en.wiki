@@ -52,11 +52,6 @@
         <td>Repay full amount? No is 0;Yes is 1. Default is 0.</td>
     </tr>
     <tr>
-        <th>repay_type</th>
-        <td>optional</td>
-        <td>Repayment type,user is 1, system is 2, 1 is default.Not participate in the sign signature process.</td>
-    </tr>
-    <tr>
         <th>market</th>
         <td>optional</td>
         <td>Not participate in the sign signature process, the transaction market(cny:RMB market，usd:USD market，the default is cny)</td>
