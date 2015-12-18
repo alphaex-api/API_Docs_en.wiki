@@ -27,7 +27,7 @@
     <tr>
         <th>loan_type</th>
         <td>required</td>
-        <td>loan type 1 is cny,loan type 2 is Bitcoin, loan type 3 is Litecoin</td>
+        <td>loan type 1 is cny,loan type 2 is Bitcoin, loan type 3 is Litecoin,loan type 4 is usd</td>
     </tr>
     <tr>
         <th>created</th>
