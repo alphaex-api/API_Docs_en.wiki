@@ -144,6 +144,10 @@ Code meanings are as follows:
         <td>Request is missing necessary parameters</td>
     </tr>
     <tr>
+        <th>62</th>
+        <td>Your ip {xxx.xxx.xxx.xxx} is not trusted.</td>
+    </tr>
+    <tr>
         <th>63</th>
         <td>Request parameter is not correct</td>
     </tr>
