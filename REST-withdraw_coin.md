@@ -50,6 +50,11 @@
         </td>
     </tr>
     <tr>
+        <th>trade_password</th>
+        <td>optional</td>
+        <td>Not participate in the sign signature process, for security reasons，this parameter is necessary to withdraw coin</td>
+    </tr>
+    <tr>
         <th>market</th>
         <td>optional</td>
         <td>Not participate in the sign signature process, the transaction market(cny:RMB market, usd:USD market, the default is cny)</td>
