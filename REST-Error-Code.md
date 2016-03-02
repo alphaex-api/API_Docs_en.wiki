@@ -356,6 +356,10 @@ Code meanings are as follows:
             <td>Please use POST to submit requests</td>
         </tr>
         <tr>
+            <th>301</th>
+            <td>The last time you changed the asset password is {yyyy-MM-dd hh:mm:ss}. For asset safety, withdrawal is not allowed after changing password within 24hrs.</td>
+        </tr>
+        <tr>
             <th>302</th>
             <td>Withdrawals are not allowed</td>
         </tr>
