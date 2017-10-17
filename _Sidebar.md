@@ -1,10 +1,10 @@
-# Websocket (Market)
+# Websocket
 
 * [General](WS_General)
 * [Reference](WS_Reference)
 * [Demo](https://github.com/huobiapi/websocket-api-sample)
 
-# Rest (Market & Trade)
+# Rest
 
 * [General](REST_General)
 * [Endpoints](REST_Endpoints)
