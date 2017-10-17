@@ -1,4 +1,4 @@
-# Home
+# General
 
 The Huobi APIs are designed to allow access to all of the features of the Huobi platform. The end goal is to allow people to potentially recreate the entire platform on their own.
 
