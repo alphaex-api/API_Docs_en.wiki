@@ -22,7 +22,7 @@
 ```
 //request
 {
-  "sub": "market.btccny.kline.1min",
+  "sub": "market.ethbtc.kline.1min",
   "id": "id1"
 }
 ```
@@ -32,7 +32,7 @@
 {
   "id": "id1",
   "status": "ok",
-  "subbed": "market.btccny.kline.1min",
+  "subbed": "market.ethbtc.kline.1min",
   "ts": 1489474081631
 }
 ```
@@ -41,7 +41,7 @@ After subscribe,you will receive updates upon any change.
 
 ```
 {
-  "ch": "market.btccny.kline.1min",
+  "ch": "market.ethbtc.kline.1min",
   "ts": 1489474082831,
   "tick": {
     "id": 1489464480,
@@ -164,7 +164,7 @@ After subscribe,you will receive updates upon any change.
 
 ```
 {
-  "ch": "market.btccny.depth.step0",
+  "ch": "market.ethbtc.depth.step0",
   "ts": 1489474082831,
   "data": [
     "bids": [
@@ -215,7 +215,7 @@ market.$symbol$.depth.$type$
 ```
 //request
 {
-  "req": "market.btccny.depth.step0",
+  "req": "market.ethbtc.depth.step0",
   "id": "id10"
 }
 ```
@@ -223,7 +223,7 @@ market.$symbol$.depth.$type$
 ```
 //response
 {
-  "rep": "market.btccny.depth.step0",
+  "rep": "market.ethbtc.depth.step0",
   "status": "ok",
   "id": "id10",
   "data": [
