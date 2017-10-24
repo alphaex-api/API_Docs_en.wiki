@@ -12,7 +12,7 @@ https://api.huobi.pro/v1
 2. 基于安全考虑，除行情API 外的 API 请求都必须进行签名运算。一个合法的请求由以下几部分组成：
     
     - 方法请求地址
-    即访问服务器地址：be.huobi.com后面跟上方法名，比如be.huobi.com/v1/order/orders。
+    即访问服务器地址：api.huobi.pro后面跟上方法名，比如api.huobi.pro/v1/order/orders。
     
     - API 访问密钥（AccessKeyId）
     您申请的APIKEY 中的AccessKey。
@@ -34,7 +34,7 @@ https://api.huobi.pro/v1
     签名计算得出的值，用于确保签名有效和未被篡改。
 
     ```
-    https://be.huobi.com/v1/order/orders?
+    https://api.huobi.pro/v1/order/orders?
     AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx
     &SignatureMethod=HmacSHA256
     &SignatureVersion=2
@@ -52,7 +52,7 @@ https://api.huobi.pro/v1
         下面以查询某订单详情请求为例进行说明
         
         ```
-        https://be.huobi.com/v1/order/orders?
+        https://api.huobi.pro/v1/order/orders?
         AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx
         &SignatureMethod=HmacSHA256
         &SignatureVersion=2
@@ -71,7 +71,7 @@ https://api.huobi.pro/v1
        添加小写的访问地址，后面添加换行符\n。
     
         ```
-        be.huobi.com\n
+        api.huobi.pro\n
         ```
         
         访问方法的路径，后面添加换行符\n。
@@ -113,7 +113,7 @@ https://api.huobi.pro/v1
     
         ```
         GET\n
-        be.huobi.com\n
+        api.huobi.pro\n
         /v1/order/orders\n
         AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&order-id=1234567890
         ```
@@ -125,7 +125,7 @@ https://api.huobi.pro/v1
             
             ```
             GET\n
-            be.huobi.com\n
+            api.huobi.pro\n
             /v1/order/orders\n
             AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&order-id=1234567890
             ```
@@ -150,7 +150,7 @@ https://api.huobi.pro/v1
     4. 最终，发送到服务器的 API 请求应该为：
     
     ```
-    https://be.huobi.com/v1/order/orders?AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&order-id=1234567890&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&Signature=4F65x5A2bLyMWVQj3Aqp%2BB4w%2BivaA7n5Oi2SuYtCJ9o%3D
+    https://api.huobi.pro/v1/order/orders?AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&order-id=1234567890&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&Signature=4F65x5A2bLyMWVQj3Aqp%2BB4w%2BivaA7n5Oi2SuYtCJ9o%3D
     ```
 
 
