@@ -1,4 +1,4 @@
-** Please make your apikey always in private and uncopied. **
+** Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. **
 
 ## Components of a Query Request
 
