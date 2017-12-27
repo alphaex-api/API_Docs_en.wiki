@@ -1,56 +1,57 @@
-# Reference
+# API Reference
 
-``` 请务必设置user agent为 'User-Agent': 'Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/39.0.2171.71 Safari/537.36' ```
 
-## Connection
 
-https://api.huobi.pro/v1
+``` Composition rules of 'symbol' ： 'base-currency' + 'quote-currency'.For 'BTC/USDT' trading,the 'symbol' is btcusdt, and so on.```
 
-#### GET /market/history/kline 获取K线数据
 
-请求参数: 
+### Market API
 
-| 参数名称         | 是否必须  | 类型     | 描述 | 取值范围                                     |
-| ------------ | ----- | ------ | ----------------- |---------------------------------------- |
-| symbol       | true  | string | 交易对 | ethbtc, etcbtc, bccbtc|
-| period       | true  | string | K线类型 | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
-| size | false | integer | 获取数量 | [1,2000] |
+#### GET /market/history/kline  Get Candlestick Data
 
-响应数据: 
+Request: 
 
-| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围           |
-| ------ | ---- | ------ | ---------------------------------------- | -------------- |
-| status | true | string | 请求处理结果                                   | "ok" , "error" |
-| ts     | true | number | 响应生成时间点，单位：毫秒                            |                |
-| tick   | true | object | KLine 数据                                 |                |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.kline.$period |                |
+| param | required  | data type      | description  | default   | value range  |
+| ------------ | ----- | ------ | ----- | ----- | ------- |
+| symbol       | true  | string | trading asset  |  | btcusdt, bccbtc, rcneth ...   |
+| period       | true  | string |    |    | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
+| size | false | integer |   | 150 | [1,2000] |
 
-data 说明: 
+Response: 
+
+| param   | required | data type    | description   | value range   |
+| ------ | ---- | ------ | ----------- | ------ |
+| status | true | string |      | "ok" , "error" |
+| ts     | true | number | timestamp in millisecond  |    |
+| tick   | true | object |     |      |
+| ch     | true | string |   channel,format： market.$symbol.kline.$period |    |
+
+data : 
 
 ```
   "data": [
 {
-    "id": K线id,
-    "amount": 成交量,
-    "count": 成交笔数,
-    "open": 开盘价,
-    "close": 收盘价,当K线为最晚的一根时，是最新成交价
-    "low": 最低价,
-    "high": 最高价,
-    "vol": 成交额, 即 sum(每一笔成交价 * 该笔的成交量)
+    "id": kline id,
+    "amount": trading amount,
+    "count": 
+    "open": Open price,
+    "close": Closing price.If this is a latest kline,this shows the current price
+    "low":  
+    "high": 
+    "vol": volume
   }
 ]
 ```
 
-请求响应示例: 
+Example: 
 
 ```
-/* GET /market/history/kline?period=1day&size=200&symbol=ethbtc */
+/* GET /market/history/kline?period=1day&size=200&symbol=btcusdt */
 {
   "status": "ok",
-  "ch": "market.ethbtc.kline.1day",
+  "ch": "market.btcusdt.kline.1day",
   "ts": 1499223904680,
-  “Data”: [
+  “data”: [
 {
     "id": 1499184000,
     "amount": 37593.0266,
@@ -65,7 +66,7 @@ data 说明:
 ]
 }
 
-/* GET /market/history/kline?period=not-exist&size=200&symbol=ethbtc */
+/* GET /market/history/kline?period=not-exist&size=200&symbol=ethusdt */
 {
   "ts": 1490758171271,
   "status": "error",
@@ -73,7 +74,7 @@ data 说明:
   "err-msg": "invalid period"
 }
 
-/* GET /market/history/kline?period=1day&size=not-exist&symbol=ethbtc */
+/* GET /market/history/kline?period=1day&size=not-exist&symbol=ethusdt */
 {
   "ts": 1490758221221,
   "status": "error",
@@ -90,48 +91,48 @@ data 说明:
 }
 ```
 
-#### GET /market/detail/merged 获取聚合行情(Ticker)
+#### GET /market/detail/merged Get Ticker
 
-请求参数: 
+Request: 
 
-| 参数名称         | 是否必须  | 类型     | 描述 | 取值范围 |
-| ------------ | ----- | ------ | ----------------- | ---------------------------------------- |
-| symbol       | true  | string | 交易对 | ethbtc, etcbtc, bccbtc |
+| param   | required  | data type      | description  | default   | value range   |
+| ------------ | ----- | ------ | -----  | ---  |  ----------- |
+| symbol    | true  | string | trading asset   |   | btcusdt, bccbtc, rcneth ...|
 
-响应数据: 
+Response: 
 
-| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围           |
-| ------ | ---- | ------ | ---------------------------------------- | -------------- |
-| status | true | string | 请求处理结果                                   | "ok" , "error" |
-| ts     | true | number | 响应生成时间点，单位：毫秒                            |                |
-| tick   | true | object | K线数据                                 |                |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.detail.merged |                |
+| param   | required | data type    | description   | value range   |
+| ------ | ---- | ------ | -------  | ----  |
+| status | true | string |    | "ok" , "error" |
+| ts     | true | number | timestamp in millisecond    |     |
+| tick   | true | object | kline data    |      |
+| ch     | true | string | channel, format： market.$symbol.detail.merged |     |
 
-tick 说明: 
+tick : 
 
 ```
   "tick": {
-    "id": K线id,
-    "amount": 成交量,
-    "count": 成交笔数,
-    "open": 开盘价,
-    "close": 收盘价,当K线为最晚的一根时，是最新成交价
-    "low": 最低价,
-    "high": 最高价,
-    "vol": 成交额, 即 sum(每一笔成交价 * 该笔的成交量)
-    "bid": [买1价,买1量],
-    "ask": [卖1价,卖1量]
+    "id":  
+    "amount":  
+    "count":  
+    "open":  
+    "close": Closing price.If this is a latest kline,this shows the current price
+    "low":  
+    "high":  
+    "vol":  volume
+    "bid": [bid1 price, volume],
+    "ask": [ask1 price, volume]
   }
 
 ```
 
-请求响应示例: 
+Example: 
 
 ```
-/* GET /market/detail/merged?symbol=ethbtc */
+/* GET /market/detail/merged?symbol=ethusdt */
 {
 "status":"ok",
-"ch":"market.ethbtc.detail.merged",
+"ch":"market.ethusdt.detail.merged",
 "ts":1499225276950,
 "tick":{
   "id":1499225271,
@@ -158,44 +159,43 @@ tick 说明:
 
 ```
 
-#### GET /market/depth 获取 Market Depth 数据
+#### GET /market/depth   Market Depth  
 
-请求参数:
+Request:
 
-| 参数名称         | 是否必须  | 类型     | 描述 | 取值范围                                     |
-| ------------ | ----- | ------ | ----------------- | ---------------------------------------- |
-| symbol       | true  | string | 交易对 | ethbtc, ltcbtc, etcbtc, bccbtc   |
-| type         | true  | string | Depth 类型 | step0, step1, step2, step3, step4, step5（合并深度0-5）；step0时，不合并深度 |
+| param   | required  | data type      | description    | default   | value range   |
+| ------  | ----- | ------ | ------  | ----- | -------  |
+| symbol     | true  | string | trading asset    |       | btcusdt, bccbtc, rcneth ... |
+| type    | true  | string | Depth data type      |       | step0, step1, step2, step3, step4, step5 |
 
-* 用户选择“合并深度”时，一定报价精度内的市场挂单将予以合并显示。合并深度仅改变显示方式，不改变实际成交价格。
 
-响应数据:
+Response:
 
-| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围            |
-| ------ | ---- | ------ | ---------------------------------------- | --------------- |
-| status | true | string | 状态                                        | "ok" 或者 "error" |
-| ts     | true | number | 响应生成时间点，单位：毫秒                            |                 |
-| tick   | true | object | Depth 数据                                 |                 |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.depth.$type |                 |
+| param   | required | data type    | description    | value range    |
+| ------ | ---- | ------ | -------  | ---  |
+| status | true | string |       | "ok" or "error" |
+| ts     | true | number | timestamp in millisecond    |     |
+| tick   | true | object | Depth     |     |
+| ch     | true | string | channel, format： market.$symbol.depth.$type |  |
 
-tick 说明:
+tick :
 
 ```
   "tick": {
-    "id": 消息id,
-    "ts": 消息生成时间，单位：毫秒,
-    "bids": 买盘,[price(成交价), amount(成交量)], 按price降序,
-    "asks": 卖盘,[price(成交价), amount(成交量)], 按price升序
+    "id": 
+    "ts": millisecond,
+    "bids":  [price , amount ] 
+    "asks":  [price , amount ] 
   }
 ```
 
-请求响应示例:
+Example:
 
 ```
-/* GET /market/depth?symbol=ethbtc&type=step1 */
+/* GET /market/depth?symbol=ethusdt&type=step1 */
 {
   "status": "ok",
-  "ch": "market.ethbtc.depth.step1",
+  "ch": "market.btcusdt.depth.step1",
   "ts": 1489472598812,
   "tick": {
     "id": 1489464585407,
@@ -247,7 +247,7 @@ tick 说明:
   }
 }
 
-/* GET /market/depth?symbol=ethbtc&type=not-exist */
+/* GET /market/depth?symbol=ethusdt&type=not-exist */
 {
   "ts": 1490759358099,
   "status": "error",
@@ -257,48 +257,48 @@ tick 说明:
 ```
 
 
-#### GET /market/trade 获取 Trade Detail 数据
+#### GET /market/trade  Trade Detail 
 
-请求参数:
+Request:
 
-| 参数名称         | 是否必须  | 类型     | 描述 | 取值范围        |
-| ------------ | ----- | ------ | ----------------- | ----------- |
-| symbol       | true  | string | 交易对 | ethbtc, ltcbtc, etcbtc, bccbtc  |
+| param   | required  | data type   | description   | default   | value range  |
+| -------  | ----- | ------ | ------ | ----- | ---- |
+| symbol   | true  | string | trading asset   |   | btcusdt, bccbtc, rcneth ... |
 
-响应数据:
+Response:
 
-| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围            |
-| ------ | ---- | ------ | ---------------------------------------- | --------------- |
-| status | true | string |                                          | "ok" 或者 "error" |
-| ts     | true | number | 响应生成时间点，单位：毫秒                            |                 |
-| tick   | true | object | Trade 数据                                 |                 |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.trade.detail |                 |
+| param   | required | data type    | description   | value range    |
+| ------ | ---- | ------ | ----------| --------------- |
+| status | true | string |    | "ok" or "error" |
+| ts     | true | number | timestamp in millisecond    |      |
+| tick   | true | object | Trade        |     |
+| ch     | true | string | channel, format： market.$symbol.trade.detail |     |
 
-tick 说明：
+tick ：
 
 ```
   "tick": {
-    "id": 消息id,
-    "ts": 最新成交时间,
+    "id":  
+    "ts": millisecond
     "data": [
       {
-        "id": 成交id,
-        "price": 成交价钱,
-        "amount": 成交量,
-        "direction": 主动成交方向,
-        "ts": 成交时间
+        "id":  
+        "price":  
+        "amount":  
+        "direction":  
+        "ts":  
       }
     ]
   }
 ```
 
-请求响应例子:
+Example:
 
 ```
-/* GET /market/trade?symbol=ethbtc */
+/* GET /market/trade?symbol=ethusdt */
 {
   "status": "ok",
-  "ch": "market.ethbtc.trade.detail",
+  "ch": "market.btcusdt.trade.detail",
   "ts": 1489473346905,
   "tick": {
     "id": 600848670,
@@ -323,49 +323,49 @@ tick 说明：
   "err-msg": "invalid symbol"
 }
 ```
-#### GET /market/history/trade 批量获取最近的交易记录
+#### GET /market/history/trade orderbook
 
-请求参数:
+Request:
 
-| 参数名称         | 是否必须  | 类型     | 描述                | 默认值   | 取值范围        |
-| ------------ | ----- | ------ | ----------------- | ----- | ----------- |
-| symbol       | true  | string | 交易对                |       | ethbtc, ltcbtc, etcbtc, bccbtc      |
-| size      | false  |integer| 获取交易记录的数量                |    1   | [1, 2000]      |
+| param   | required  | data type    | description   | default   | value range    |
+| ------- | ----- | ------ | ---- | ----- | ---  |
+| symbol   | true  | string | trading asset   |       | btcusdt, bccbtc, rcneth ... |
+| size  | false  |integer|      |  1   | [1, 2000]    |
 
-响应数据:
+Response:
 
-| 参数名称         | 是否必须  | 类型     | 描述 | 取值范围        |
-| ------------ | ----- | ------ | ----------------- | ----------- |
-| status      | true  | string |              | ok, error      |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.trade.detail  |
-| ts      | true  |integer| 发送时间                |        |
-| data     | true  | object | 成交记录               |        |
+| param   | required  | data type   | description  | default   | value range   |
+| -------- | ----- | ------ | --------  | ----- | ----  |
+| status   | true  | string |    |    | ok, error   |
+| ch     | true | string | channel, format： market.$symbol.trade.detail  |    |
+| ts    | true  |integer|  timestamp  |    |      |
+| data  | true  | object |     |    |    |
 
-data 说明：
+data ：
 
 ```
   "data": {
-    "id": 消息id,
-    "ts": 最新成交时间,
+    "id":  
+    "ts":  
     "data": [
       {
-        "id": 成交id,
-        "price": 成交价,
-        "amount": 成交量,
-        "direction": 主动成交方向,
-        "ts": 成交时间
+        "id":  
+        "price":  
+        "amount":  
+        "direction":  
+        "ts":  
       }
     ]
   }
 ```
 
-请求响应例子:
+Example:
 
 ```
-/* GET /market/trade?symbol=ethbtc */
+/* GET /market/history/trade?symbol=ethusdt */
 {
     "status": "ok",
-    "ch": "market.ethbtc.trade.detail",
+    "ch": "market.ethusdt.trade.detail",
     "ts": 1502448925216,
     "data": [
         {
@@ -385,47 +385,47 @@ data 说明：
 }
 ```
 
-#### GET /market/detail 获取 Market Detail 24小时成交量数据
+#### GET /market/detail   Market Detail in 24 hours
 
- 请求参数:
+ Request:
 
-| 参数名称         | 是否必须  | 类型     | 描述| 取值范围        |
-| ------------ | ----- | ------ | ----------------- | ----------- |
-| symbol       | true  | string | 交易对 | ethbtc, ltcbtc, etcbtc, bccbtc  |
+| param    | required  | data type   | description    | default   | value range  |
+| ------- | ----- | ------ | ----- | ----- | ----  |
+| symbol    | true  | string | trading asset   |    | btcusdt, bccbtc, rcneth ...|
 
- 响应数据:
+ Response:
 
-| 参数名称   | 是否必须 | 数据类型   | 描述                                       | 取值范围            |
-| ------ | ---- | ------ | ---------------------------------------- | --------------- |
-| status | true | string |                                          | "ok" 或者 "error" |
-| ts     | true | number | 响应生成时间点，单位：毫秒                            |                 |
-| tick   | true | object | Detail 数据                                |                 |
-| ch     | true | string | 数据所属的 channel，格式： market.$symbol.depth.$type |                 |
+| param   | required | data type    | description     | value range     |
+| ------ | ---- | ------ | ------- | ------  |
+| status | true | string |     | "ok" or "error" |
+| ts     | true | number | timestamp in millisecond     |      |
+| tick   | true | object | Detail      |    |
+| ch     | true | string | channel, format： market.$symbol.depth.$type |    |
 
-tick 说明:
+tick :
 
 ```
   "tick": {
-    "id": 消息id,
-    "ts": 24小时统计时间,
-    "amount": 24小时成交量,
-    "open": 前推24小时成交价,
-    "close": 当前成交价,
-    "high": 近24小时最高价,
-    "low": 近24小时最低价,
-    "count": 近24小时累积成交数,
-    "vol": 近24小时累积成交额, 即 sum(每一笔成交价 * 该笔的成交量)
+    "id":  
+    "ts":  
+    "amount":  
+    "open":  
+    "close":  
+    "high":  
+    "low":  
+    "count":  
+    "vol":  
   }
 ```
 
 
-请求响应例子
+Example
 
 ```
-/* GET /market/detail?symbol=ethbtc */
+/* GET /market/detail?symbol=ethusdt */
 {
   "status": "ok",
-  "ch": "market.ethbtc.detail",
+  "ch": "market.btcusdt.detail",
   "ts": 1489473538996,
   "tick": {
     "amount": 4316.4346,
@@ -449,21 +449,25 @@ tick 说明:
 }
 ```
 
+### Public API
 
-####  GET /v1/common/symbols 查询系统支持的所有交易对
 
- 请求参数:
-(无)
+####  GET /v1/common/symbols     Get all the trading assets 
 
-响应数据:
+ Request:
+none
 
-| 参数名称           | 是否必须 | 数据类型   | 描述    | 取值范围 |
+Response:
+
+| param    | required | data type    | description    | value range |
 | -------------- | ---- | ------ | ----- | ---- |
-| base-currency  | true | string | 基础币种  |      |
-| quote-currency | true | string | 计价币种  |      |
-| symbol         | true | string | 交易对名称 |      |
+| base-currency  | true | string |    |      |
+| quote-currency | true | string |   |      |
+| price-precision | true | string |   |      |
+| amount-precision | true | string |   |      |
+| symbol-partition | true | string |   | main ,innovation ,bifurcation  |
 
- 请求响应例子:
+ Example:
 
 ```
 /* GET /v1/common/symbols */
@@ -472,57 +476,57 @@ tick 说明:
   "data": [
     {
       "base-currency": "eth",
-      "quote-currency": "cny",
-      "symbol": "ethcny"
+      "quote-currency": "usdt",
+      "symbol": "ethusdt"
     }
     {
       "base-currency": "etc",
-      "quote-currency": "cny",
-      "symbol": "etccny"
+      "quote-currency": "usdt",
+      "symbol": "etcusdt"
     }
   ]
 }
 ```
 
-####  GET /v1/common/currencys 查询系统支持的所有币种
+####  GET /v1/common/currencys     Get currencys supported
 
- 请求参数:
+ Request:
 
-(无)
+none
 
- 响应数据:
+ Response:
 
 ```
 currency list
 ```
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/common/currencys */
 {
   "status": "ok",
   "data": [
-    "cny",
+    "usdt",
     "eth",
     "etc"
   ]
 }
 ```
 
-####  GET /v1/common/timestamp 查询系统当前时间
+####  GET /v1/common/timestamp    Get system timestamp
 
-请求参数:
+Request:
 
-(无)
+none
 
- 响应数据:
+ Response:
 
 ```
-系统时间戳
+system timestamp
 ```
 
-请求响应例子
+Example
 
 ```
 /* GET /v1/timestamp */
@@ -532,24 +536,23 @@ currency list
 }
 ```
 
-### 用户资产API
+### Account API
 
+####  GET /v1/account/accounts Get all the accounts
 
-####  GET /v1/account/accounts 查询当前用户的所有账户(即account-id)
-
-请求参数:
+Request:
 
 无
 
-响应数据:
+Response:
 
-| 参数名称  | 是否必须 | 数据类型   | 描述    | 取值范围                   |
-| ----- | ---- | ------ | ----- | ---------------------- |
-| id    | true | long   | account-id |                        |
-| state | true | string | 账户状态  | working：正常, lock：账户被锁定 |
-| type  | true | string | 账户类型  | spot：现货账户              |
+| param  | required | data type    | description   | value range    |
+| ----- | ---- | ------ | ----- | ----  |
+| id    | true | long   | account-id |    |
+| state | true | string |    | working , lock  |
+| type  | true | string |     | spot, margin    |
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/account/accounts */
@@ -566,34 +569,34 @@ currency list
 }
 ```
 
-####  GET /v1/account/accounts/{account-id}/balance 查询指定账户的余额
+####  GET /v1/account/accounts/{account-id}/balance     Get balance
 
-请求参数
+Request
 
-| 参数名称       | 是否必须 | 类型     | 描述              | 默认值  | 取值范围 |
+| param   | required | data type    | description   | default  | value range |
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
-| account-id | true | string | account-id，填在 path 中，可用 GET /v1/account/accounts 获取 |      |      |
+| account-id | true | string | account-id, not UID, filled in the methos path |      |      |
 
-* 如果不知道自己的账户ID，请使用 ```GET /v1/account/accounts``` 查询
+* Please get your accountid by 'GET /v1/account/accounts'.
 
-响应数据:
+Response:
 
-| 参数名称  | 是否必须  | 数据类型   | 描述    | 取值范围                   |
-| ----- | ----- | ------ | ----- | ---------------------- |
-| id    | true  | long   | 账户 ID |                        |
-| state | true  | string | 账户状态  | working：正常  lock：账户被锁定 |
-| type  | true  | string | 账户类型  | spot：现货账户              |
-| list  | false | Array  | 子账户数组 |                        |
+| param  | required  | data type    | description    | value range   |
+| ----- | ----- | ------ | ----- | ----- |
+| id    | true  | long   |   |      |
+| state | true  | string |    | working, lock  |
+| type  | true  | string |     | spot, margin             |
+| list  | false | Array  |   |     |
 
-list字段说明
+list
 
-| 参数名称     | 是否必须 | 数据类型   | 描述   | 取值范围                     |
-| -------- | ---- | ------ | ---- | ------------------------ |
-| balance  | true | string | 余额   |                          |
-| currency | true | string | 币种   |                          |
-| type     | true | string | 类型   | trade: 交易余额，frozen: 冻结余额 |
+| param   | required | data type    | description   | value range    |
+| -------- | ---- | ------ | ---- |  ------ |
+| balance  | true | string |     |    |
+| currency | true | string |     |    |
+| type     | true | string |      | trade ,frozen  |
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/account/accounts/{account-id}/balance */
@@ -605,12 +608,12 @@ list字段说明
     "state": "working",
     "list": [
       {
-        "currency": "btc",
+        "currency": "usdt",
         "type": "trade",
         "balance": "500009195917.4362872650"
       },
       {
-        "currency": "btc",
+        "currency": "usdt",
         "type": "frozen",
         "balance": "328048.1199920000"
       },
@@ -640,29 +643,28 @@ list字段说明
 }
 ```
 
-## 交易API
+## Trade API
 
+#### POST /v1/order/orders/place  Make an order 
 
-#### POST /v1/order/orders/place 创建并执行一个新订单 (一步下单， 推荐使用)
+Request
 
-请求参数
+| param   | required  | data type      | description    | default  | value range    |
+| ----- | ----- | ------ | --------  | ---- | -------  |
+| account-id | true  | string |  accountid in ‘spot’ for spot trade, ‘margin’ for margin trade |      |     |
+| amount     | true  | string | Amount in buy-limit or sell-limitorder. It presents how much quote-currency you trade in buy-market order, and how many base-currency you trade in sell-market order |   |   |
+| price      | false | string | don't use this param in buy-market or sell-market order   |      |       |
+| source     | false | string |  'api' for spot trade and 'margin-api' for margin trade |    |
+| symbol     | true  | string | trading asset    |      | btcusdt, bccbtc, rcneth ...   |
+| type       | true  | string |      |    | buy-market , sell-market , buy-limit , sell-limit  |
 
-| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
-| ----- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
-| account-id | true  | string | 账户 ID                             |      |                                          |
-| amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
-| price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
-| source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | ethbtc, ltcbtc, etcbtc, bccbtc   |
-| type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+Response:
 
-响应数据:
-
-| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
+| param | required | data type  | description   | value range |
 | ---- | ---- | ---- | ---- | ---- |
-| data | false | string | 执行的订单ID  |      |
+| data | false | string | order id  |      |
 
-请求响应例子:
+Example:
 
 ```
 /* POST /v1/order/orders/place {
@@ -670,7 +672,7 @@ list字段说明
    "amount": "10.1",
    "price": "100.1",
    "source": "api",
-   "symbol": "ethbtc",
+   "symbol": "ethusdt",
    "type": "buy-limit"
  } */
 {
@@ -680,83 +682,21 @@ list字段说明
 ```
 
 
-####  POST /v1/order/orders 创建一个新的订单请求 （仅创建订单，不执行下单）
+####  POST /v1/order/orders/{order-id}/submitcancel  Request for cancelling an order
 
-请求参数
+Request: 
 
-| 参数名称       | 是否必须  | 类型     | 描述                                | 默认值  | 取值范围                                     |
-| ---------- | ----- | ------ | --------------------------------- | ---- | ---------------------------------------- |
-| account-id | true  | string | 账户 ID                             |      |                                          |
-| amount     | true  | string | 限价单表示下单数量，市价买单时表示买多少钱，市价卖单时表示卖多少币 |      |                                          |
-| price      | false | string | 下单价格，市价单不传该参数                     |      |                                          |
-| source     | false | string | 订单来源                              | api  |                                          |
-| symbol     | true  | string | 交易对                               |      | ethbtc, ltcbtc, etcbtc, bccbtc |
-| type       | true  | string | 订单类型                              |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
-
-响应数据:
-
-| 参数名称 | 是否必须 | 数据类型 | 描述   | 取值范围 |
-| ---- | ---- | ---- | ---- | ---- |
-| data | true | long | 订单号  |      |
-
-* 创建订单后，请使用执行订单接口完成下单
-
-请求响应例子:
-
-```
-/* POST /v1/order/orders {
-   "account-id": "100009",
-   "amount": "10.1",
-   "price": "100.1",
-   "source": "api",
-   "symbol": "ethbtc",
-   "type": "buy-limit"
- } */
-{
-  "status": "ok",
-  "data": 59378
-}
-```
-
-####  POST /v1/order/orders/{order-id}/place 执行一个订单 （仅执行已创建的订单）
-
-请求参数: 
-
-| 参数名称     | 是否必须 | 类型     | 描述            | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ------------- | ---- | ---- |
-| order-id | true | string | 订单ID ，填在path中 |      |      |
-
-响应数据: 
-
-| 参数名称 | 是否必须  | 数据类型   | 描述       | 取值范围 |
-| ---- | ----- | ------ | -------- | ---- |
-| data | false | string | 执行的订单 ID |      |
-
-请求响应例子:
-
-```
-/* POST /v1/order/orders/{order-id}/place */
-{
-  "status": "ok",
-  "data": "59378"
-}
-```
-
-####  POST /v1/order/orders/{order-id}/submitcancel  申请撤销一个订单请求
-
-请求参数: 
-
-| 参数名称     | 是否必须 | 类型     | 描述           | 默认值  | 取值范围 |
+| param     | required | data type      | description           | default  | value range |
 | -------- | ---- | ------ | ------------ | ---- | ---- |
-| order-id | true | string | 订单ID，填在path中 |      |      |
+| order-id | true | string | order id,filled in method path  |      |      |
 
-响应数据: 
+Response: 
 
-| 参数名称 | 是否必须 | 数据类型   | 描述    | 取值范围 |
+| param | required | data type    | description    | value range |
 | ---- | ---- | ------ | ----- | ---- |
-| data | true | string | 订单 ID |      |
+| data | true | string | order id |      |
 
-请求响应例子:
+Example:
 
 ```
 /* POST /v1/order/orders/{order-id}/submitcancel */
@@ -766,21 +706,21 @@ list字段说明
 }
 ```
 
-#### POST /v1/order/orders/batchcancel 批量撤销订单
+#### POST /v1/order/orders/batchcancel  Batch Cancel 
 
-请求参数:
+Request:
 
-| 参数名称        | 是否必须 | 类型   | 描述           | 默认值  | 取值范围 |
-| ----------- | ---- | ---- | ------------ | ---- | ---- |
-| order-ids | true | list | 撤销订单ID列表 |      |单次不超过50个订单id|
+| param  | required | data type    | description   | default  | value range |
+| ---- | ---- | ---- | ----  | ---- | ---- |
+| order-ids | true | list | order id list |  | maximum is 50 |
 
-响应数据:
+Response:
 
-| 参数名称 | 是否必须  | 数据类型 | 描述    | 取值范围 |
+| param | required  | data type  | description    | value range |
 | ---- | ----- | ---- | ----- | ---- |
-| data | false | map | 撤单结果 |      |
+| data | false | map | status list |      |
 
-请求响应例子:
+Example:
 
 ```
 /* POST /v1/order/orders/batchcancel */
@@ -811,35 +751,35 @@ list字段说明
 ```
 
 
-####  GET /v1/order/orders/{order-id} 查询某个订单详情
+####  GET /v1/order/orders/{order-id}    Get Order Info
 
-请求参数: 
+Request: 
 
-| 参数名称     | 是否必须 | 类型     | 描述           | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ------------ | ---- | ---- |
-| order-id | true | string | 订单ID，填在path中 |      |      |
+| param     | required | data type   | description   | default  | value range |
+| -------- | ---- | ------ | -----  | ---- | ---- |
+| order-id | true | string | order id,filled in method path |      |      |
 
-响应数据: 
+Response: 
 
-| 参数名称              | 是否必须  | 数据类型   | 描述                | 取值范围                                     |
-| ----------------- | ----- | ------ | ----------------- | ---------------------------------------- |
-| account-id        | true  | long   | 账户 ID             |                                          |
-| amount            | true  | string | 订单数量              |                                          |
-| canceled-at       | false | long   | 订单撤销时间            |                                          |
-| created-at        | true  | long   | 订单创建时间            |                                          |
-| field-amount      | true  | string | 已成交数量             |                                          |
-| field-cash-amount | true  | string | 已成交总金额            |                                          |
-| field-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |                                          |
-| finished-at       | false | long   | 最后成交时间            |                                          |
-| id                | true  | long   | 订单ID              |                                          |
-| price             | true  | string | 订单价格              |                                          |
-| source            | true  | string | 订单来源              | api                                      |
-| state             | true  | string | 订单状态              | pre-submitted 准备提交, submitting , submitted 已提交, partial-filled 部分成交, partial-canceled 部分成交撤销, filled 完全成交, canceled 已撤销 |
-| symbol            | true  | string | 交易对               |                                          |
-| type              | true  | string | 订单类型              | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+| param     | required  | data type    | description   | value range     |
+| ----------------- | ----- | ------ | -------  | ----  |
+| account-id        | true  | long   |      |       |
+| amount            | true  | string |               |    |
+| canceled-at       | false | long   |     |     |
+| created-at        | true  | long   |    |   |
+| field-amount      | true  | string |     |     |
+| field-cash-amount | true  | string |       |      |
+| field-fees        | true  | string |   |     |
+| finished-at       | false | long   |      |     |
+| id                | true  | long   |     |     |
+| price             | true  | string |         |     |
+| source            | true  | string |   | api |
+| state             | true  | string |     | pre-submitted , submitting , submitted , partial-filled , partial-canceled , filled, canceled |
+| symbol            | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |
+| type              | true  | string |      | buy-market, sell-market, buy-limit, sell-limit |
 
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/order/orders/{order-id} */
@@ -847,7 +787,7 @@ list字段说明
   "status": "ok",
   "data": {
     "id": 59378,
-    "symbol": "ethbtc",
+    "symbol": "ethusdt",
     "account-id": 100009,
     "amount": "10.1000000000",
     "price": "100.1000000000",
@@ -867,30 +807,30 @@ list字段说明
 }
 ```
 
-####  GET /v1/order/orders/{order-id}/matchresults  查询某个订单的成交明细
+####  GET /v1/order/orders/{order-id}/matchresults  Get Order matchresult
 
-请求参数:
+Request:
 
-| 参数名称     | 是否必须 | 类型     | 描述           | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ------------ | ---- | ---- |
-| order-id | true | string | 订单ID，填在path中 |      |      |
+| param  | required | data type   | description  | default  | value range |
+| -------- | ---- | ------ | -----  | ---- | ---- |
+| order-id | true | string | order id,filled in method path |      |      |
 
-响应数据:
+Response:
 
-| 参数名称          | 是否必须 | 数据类型   | 描述       | 取值范围                                     |
-| ------------- | ---- | ------ | -------- | ---------------------------------------- |
-| created-at    | true | long   | 成交时间     |                                          |
-| filled-amount | true | string | 成交数量     |                                          |
-| filled-fees   | true | string | 成交手续费    |                                          |
-| id            | true | long   | 订单成交记录ID |                                          |
-| match-id      | true | long   | 撮合ID     |                                          |
-| order-id      | true | long   | 订单 ID    |                                          |
-| price         | true | string | 成交价格     |                                          |
-| source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      | ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
-| type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+| param    | required | data type    | description   | value range     |
+| ------------- | ---- | ------ | -------- | -------- |
+| created-at    | true | long   |      |    |
+| filled-amount | true | string |     |    |
+| filled-fees   | true | string |     |     |
+| id            | true | long   |   |     |
+| match-id      | true | long   |    |     |
+| order-id      | true | long   |    |      |
+| price         | true | string |   |    |
+| source        | true | string |   | api      |
+| symbol        | true | string | trading asset   | btcusdt, bccbtc, rcneth ...  |
+| type          | true | string |     | buy-market, sell-market, buy-limit, sell-limit |
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/order/orders/{order-id}/matchresults */
@@ -901,7 +841,7 @@ list字段说明
       "id": 29553,
       "order-id": 59378,
       "match-id": 59335,
-      "symbol": "ethcny",
+      "symbol": "ethusdt",
       "type": "buy-limit",
       "source": "api",
       "price": "100.1000000000",
@@ -913,42 +853,42 @@ list字段说明
 }
 ```
 
-####  GET /v1/order/orders 查询当前委托、历史委托
+####  GET /v1/order/orders  Get Order list
 
-请求参数:
+Request:
 
-| 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
-| ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |ethcny, etccny, bcccny, ethbtc, ltcbtc, etcbtc, bccbtc  |
-| types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
-| start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
-| end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
-| states     | true  | string | 查询的订单状态组合，使用','分割      |      | pre-submitted 准备提交, submitted 已提交, partial-filled 部分成交, partial-canceled 部分成交撤销, filled 完全成交, canceled 已撤销 |
-| from       | false | string | 查询起始 ID                |      |                                          |
-| direct     | false | string | 查询方向                   |      | prev 向前，next 向后                          |
-| size       | false | string | 查询记录大小                 |      |                                          |
+| param   | required  | data type      | description   | default  | value range   |
+| ---------- | ----- | ------ | ------  | ---- | ----  |
+| symbol     | true  | string | trading asset      |      |btcusdt, bccbtc, rcneth ...  |
+| types      | false | string | separate by ',' |      | buy-market, sell-market, buy-limit, sell-limit |
+| start-date | false | string | yyyy-mm-dd |      |      |
+| end-date   | false | string |  yyyy-mm-dd |      |    |
+| states     | true  | string | separate by ','  |      | pre-submitted, submitted , partial-filled , partial-canceled , filled , canceled |
+| from       | false | string |    |      |    |
+| direct     | false | string |    |      | prev  ,next      |
+| size       | false | string |        |      |         |
 
-响应数据: 
+Response: 
 
-| 参数名称              | 是否必须  | 数据类型   | 描述                | 取值范围                                     |
-| ----------------- | ----- | ------ | ----------------- | ---------------------------------------- |
-| account-id        | true  | long   | 账户 ID             |                                          |
-| amount            | true  | string | 订单数量              |                                          |
-| canceled-at       | false | long   | 订单撤销时间            |                                          |
-| created-at        | true  | long   | 订单创建时间            |                                          |
-| field-amount      | true  | string | 已成交数量             |                                          |
-| field-cash-amount | true  | string | 已成交总金额            |                                          |
-| field-fees        | true  | string | 已成交手续费（买入为币，卖出为钱） |                                          |
-| finished-at       | false | long   | 最后成交时间            |                                          |
-| id                | true  | long   | 订单ID              |                                          |
-| price             | true  | string | 订单价格              |                                          |
-| source            | true  | string | 订单来源              | api                                      |
-| state             | true  | string | 订单状态              | pre-submitted 准备提交, submitting , submitted 已提交, partial-filled 部分成交, partial-canceled 部分成交撤销, filled 完全成交, canceled 已撤销 |
-| symbol            | true  | string | 交易对               |                                          |
-| type              | true  | string | 订单类型              | submit-cancel：已提交撤单申请  ,buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+| param    | required  | data type    | description   | value range   |
+| ----------------- | ----- | ------ | ----------------- | ----  |
+| account-id        | true  | long   |    |     |
+| amount            | true  | string |    |   |
+| canceled-at       | false | long   |   |    |
+| created-at        | true  | long   |  |    |
+| field-amount      | true  | string |    |    |
+| field-cash-amount | true  | string |    |    |
+| field-fees        | true  | string |   |       |
+| finished-at       | false | long   |      |   |
+| id                | true  | long   |      |    |
+| price             | true  | string |    |    |
+| source            | true  | string |     | api  |
+| state             | true  | string |      | pre-submitted , submitting , submitted , partial-filled , partial-canceled , filled, canceled |
+| symbol            | true  | string | trading asset    | btcusdt, bccbtc, rcneth ... |
+| type              | true  | string |     | submit-cancel  ,buy-market, sell-market, buy-limit, sell-limit |
 
 
-请求响应例子:
+Example:
 
 ```
 /* GET /v1/order/orders */
@@ -957,7 +897,7 @@ list字段说明
   "data": [
     {
       "id": 59378,
-      "symbol": "ethbtc",
+      "symbol": "ethusdt",
       "account-id": 100009,
       "amount": "10.1000000000",
       "price": "100.1000000000",
@@ -978,39 +918,39 @@ list字段说明
 }
 ```
 
-####  GET /v1/order/matchresults 查询当前成交、历史成交
+####  GET /v1/order/matchresults    Get order matchresults
 
-请求参数:
+Request:
 
-| 参数名称       | 是否必须  | 类型     | 描述                     | 默认值  | 取值范围                                     |
-| ---------- | ----- | ------ | ---------------------- | ---- | ---------------------------------------- |
-| symbol     | true  | string | 交易对                    |      |                                          |
-| types      | false | string | 查询的订单类型组合，使用','分割      |      | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
-| start-date | false | string | 查询开始日期, 日期格式yyyy-mm-dd |      |                                          |
-| end-date   | false | string | 查询结束日期, 日期格式yyyy-mm-dd |      |                                          |
-| from       | false | string | 查询起始 ID                |      |                                          |
-| direct     | false | string | 查询方向                   |      | prev 向前，next 向后                          |
-| size       | false | string | 查询记录大小                 |      |                                          |
+| param   | required  | data type   | description   | default  | value range    |
+| ---------- | ----- | ------ | ------ | ---- | ----------- |
+| symbol     | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |    |
+| types      | false | string | separate by ','   |      | buy-market, sell-market, buy-limit, sell-limit |
+| start-date | false | string |  yyyy-mm-dd |      |   |
+| end-date   | false | string |  yyyy-mm-dd |      |     |
+| from       | false | string |    |      |     |
+| direct     | false | string |    |      | prev ,next   |
+| size       | false | string |    |      |      |
 
-响应数据: 
+Response: 
 
-| 参数名称          | 是否必须 | 数据类型   | 描述       | 取值范围                                     |
-| ------------- | ---- | ------ | -------- | ---------------------------------------- |
-| created-at    | true | long   | 成交时间     |                                          |
-| filled-amount | true | string | 成交数量     |                                          |
-| filled-fees   | true | string | 成交手续费    |                                          |
-| id            | true | long   | 订单成交记录ID |                                          |
-| match-id      | true | long   | 撮合ID     |                                          |
-| order-id      | true | long   | 订单 ID    |                                          |
-| price         | true | string | 成交价格     |                                          |
-| source        | true | string | 订单来源     | api                                      |
-| symbol        | true | string | 交易对      | ethbtc, ltcbtc, etcbtc, bccbtc  |
-| type          | true | string | 订单类型     | buy-market：市价买, sell-market：市价卖, buy-limit：限价买, sell-limit：限价卖 |
+| param   | required | data type    | description   | value range   |
+| ------------- | ---- | ------ | -------- | ------- |
+| created-at    | true | long   |    |    |
+| filled-amount | true | string |    |    |
+| filled-fees   | true | string |     |    |
+| id            | true | long   |   |    |
+| match-id      | true | long   |  |    |
+| order-id      | true | long   |  |    |
+| price         | true | string |    |    |
+| source        | true | string |    | api   |
+| symbol        | true | string | trading asset      | btcusdt, bccbtc, rcneth ...  |
+| type          | true | string |      | buy-market, sell-market, buy-limit, sell-limit |
 
-请求响应例子:
+Example:
 
 ```
-/* GET /v1/order/orders/matchresults */
+/* GET /v1/orders/matchresults */
 {
   "status": "ok",
   "data": [
@@ -1018,7 +958,7 @@ list字段说明
       "id": 29555,
       "order-id": 59378,
       "match-id": 59335,
-      "symbol": "ethbtc",
+      "symbol": "ethusdt",
       "type": "buy-limit",
       "source": "api",
       "price": "100.1000000000",
@@ -1030,109 +970,328 @@ list字段说明
 }
 ```
 
+## MARGIN API (Please fill the field 'source' in method '/v1/order/orders/place' with 'margin-api', and the field 'accountid' should be a 'margin' accountid queried in method '/v1/account/accounts')
 
-## 虚拟币提现API
+` only usdt-trading assets(except btc) are supported  `
 
-> **仅支持提现到【安全地址】**
+#### POST /v1/dw/transfer-in/margin  Transfer asset from spot account to margin account 
+#### POST /v1/dw/transfer-out/margin  Transfer asset from margin account to spot account 
 
-####  GET /v1/dw/withdraw-virtual/addresses 查询虚拟币提现地址
+Request
 
-请求参数:
+| param  | required  | data type      | description     | default  | value range |
+| ----- | ----- | ------ | ----- | ---- | -------- |
+| symbol | true  | string | trading asset like 'btcusdt'  |      |      |
+| currency  | true  | string |   |      |    |
+| amount      | true | string |      |      |    |
 
-| 参数名称     | 是否必须 | 类型     | 描述   | 默认值  | 取值范围 |
-| -------- | ---- | ------ | ---- | ---- | ---- |
-| currency | true | string | 币种   |      | eth, etc...     |
 
-响应数据: 
+Response:
 
-| 参数名称 | 是否必须  | 数据类型 | 描述     | 取值范围 |
-| ---- | ----- | ---- | ------ | ---- |
-| data | false | list | 提现地址集合 |      |
+| param | required | data type  | description   | value range |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | transfer id |      |
 
-请求响应例子:
+Example:
 
 ```
-/* GET /v1/dw/withdraw-virtual/addresses */
+/* POST /v1/dw/transfer-in/margin 
+{
+  "symbol": "ethusdt",
+  "currency": "eth",
+  "amount": "1.0"
+} */
 {
   "status": "ok",
-  "data": [
-    {
-      "id": 190,
-      "address": "fa3f6acf7f33273e09318c0a3f8dfaddc63d9b47",
-      "level": "default",
-      "alias": "1000eth"
-    }
-  ]
+  "data": 1000
 }
 ```
 
-####  POST /v1/dw/withdraw-virtual/create 申请提现虚拟币
 
-请求参数:
+#### POST /v1/margin/orders  Margin application 
 
-| 参数名称       | 是否必须 | 类型     | 描述     | 默认值  | 取值范围 |
-| ---------- | ---- | ------ | ------ | ---- | ---- |
-| address-id | true | long   | 提现地址ID |      |      |
-| amount     | true | string | 提币数量   |      |      |
+Request
 
-响应数据: 
+| param   | required  | data type      | description    | default  | value range  |
+| ----- | ----- | ------ |  --------------- | ---- | -------- |
+| symbol | true  | string |    |      |      |
+| currency  | true  | string |   |      |    |
+| amount  | true | string |        |      |   |
 
-| 参数名称 | 是否必须  | 数据类型 | 描述   | 取值范围 |
-| ---- | ----- | ---- | ---- | ---- |
-| data | false | long | 提现ID |      |
 
-请求响应例子:
+Response:
+
+| param | required | data type  | description   | value range |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | margin order id |      |
+
+Example:
 
 ```
-/* POST /v1/dw/withdraw-virtual/create {
-   "address-id": "190",
+/* POST /v1/margin/orders {
+   "amount": "10.1",
+   "symbol": "ethusdt",
+   "currency": "eth"
+} */
+{
+  "status": "ok",
+  "data": 59378
+}
+```
+
+
+#### POST /v1/margin/orders/{order-id}/repay     Repayment
+
+Request
+
+| param       | required  | data type      | description   | default  | value range   |
+| ----- | ----- | ------ | -----  | ---- | --------- |
+| order-id | true  | long | margin order id, filled in method path  |      |      |
+| amount   | true | string |   |      |       |
+
+
+Response:
+
+| param | required | data type  | description   | value range |
+| ---- | ---- | ---- | ---- | ---- |
+| data | true | long | margin order id  |      |
+
+Example:
+
+```
+/* POST /v1/margin/orders/59378/repay {
    "amount": "10.1"
- } */
+}*/
 {
   "status": "ok",
-  "data": 700
+  "data": 59378
 }
 ```
 
-####  POST /v1/dw/withdraw-virtual/{withdraw-id}/place 确认申请虚拟币提现
 
-请求参数:
+#### GET /v1/margin/loan-orders  Margin order list
 
-| 参数名称        | 是否必须 | 类型   | 描述           | 默认值  | 取值范围 |
-| ----------- | ---- | ---- | ------------ | ---- | ---- |
-| withdraw-id | true | long | 提现ID，填在path中 |      |      |
+Request
 
-响应数据: 
+| param       | required  | data type      | description    | default  | value range   |
+| ----- | ----- | ------ |  -------  | ---- |  ----  |
+| symbol | true | string |    |  |  |
+| currency | true | string |   |  |  |
+| start-date | false | string |  yyyy-mm-dd  |     |    |
+| end-date | false | string |  yyyy-mm-dd  |    |    |
+| states | true | string |   |     |   |
+| from   | false | string |    |    |     |
+| direct | false | string |      |    | prev  ,next  |
+| size   | false | string |    |    |     |
 
-| 参数名称 | 是否必须  | 数据类型 | 描述   | 取值范围 |
+
+Response:
+
+| param | required | data type  | description | value range |
+|-----|-----|-----|-----|------|
+|   id  |  true  |  long  |    | |
+|   user-id  |  true  |  long  |  | |
+|   account-id  |  true  |  long  |    | |
+|   symbol  |  true  |  string  |    | |
+|   currency  |  true  |  string  |    | |
+| loan-amount | true |string |   | |
+| loan-balance | true | string |   | |
+| interest-rate | true | string |   | |
+| interest-amount | true | string |   | |
+| interest-balance | true | string |   | |
+| created-at | true | long |   | |
+| accrued-at | true | long |   | |
+| state | true | string |   |created  ,accrual ,cleared ,invalid |
+
+Example:
+
+```
+/* GET /v1/margin/orders?symbol=btcusdt 
+
+*/
+{
+    "status": "ok",
+    "data": [
+        {
+            "currency": "btc",
+            "symbol": "btcusdt",
+            "accrued-at": 1511760873587,
+            "loan-amount": "0.333000000000000000",
+            "loan-balance": "0.333000000000000000",
+            "interest-balance": "0.000000000000000000",//unrepaid
+            "created-at": 1511762673587,
+            "interest-amount": "0.000000000000000000", 
+            "interest-rate": "0.000000000000000000", 
+            "account-id": 18298,
+            "user-id": 111899,
+            "updated-at": 1511762673654,
+            "id": 232,
+            "state": "accrual"
+        }
+      ]
+}
+
+```
+
+
+#### GET /v1/margin/accounts/balance?symbol={symbol}  Margin account info
+
+Request
+
+| param | required | data type  | description | default | value range |
+|-----|-----|-----|-----|-----|-----|
+| symbol | false | string |  filled in method path   |  |  |
+
+
+Response:
+
+| param | required | data type  | description | value range |
+|-----|-----|-----|-----|------|
+| symbol  |  true  |  string  |  trading asset | |
+| state  |  true  |  string  |    |working,fl-sys,fl-mgt,fl-end |
+| risk-rate | true | object |   | |
+| fl-price | true | string |   | |
+| list | true | array | subaccount list   | |
+
+Example:
+
+```
+/* GET /v1/margin/accounts/balance?symbol=btcusdt
+
+*/
+{
+    "status": "ok",
+    "data": [
+        {
+            "id": 18264,
+            "type": "margin",
+            "state": "working",
+            "symbol": "btcusdt",
+            "fl-price": "0",
+            "fl-type": "safe",
+            "risk-rate": "475.952571086994250554",
+            "list": [
+                {
+                    "currency": "btc",
+                    "type": "trade",
+                    "balance": "1168.533000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "frozen",
+                    "balance": "0.000000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "loan",
+                    "balance": "-2.433000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "interest",
+                    "balance": "-0.000533000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "trade", 
+                    "balance": "1313.534000000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "frozen", 
+                    "balance": "0.000000000000000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "loan", 
+                    "balance": "-140.234099999999999920"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "interest", 
+                    "balance": "-0.931206660000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "transfer-out-available", 
+                    "balance": "1163.872174670000000000"
+                },
+                { "currency": "usdt",
+                    "type": "transfer-out-available", 
+                    "balance": "1313.534000000000000000"
+                },
+                {
+                    "currency": "btc",
+                    "type": "loan-available", 
+                    "balance": "8161.876538350676000000"
+                },
+                {
+                    "currency": "usdt",
+                    "type": "loan-available", 
+                    "balance": "49859.765900000000000080"
+                }
+            ]
+        }
+    ]
+}
+
+```
+
+
+## Withdraw API
+
+> **Only supported the existed addresses in your withdraw address list **
+
+
+####  POST /v1/dw/withdraw/api/create   Create a withdraw application
+
+Request:
+
+| param       | required | data type      | description     | default  | value range |
+| ---------- | ---- | ------ | ------ | ---- | ---- |
+| address | true | string   |   |      |      |
+| amount     | true | string |    |      |      |
+| currency | true | string |      |   |  btc, ltc, bcc, eth, etc ...  |
+| fee     | false | string |    |      |      |
+| addr-tag|false | string | only in XRP |  | example, "123" |
+
+Response: 
+
+| param | required  | data type  | description   | value range |
 | ---- | ----- | ---- | ---- | ---- |
-| data | false | long | 提现ID |      |
+| data | false | long | withdraw id |      |
 
-请求响应例子:
+Example:
 
 ```
-/* POST /v1/dw/withdraw-virtual/{withdraw-id}/place */
+/* POST /v1/dw/withdraw-virtual/create*/
+{
+  "address": "0xde709f2102306220921060314715629080e2fb77",
+  "amount": "0.05",
+  "currency": "eth",
+  "fee": "0.01"
+}
 {
   "status": "ok",
   "data": 700
 }
 ```
 
-####  POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel 申请取消提现虚拟币
+####  POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel Cancel a withdraw
 
-请求参数:
+Request:
 
-| 参数名称        | 是否必须 | 类型   | 描述           | 默认值  | 取值范围 |
+| param        | required | data type    | description | default  | value range |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
-| withdraw-id | true | long | 提现ID，填在path中 |      |      |
+| withdraw-id | true | long | withdraw id,filled in method path |      |      |
 
-响应数据:
+Response:
 
-| 参数名称 | 是否必须  | 数据类型 | 描述    | 取值范围 |
+| param | required  | data type  | description    | value range |
 | ---- | ----- | ---- | ----- | ---- |
-| data | false | long | 提现 ID |      |
+| data | false | long | withdraw id |      |
 
-请求响应例子:
+Example:
 
 ```
 /* POST /v1/dw/withdraw-virtual/{withdraw-id}/cancel */
@@ -1141,4 +1300,3 @@ list字段说明
   "data": 700
 }
 ```
-
