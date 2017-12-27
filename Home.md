@@ -15,7 +15,7 @@ The root url is: https://api.huobi.pro.
 
 * [General](REST_General)
 * [Signing API Requests(Important)](Signing_API_Requests)
-* [Request Process](REST_Endpoints)
+* [Request Process](Request_Process)
 * [Reference](REST_Reference)
 * [Demo](https://github.com/huobiapi/eth-api-sample)
 
