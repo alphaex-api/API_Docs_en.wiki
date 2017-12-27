@@ -1,6 +1,6 @@
 # Reference
 
-## Subscribe KLine
+## Candlestick Data
 
 **market.$symbol$.kline.$period$**
 
