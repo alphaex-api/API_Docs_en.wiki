@@ -9,7 +9,7 @@ The root url is: https://api.huobi.pro.
 
 * [General](WS_General)
 * [Reference](WS_Reference)
-* [Demo](https://github.com/huobiapi/websocket-api-sample)
+* [Demo](https://github.com/huobiapi/WebSocket-API-demos)
 
 # REST API(Market & Trade)
 
@@ -17,8 +17,7 @@ The root url is: https://api.huobi.pro.
 * [Signing API Requests(Important)](Signing_API_Requests)
 * [Request Process](Request_Process)
 * [Reference](REST_Reference)
-* [Error Code](Error_Code)
-* [Demo](https://github.com/huobiapi/eth-api-sample)
+* [Demo](https://github.com/huobiapi/REST-API-demos)
 
 
 
