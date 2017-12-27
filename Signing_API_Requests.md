@@ -1,4 +1,4 @@
-** Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. **
+**Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. **
 
 ## Components of a Query Request
 
