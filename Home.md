@@ -14,7 +14,7 @@ The root url is: https://api.huobi.pro.
 # REST API(Market & Trade)
 
 * [General](REST_General)
-* [Signing API Requests](Signing API Requests)
+* [Signing API Requests](Signing_API_Requests)
 * [Endpoints](REST_Endpoints)
 * [Reference](REST_Reference)
 * [Demo](https://github.com/huobiapi/eth-api-sample)
