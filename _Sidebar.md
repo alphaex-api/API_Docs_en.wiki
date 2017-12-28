@@ -1,12 +1,12 @@
-# Websocket
+# Websocket API(Market)
 
 * [General](WS_General)
 * [Reference](WS_Reference)
-* [Demo](https://github.com/huobiapi/websocket-api-sample)
+* [Demo](https://github.com/huobiapi/WebSocket-API-demos)
 
-# Rest
+# REST API(Market & Trade)
 
-* [General](REST_General)
-* [Endpoints](REST_Endpoints)
+* [Signing API Requests(Important)](Signing_API_Requests)
+* [Request Process](Request_Process)
 * [Reference](REST_Reference)
-* [Demo](https://github.com/huobiapi/eth-api-sample)
+* [Demo](https://github.com/huobiapi/REST-API-demos)
