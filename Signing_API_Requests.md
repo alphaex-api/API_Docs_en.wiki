@@ -29,7 +29,7 @@ Web service requests are sent across the Internet and are vulnerable to tamperin
 
 ### Task 1: Format the Query Request
 
-Before you can sign the Query request,  format the request in a standardized (canonical) format. This is needed because the different ways to format a Query request will result in different HMAC signatures. Format the request in a canonical format before signing. This ensures your application and Huobi server will calculate the same signature for a request.
+Before you can sign the Query request,  normalize the request in a standardized (canonical) format. This is necessary because different formats will result in different HMAC signatures. Normalize the request in a canonical format before signing. This ensures your application and Huobi server will calculate the same signature for a request.
 
 The following example generates the string to sign for the following call to the Huobi server.
 
