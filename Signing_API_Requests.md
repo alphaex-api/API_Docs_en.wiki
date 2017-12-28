@@ -2,7 +2,7 @@ Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They a
 
 ## Components of a Query Request
 
-Huobi requires that each HTTPS request formatted for Signature contains the following:
+Huobi requires that each HTTPS request formatted for Signature should contain the following:
 
 * Path:api.huobi.pro,and the method followed like 'api.huobi.pro/v1/order/orders'.
 * AccessKeyId: The 'AccessKey' distributed by Huobi when you applied for apikey.
