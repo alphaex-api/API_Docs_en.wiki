@@ -5,4 +5,4 @@
 5. HTTPS is required.
 6. Server respond: server processes request and returns data to users in JSON format after authentication check.
 7. Each apikey can send maximum of 100 https requests within 10 seconds.
-8. All of the trading crypto-investors in huobi.pro are supported.
+8. All of the trading pairs in huobi.pro are supported.
