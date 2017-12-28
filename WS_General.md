@@ -13,7 +13,7 @@
 
 ### Data
 
-All return data of websocket APIs needs to unzip
+All return data of websocket APIs needs to be unzipped.
 
 Recommend: [pako](https://github.com/nodeca/pako)
 
