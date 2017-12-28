@@ -11,7 +11,7 @@
 
 Request: 
 
-| param | required  | data type      | description  | default   | value range  |
+| Param | required  | data type      | description  | default   | value range  |
 | ------------ | ----- | ------ | ----- | ----- | ------- |
 | symbol       | true  | string | trading asset  |  | btcusdt, bccbtc, rcneth ...   |
 | period       | true  | string |    |    | 1min, 5min, 15min, 30min, 60min, 1day, 1mon, 1week, 1year |
@@ -19,7 +19,7 @@ Request:
 
 Response: 
 
-| param   | required | data type    | description   | value range   |
+| Param   | required | data type    | description   | value range   |
 | ------ | ---- | ------ | ----------- | ------ |
 | status | true | string |      | "ok" , "error" |
 | ts     | true | number | timestamp in millisecond  |    |
@@ -95,13 +95,13 @@ Example:
 
 Request: 
 
-| param   | required  | data type      | description  | default   | value range   |
+| Param   | required  | data type      | description  | default   | value range   |
 | ------------ | ----- | ------ | -----  | ---  |  ----------- |
 | symbol    | true  | string | trading asset   |   | btcusdt, bccbtc, rcneth ...|
 
 Response: 
 
-| param   | required | data type    | description   | value range   |
+| Param   | required | data type    | description   | value range   |
 | ------ | ---- | ------ | -------  | ----  |
 | status | true | string |    | "ok" , "error" |
 | ts     | true | number | timestamp in millisecond    |     |
@@ -163,7 +163,7 @@ Example:
 
 Request:
 
-| param   | required  | data type      | description    | default   | value range   |
+| Param   | required  | data type      | description    | default   | value range   |
 | ------  | ----- | ------ | ------  | ----- | -------  |
 | symbol     | true  | string | trading asset    |       | btcusdt, bccbtc, rcneth ... |
 | type    | true  | string | Depth data type      |       | step0, step1, step2, step3, step4, step5 |
@@ -171,7 +171,7 @@ Request:
 
 Response:
 
-| param   | required | data type    | description    | value range    |
+| Param   | required | data type    | description    | value range    |
 | ------ | ---- | ------ | -------  | ---  |
 | status | true | string |       | "ok" or "error" |
 | ts     | true | number | timestamp in millisecond    |     |
@@ -261,13 +261,13 @@ Example:
 
 Request:
 
-| param   | required  | data type   | description   | default   | value range  |
+| Param   | required  | data type   | description   | default   | value range  |
 | -------  | ----- | ------ | ------ | ----- | ---- |
 | symbol   | true  | string | trading asset   |   | btcusdt, bccbtc, rcneth ... |
 
 Response:
 
-| param   | required | data type    | description   | value range    |
+| Param   | required | data type    | description   | value range    |
 | ------ | ---- | ------ | ----------| --------------- |
 | status | true | string |    | "ok" or "error" |
 | ts     | true | number | timestamp in millisecond    |      |
@@ -327,14 +327,14 @@ Example:
 
 Request:
 
-| param   | required  | data type    | description   | default   | value range    |
+| Param   | required  | data type    | description   | default   | value range    |
 | ------- | ----- | ------ | ---- | ----- | ---  |
 | symbol   | true  | string | trading asset   |       | btcusdt, bccbtc, rcneth ... |
 | size  | false  |integer|      |  1   | [1, 2000]    |
 
 Response:
 
-| param   | required  | data type   | description  | default   | value range   |
+| Param   | required  | data type   | description  | default   | value range   |
 | -------- | ----- | ------ | --------  | ----- | ----  |
 | status   | true  | string |    |    | ok, error   |
 | ch     | true | string | channel, format： market.$symbol.trade.detail  |    |
@@ -389,13 +389,13 @@ Example:
 
  Request:
 
-| param    | required  | data type   | description    | default   | value range  |
+| Param    | required  | data type   | description    | default   | value range  |
 | ------- | ----- | ------ | ----- | ----- | ----  |
 | symbol    | true  | string | trading asset   |    | btcusdt, bccbtc, rcneth ...|
 
  Response:
 
-| param   | required | data type    | description     | value range     |
+| Param   | required | data type    | description     | value range     |
 | ------ | ---- | ------ | ------- | ------  |
 | status | true | string |     | "ok" or "error" |
 | ts     | true | number | timestamp in millisecond     |      |
@@ -459,7 +459,7 @@ none
 
 Response:
 
-| param    | required | data type    | description    | value range |
+| Param    | required | data type    | description    | value range |
 | -------------- | ---- | ------ | ----- | ---- |
 | base-currency  | true | string |    |      |
 | quote-currency | true | string |   |      |
@@ -546,7 +546,7 @@ Request:
 
 Response:
 
-| param  | required | data type    | description   | value range    |
+| Param  | required | data type    | description   | value range    |
 | ----- | ---- | ------ | ----- | ----  |
 | id    | true | long   | account-id |    |
 | state | true | string |    | working , lock  |
@@ -573,7 +573,7 @@ Example:
 
 Request
 
-| param   | required | data type    | description   | default  | value range |
+| Param   | required | data type    | description   | default  | value range |
 | ---------- | ---- | ------ | --------------- | ---- | ---- |
 | account-id | true | string | account-id, not UID, filled in the methos path |      |      |
 
@@ -581,7 +581,7 @@ Request
 
 Response:
 
-| param  | required  | data type    | description    | value range   |
+| Param  | required  | data type    | description    | value range   |
 | ----- | ----- | ------ | ----- | ----- |
 | id    | true  | long   |   |      |
 | state | true  | string |    | working, lock  |
@@ -590,7 +590,7 @@ Response:
 
 list
 
-| param   | required | data type    | description   | value range    |
+| Param   | required | data type    | description   | value range    |
 | -------- | ---- | ------ | ---- |  ------ |
 | balance  | true | string |     |    |
 | currency | true | string |     |    |
@@ -649,7 +649,7 @@ Example:
 
 Request
 
-| param   | required  | data type      | description    | default  | value range    |
+| Param   | required  | data type      | description    | default  | value range    |
 | ----- | ----- | ------ | --------  | ---- | -------  |
 | account-id | true  | string |  accountid in ‘spot’ for spot trade, ‘margin’ for margin trade |      |     |
 | amount     | true  | string | Amount in buy-limit or sell-limitorder. It presents how much quote-currency you trade in buy-market order, and how many base-currency you trade in sell-market order |   |   |
@@ -660,7 +660,7 @@ Request
 
 Response:
 
-| param | required | data type  | description   | value range |
+| Param | required | data type  | description   | value range |
 | ---- | ---- | ---- | ---- | ---- |
 | data | false | string | order id  |      |
 
@@ -686,13 +686,13 @@ Example:
 
 Request: 
 
-| param     | required | data type      | description           | default  | value range |
+| Param     | required | data type      | description           | default  | value range |
 | -------- | ---- | ------ | ------------ | ---- | ---- |
 | order-id | true | string | order id,filled in method path  |      |      |
 
 Response: 
 
-| param | required | data type    | description    | value range |
+| Param | required | data type    | description    | value range |
 | ---- | ---- | ------ | ----- | ---- |
 | data | true | string | order id |      |
 
@@ -710,13 +710,13 @@ Example:
 
 Request:
 
-| param  | required | data type    | description   | default  | value range |
+| Param  | required | data type    | description   | default  | value range |
 | ---- | ---- | ---- | ----  | ---- | ---- |
 | order-ids | true | list | order id list |  | maximum is 50 |
 
 Response:
 
-| param | required  | data type  | description    | value range |
+| Param | required  | data type  | description    | value range |
 | ---- | ----- | ---- | ----- | ---- |
 | data | false | map | status list |      |
 
@@ -755,13 +755,13 @@ Example:
 
 Request: 
 
-| param     | required | data type   | description   | default  | value range |
+| Param     | required | data type   | description   | default  | value range |
 | -------- | ---- | ------ | -----  | ---- | ---- |
 | order-id | true | string | order id,filled in method path |      |      |
 
 Response: 
 
-| param     | required  | data type    | description   | value range     |
+| Param     | required  | data type    | description   | value range     |
 | ----------------- | ----- | ------ | -------  | ----  |
 | account-id        | true  | long   |      |       |
 | amount            | true  | string |               |    |
@@ -811,13 +811,13 @@ Example:
 
 Request:
 
-| param  | required | data type   | description  | default  | value range |
+| Param  | required | data type   | description  | default  | value range |
 | -------- | ---- | ------ | -----  | ---- | ---- |
 | order-id | true | string | order id,filled in method path |      |      |
 
 Response:
 
-| param    | required | data type    | description   | value range     |
+| Param    | required | data type    | description   | value range     |
 | ------------- | ---- | ------ | -------- | -------- |
 | created-at    | true | long   |      |    |
 | filled-amount | true | string |     |    |
@@ -857,7 +857,7 @@ Example:
 
 Request:
 
-| param   | required  | data type      | description   | default  | value range   |
+| Param   | required  | data type      | description   | default  | value range   |
 | ---------- | ----- | ------ | ------  | ---- | ----  |
 | symbol     | true  | string | trading asset      |      |btcusdt, bccbtc, rcneth ...  |
 | types      | false | string | separate by ',' |      | buy-market, sell-market, buy-limit, sell-limit |
@@ -870,7 +870,7 @@ Request:
 
 Response: 
 
-| param    | required  | data type    | description   | value range   |
+| Param    | required  | data type    | description   | value range   |
 | ----------------- | ----- | ------ | ----------------- | ----  |
 | account-id        | true  | long   |    |     |
 | amount            | true  | string |    |   |
@@ -922,7 +922,7 @@ Example:
 
 Request:
 
-| param   | required  | data type   | description   | default  | value range    |
+| Param   | required  | data type   | description   | default  | value range    |
 | ---------- | ----- | ------ | ------ | ---- | ----------- |
 | symbol     | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |    |
 | types      | false | string | separate by ','   |      | buy-market, sell-market, buy-limit, sell-limit |
@@ -934,7 +934,7 @@ Request:
 
 Response: 
 
-| param   | required | data type    | description   | value range   |
+| Param   | required | data type    | description   | value range   |
 | ------------- | ---- | ------ | -------- | ------- |
 | created-at    | true | long   |    |    |
 | filled-amount | true | string |    |    |
@@ -970,7 +970,7 @@ Example:
 }
 ```
 
-## MARGIN API (Please fill the field 'source' in method '/v1/order/orders/place' with 'margin-api', and the field 'accountid' should be a 'margin' accountid queried in method '/v1/account/accounts')
+## MARGIN API (Please fill in the field 'source' in method '/v1/order/orders/place' with 'margin-api', and the field 'accountid' should be a 'margin' accountid queried in method '/v1/account/accounts')
 
 ` only usdt-trading assets(except btc) are supported  `
 
@@ -979,7 +979,7 @@ Example:
 
 Request
 
-| param  | required  | data type      | description     | default  | value range |
+| Param  | required  | data type      | description     | default  | value range |
 | ----- | ----- | ------ | ----- | ---- | -------- |
 | symbol | true  | string | trading asset like 'btcusdt'  |      |      |
 | currency  | true  | string |   |      |    |
@@ -988,7 +988,7 @@ Request
 
 Response:
 
-| param | required | data type  | description   | value range |
+| Param | required | data type  | description   | value range |
 | ---- | ---- | ---- | ---- | ---- |
 | data | true | long | transfer id |      |
 
@@ -1012,7 +1012,7 @@ Example:
 
 Request
 
-| param   | required  | data type      | description    | default  | value range  |
+| Param   | required  | data type      | description    | default  | value range  |
 | ----- | ----- | ------ |  --------------- | ---- | -------- |
 | symbol | true  | string |    |      |      |
 | currency  | true  | string |   |      |    |
@@ -1021,7 +1021,7 @@ Request
 
 Response:
 
-| param | required | data type  | description   | value range |
+| Param | required | data type  | description   | value range |
 | ---- | ---- | ---- | ---- | ---- |
 | data | true | long | margin order id |      |
 
@@ -1044,7 +1044,7 @@ Example:
 
 Request
 
-| param       | required  | data type      | description   | default  | value range   |
+| Param       | required  | data type      | description   | default  | value range   |
 | ----- | ----- | ------ | -----  | ---- | --------- |
 | order-id | true  | long | margin order id, filled in method path  |      |      |
 | amount   | true | string |   |      |       |
@@ -1052,7 +1052,7 @@ Request
 
 Response:
 
-| param | required | data type  | description   | value range |
+| Param | required | data type  | description   | value range |
 | ---- | ---- | ---- | ---- | ---- |
 | data | true | long | margin order id  |      |
 
@@ -1073,7 +1073,7 @@ Example:
 
 Request
 
-| param       | required  | data type      | description    | default  | value range   |
+| Param       | required  | data type      | description    | default  | value range   |
 | ----- | ----- | ------ |  -------  | ---- |  ----  |
 | symbol | true | string |    |  |  |
 | currency | true | string |   |  |  |
@@ -1087,7 +1087,7 @@ Request
 
 Response:
 
-| param | required | data type  | description | value range |
+| Param | required | data type  | description | value range |
 |-----|-----|-----|-----|------|
 |   id  |  true  |  long  |    | |
 |   user-id  |  true  |  long  |  | |
@@ -1138,14 +1138,14 @@ Example:
 
 Request
 
-| param | required | data type  | description | default | value range |
+| Param | required | data type  | description | default | value range |
 |-----|-----|-----|-----|-----|-----|
 | symbol | false | string |  filled in method path   |  |  |
 
 
 Response:
 
-| param | required | data type  | description | value range |
+| Param | required | data type  | description | value range |
 |-----|-----|-----|-----|------|
 | symbol  |  true  |  string  |  trading asset | |
 | state  |  true  |  string  |    |working,fl-sys,fl-mgt,fl-end |
@@ -1247,7 +1247,7 @@ Example:
 
 Request:
 
-| param       | required | data type      | description     | default  | value range |
+| Param       | required | data type      | description     | default  | value range |
 | ---------- | ---- | ------ | ------ | ---- | ---- |
 | address | true | string   |   |      |      |
 | amount     | true | string |    |      |      |
@@ -1257,7 +1257,7 @@ Request:
 
 Response: 
 
-| param | required  | data type  | description   | value range |
+| Param | required  | data type  | description   | value range |
 | ---- | ----- | ---- | ---- | ---- |
 | data | false | long | withdraw id |      |
 
@@ -1281,13 +1281,13 @@ Example:
 
 Request:
 
-| param        | required | data type    | description | default  | value range |
+| Param        | required | data type    | description | default  | value range |
 | ----------- | ---- | ---- | ------------ | ---- | ---- |
 | withdraw-id | true | long | withdraw id,filled in method path |      |      |
 
 Response:
 
-| param | required  | data type  | description    | value range |
+| Param | required  | data type  | description    | value range |
 | ---- | ----- | ---- | ----- | ---- |
 | data | false | long | withdraw id |      |
 
