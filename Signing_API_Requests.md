@@ -5,7 +5,7 @@ Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They a
 Huobi requires that each HTTPS request formatted for Signature should contain the following:
 
 * Path:api.huobi.pro,and the method followed like 'api.huobi.pro/v1/order/orders'.
-* AccessKeyId: The 'AccessKey' distributed by Huobi when you applied for apikey.
+* AccessKeyId: The 'AccessKey' distributed by Huobi when you applied for APIKEY.
 * SignatureMethod: The hash-based protocol used to calculate the signature. This should be HmacSHA256.
 * SignatureVersion: The version of the signature protocol.This shoule be 2.
 * Timestamp: The time at which you make the request. Include this in the Query request to help prevent third parties from intercepting your request.This should be formatted in UTC time,like '2017-05-11T16:22:06'.
@@ -110,7 +110,7 @@ api.huobi.pro\n
 AccessKeyId=e2xxxxxx-99xxxxxx-84xxxxxx-7xxxx&SignatureMethod=HmacSHA256&SignatureVersion=2&Timestamp=2017-05-11T15%3A19%3A30&order-id=1234567890
 ```
 
-*  Secret key(The 'SecretKey' distributed by Huobi when you applied for apikey.):
+*  Secret key(The 'SecretKey' distributed by Huobi when you applied for APIKEY.):
 
 ```
 b0xxxxxx-c6xxxxxx-94xxxxxx-dxxxx
