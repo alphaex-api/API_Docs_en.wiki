@@ -60,7 +60,7 @@ api.huobi.pro\n
 /v1/order/orders\n
 ```
 
-4. Add the query string components,  as UTF-8 characters which are URL encoded (hexadecimal characters must be uppercase). You do not encode the initial question mark character (?) in the request.Then sort the query string components by byte order. Byte ordering is case sensitive.
+4. Add the query string components,  as UTF-8 characters which are URL encoded (hexadecimal characters must be uppercase). Please do not encode the initial question mark character (?) in the request.Then sort the query string components by byte order. Byte ordering is case sensitive.
 
 For example, this is the original order for the query string components.
 
