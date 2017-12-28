@@ -23,7 +23,7 @@ Recommend: [ws](https://github.com/websockets/ws) by Node.js
 
 ### Topic
 
-Request and subscribe the data needs to use the `topic`
+Requesting and subscribing to the data need to use the `topic`
 
 | type      | topic                     | description                                       |
 | ------------- | ---------------------------- | ---------------------------------------- |
