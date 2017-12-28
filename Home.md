@@ -1,6 +1,6 @@
 Please sign in huobi.pro and then visit 'User Center' in huobi.com for the application or modification of apikey.
 
-All of the trading crypto-investors in huobi.pro are supported.
+All of the trading pairs in huobi.pro are supported.
 
 The root url is: https://api.huobi.pro.
 
