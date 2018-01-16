@@ -1,4 +1,4 @@
-Please sign in huobi.pro and then visit https://www.huobi.com/account/account.php?a=apikeys  for the application or modification of apikey.
+Please sign in huobi.pro and then visit “Account - API Management”.
 
 All of the trading pairs in huobi.pro are supported.
 
