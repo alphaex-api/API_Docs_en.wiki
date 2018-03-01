@@ -3,6 +3,7 @@
 ### SSL Websocket Connection
 
 > Pro: wss://api.huobi.pro/ws
+
 > HADAX: wss://api.hadax.com/ws
 
 ### Data
