@@ -2,14 +2,8 @@
 
 ### SSL Websocket Connection
 
-> wss://api.huobi.pro/ws
-
-### Supported Pairs
-
-> - BCCBTC
-> - LTCBTC
-> - ETHBTC
-> - ETCBTC
+> Pro: wss://api.huobi.pro/ws
+> HADAX: wss://api.hadax.com/ws
 
 ### Data
 
