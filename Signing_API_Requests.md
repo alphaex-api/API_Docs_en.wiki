@@ -1,10 +1,10 @@
-Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. 
+Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. Pro and HADAX share the same KEYs.
 
 ## Components of a Query Request
 
 Huobi requires that each HTTPS request formatted for Signature should contain the following:
 
-* Path:api.huobi.pro, and the method followed like 'api.huobi.pro/v1/order/orders'.
+* Path:api.huobi.pro or api.hadax.com, and the method followed like 'api.huobi.pro/v1/order/orders'.
 * AccessKeyId: The 'AccessKey' distributed by Huobi when you applied for APIKEY.
 * SignatureMethod: The hash-based protocol used to calculate the signature. This should be HmacSHA256.
 * SignatureVersion: The version of the signature protocol.This shoule be 2.
