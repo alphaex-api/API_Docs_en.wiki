@@ -452,9 +452,10 @@ Example
 ### Public API
 
 
-####  GET /v1/common/symbols     Get all the trading assets 
+####  GET /v1/common/symbols     Get all the trading assets in huobi.pro
+####  GET /v1/hadax/common/symbols  Get all the trading assets in hadax.com
 
- Request:
+Request:
 none
 
 Response:
@@ -488,7 +489,8 @@ Response:
 }
 ```
 
-####  GET /v1/common/currencys     Get currencys supported
+####  GET /v1/common/currencys     Get currencys supported in huobi.pro
+####  GET /v1/hadax/common/currencys    Get currencys supported in hadax.com
 
  Request:
 
@@ -538,7 +540,7 @@ Example
 
 ### Account API
 
-####  GET /v1/account/accounts Get all the accounts
+####  GET /v1/account/accounts Get all the accounts (Pro and HADAX share the same account-id)
 
 Request:
 
@@ -569,7 +571,8 @@ Example:
 }
 ```
 
-####  GET /v1/account/accounts/{account-id}/balance     Get balance
+####  GET /v1/account/accounts/{account-id}/balance     Get balance in huobi.pro
+####  GET /v1/hadax/account/accounts/{account-id}/balance    Get balance in hadax.com
 
 Request
 
@@ -645,7 +648,8 @@ Example:
 
 ## Trade API
 
-#### POST /v1/order/orders/place  Make an order 
+#### POST /v1/order/orders/place  Make an order in huobi.pro
+#### POST /v1/hadax/order/orders/place Make an order in hadax.com
 
 Request
 
