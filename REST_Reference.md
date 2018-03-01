@@ -1300,3 +1300,82 @@ Example:
   "data": 700
 }
 ```
+
+####  GET /v1/query/deposit-withdraw   Get Deposit Or Withdraw Records
+
+Request:
+
+| Param        | required | data type    | description | default  | value range |
+| ----------- | ---- | ---- | ------------ | ---- | ---- |
+| currency | true | string |   |  |  |
+| type | true | string | 'deposit' or 'withdraw'  |     |    |
+| from   | false | string |   ID  |    |     |
+| size   | false | string |    |    |     |
+
+Response:
+
+| Param | required  | data type  | description    | value range |
+|-----|-----|-----|-----|------|
+|   id  |  true  |  long  |   | |
+|   type  |  true  |  long  |   | 'deposit' 'withdraw' |
+|   currency  |  true  |  string  |    | |
+| tx-hash | true |string |   | |
+| amount | true | long |   | |
+| address | true | string |   | |
+| address-tag | true | string |   | |
+| fee | true | long |   | |
+| state | true | string |   |  meanings of states as following tables |
+| created-at | true | long |   | |
+| updated-at | true | long |   | |
+
+###### withdraw states：
+
+| state | description  |
+|--|--|
+| submitted |   |
+| reexamine |   |
+| canceled  |   |
+| pass    |   |
+| reject  |   |
+| pre-transfer | dealing |
+| wallet-transfer | sending |
+| wallet-reject   |   |
+| confirmed      |   |
+| confirm-error  |   |
+| repealed       |   |
+
+###### deposit states：
+
+| state | description  |
+|--|--|
+|unknown| |
+|confirming| |
+|confirmed| |
+|safe| |
+|orphan| |
+
+Example:
+
+```
+/* GET /v1/query/deposit-withdraw?currency=xrp&type=deposit&from=5&size=12 */
+
+{
+    
+    "status": "ok",
+    "data": [
+      {
+        "id": 1171,
+        "type": "deposit",
+        "currency": "xrp",
+        "tx-hash": "ed03094b84eafbe4bc16e7ef766ee959885ee5bcb265872baaa9c64e1cf86c2b",
+        "amount": 7.457467,
+        "address": "rae93V8d2mdoUQHwBDBdM4NHCMehRJAsbm",
+        "address-tag": "100040",
+        "fee": 0,
+        "state": "safe",
+        "created-at": 1510912472199,
+        "updated-at": 1511145876575
+      },
+     ...
+    ]
+}
