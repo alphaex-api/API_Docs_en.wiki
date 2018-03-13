@@ -11,6 +11,7 @@ HADAX：api.hadax.com
 welcome marker strategy users to apply our market-making project. Please provide your following informations to api_service@huobi.com:
 
 > UID of Huobi.pro
+
 > Trade volume on other platforms.(Screenshot)
 
 # Websocket API(Market)
