@@ -8,7 +8,7 @@ Pro： api.huobi.pro
 
 HADAX：api.hadax.com
 
-welcome marker strategy users to apply our market-making project. Please provide your following informations to api_service@huobi.com:
+Welcome marker strategy users to join our market-making project. Please provide your following informations to api_service@huobi.com if you have 30BTC in you account of Huobi.pro:
 
 > UID of Huobi.pro
 
