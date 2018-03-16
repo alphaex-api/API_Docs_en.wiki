@@ -12,7 +12,7 @@ Welcome marker strategy users to join our market-making project. Please provide 
 
 > UID of Huobi.pro
 
-> Trade volume on other platforms.(Screenshot)
+> Trade volume or vip class on other platforms.(Screenshot)
 
 # Websocket API(Market)
 
