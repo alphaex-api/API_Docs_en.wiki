@@ -4,15 +4,15 @@ All of the trading pairs in huobi.pro and hadax.com are supported.
 
 The root url is: 
 
-Pro： api.huobi.pro
+Pro： api.huobipro.com
 
 HADAX：api.hadax.com
 
-Welcome marker strategy users to join our market-making project. Please provide your following informations to api_service@huobi.com if you have 30BTC in you account of Huobi.pro:
+Welcome market strategy users to apply for a market-making account. Please provide the following information to api_service@huobi.com when you have a minimum of 30BTC in your account at Huobi.pro:
 
-> UID of Huobi.pro
+> 1. Your UID at Huobi.pro
+> 2. Trading volume or VIP/Corporate status on other platforms. (Screenshot)
 
-> Trade volume or vip class on other platforms.(Screenshot)
 
 # Websocket API(Market)
 
