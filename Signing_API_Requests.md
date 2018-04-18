@@ -1,4 +1,4 @@
-Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. Pro and HADAX share the same KEYs.
+Important Note: Do not reveal your 'AccessKey' and 'SecretKey' to anyone. They are as important as your password. Pro, HADAX and Huobi US share the same KEYs.
 
 ## Components of a Query Request
 
