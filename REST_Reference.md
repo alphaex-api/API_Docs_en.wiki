@@ -453,7 +453,6 @@ Example
 
 
 ####  GET /v1/common/symbols     Get all the trading assets in huobi.pro
-####  GET /v1/hadax/common/symbols  Get all the trading assets in hadax.com
 
 Request:
 none
