@@ -4,9 +4,7 @@ All of the trading pairs in huobi.kr are supported.
 
 The root url is: 
 
-Pro： api.huobipro.com
-
-HADAX：api.hadax.com
+？？？？？？？？？？？？
 
 Welcome market strategy users to apply for a market-making account. Please provide the following information to api_service@huobi.com when you have a minimum of 30BTC in your account at Huobi.pro:
 
