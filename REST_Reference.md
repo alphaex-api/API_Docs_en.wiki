@@ -770,9 +770,9 @@ Response:
 | amount            | true  | string |               |    |
 | canceled-at       | false | long   |     |     |
 | created-at        | true  | long   |    |   |
-| field-amount      | true  | string |     |     |
-| field-cash-amount | true  | string |       |      |
-| field-fees        | true  | string |   |     |
+| filld-amount      | true  | string |     |     |
+| filld-cash-amount | true  | string |       |      |
+| filld-fees        | true  | string |   |     |
 | finished-at       | false | long   |      |     |
 | id                | true  | long   |     |     |
 | price             | true  | string |         |     |
