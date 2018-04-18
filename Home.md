@@ -6,11 +6,6 @@ The root url is:
 
 ？？？？？？？？？？？？
 
-Welcome market strategy users to apply for a market-making account. Please provide the following information to api_service@huobi.com when you have a minimum of 30BTC in your account at Huobi.pro:
-
-> 1. Your UID at Huobi.pro
-> 2. Trading volume or VIP/Corporate status on other platforms. (Screenshot)
-
 
 # Websocket API(Market)
 
