@@ -1,6 +1,6 @@
 Please sign in huobi.pro and then visit “Account - API Management” to manage your apikeys.
 
-All of the trading pairs in huobi.pro and hadax.com are supported.
+All of the trading pairs in huobi.kr are supported.
 
 The root url is: 
 
