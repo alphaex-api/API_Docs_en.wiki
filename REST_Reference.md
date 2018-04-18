@@ -879,9 +879,9 @@ Response:
 | amount            | true  | string |    |   |
 | canceled-at       | false | long   |   |    |
 | created-at        | true  | long   |  |    |
-| field-amount      | true  | string |    |    |
-| field-cash-amount | true  | string |    |    |
-| field-fees        | true  | string |   |       |
+| filld-amount      | true  | string |    |    |
+| filld-cash-amount | true  | string |    |    |
+| filld-fees        | true  | string |   |       |
 | finished-at       | false | long   |      |   |
 | id                | true  | long   |      |    |
 | price             | true  | string |    |    |
@@ -927,7 +927,7 @@ Request:
 
 | Param   | required  | data type   | description   | default  | value range    |
 | ---------- | ----- | ------ | ------ | ---- | ----------- |
-| symbol     | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |    |
+| symbols     | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |    |
 | types      | false | string | separate by ','   |      | buy-market, sell-market, buy-limit, sell-limit |
 | start-date | false | string |  yyyy-mm-dd |      |   |
 | end-date   | false | string |  yyyy-mm-dd |      |     |
