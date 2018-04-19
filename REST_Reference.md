@@ -924,11 +924,12 @@ Example:
 
 ####  GET /v1/order/matchresults    Get order matchresults
 
-Request:
+Request://Notice: add a new filed"account-id", and change "symbol" to "symbols"
 
 | Param   | required  | data type   | description   | default  | value range    |
 | ---------- | ----- | ------ | ------ | ---- | ----------- |
-| symbols     | true  | string | trading asset   | btcusdt, bccbtc, rcneth ... |    |
+| account-id     | true  | string | account-id   |    | 12345 |
+| symbols     | true  | string | trading asset   |    | btcusdt, bccbtc, rcneth ... |
 | types      | false | string | separate by ','   |      | buy-market, sell-market, buy-limit, sell-limit |
 | start-date | false | string |  yyyy-mm-dd |      |   |
 | end-date   | false | string |  yyyy-mm-dd |      |     |
