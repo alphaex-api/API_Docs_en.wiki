@@ -541,11 +541,11 @@ Example
 
 ####  GET /v1/account/accounts Get all the accounts (Pro and HADAX share the same account-id)
 
-Request:Notice: the user-id in the return results is invalid, so we delete it and add the new "subtype"
+Request:
 
 none
 
-Response:
+Response://Notice: the user-id in the return results is invalid, so we delete it and add the new "subtype"
 
 | Param  | required | data type    | description   | value range    |
 | ----- | ---- | ------ | ----- | ----  |
@@ -757,13 +757,13 @@ Example:
 
 ####  GET /v1/order/orders/{order-id}    Get Order Info
 
-Request: //Notice: Three fields have been changed as follows: field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
+Request:
 
 | Param     | required | data type   | description   | default  | value range |
 | -------- | ---- | ------ | -----  | ---- | ---- |
 | order-id | true | string | order id,filled in method path |      |      |
 
-Response: 
+Response://Notice: Three fields have been changed as follows: field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
 
 | Param     | required  | data type    | description   | value range     |
 | ----------------- | ----- | ------ | -------  | ----  |
@@ -937,7 +937,7 @@ Request://Notice: add a new filed"account-id", and change "symbol" to "symbols"
 | direct     | false | string |    |      | prev ,next   |
 | size       | false | string |    |      |      |
 
-Response: 
+Response: //Notice: Three fields have been changed as follows: field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
 
 | Param   | required | data type    | description   | value range   |
 | ------------- | ---- | ------ | -------- | ------- |
