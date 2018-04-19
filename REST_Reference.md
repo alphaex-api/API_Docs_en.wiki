@@ -757,7 +757,7 @@ Example:
 
 ####  GET /v1/order/orders/{order-id}    Get Order Info
 
-Request: 
+Request: //Notice: Three fields have been changed as follows: field-amount ->filled-amount; field-cash-amount->filled-cash-amount; field-fees->filled-fees
 
 | Param     | required | data type   | description   | default  | value range |
 | -------- | ---- | ------ | -----  | ---- | ---- |
