@@ -541,9 +541,9 @@ Example
 
 ####  GET /v1/account/accounts Get all the accounts (Pro and HADAX share the same account-id)
 
-Request:
+Request:Notice: the user-id in the return results is invalid, so we delete it and add the new "subtype"
 
-无
+none
 
 Response:
 
@@ -552,6 +552,7 @@ Response:
 | id    | true | long   | account-id |    |
 | state | true | string |    | working , lock  |
 | type  | true | string |     | spot, margin    |
+| subtype  | true | string |     | system, trade, frozen,clearing    |
 
 Example:
 
