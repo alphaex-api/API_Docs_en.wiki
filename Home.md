@@ -4,7 +4,7 @@ All of the trading pairs in huobi.us are supported.
 
 The root url is: 
 
-？？？？？？？？？？？？
+XXXX
 
 
 # Websocket API(Market)
